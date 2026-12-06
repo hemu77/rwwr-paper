@@ -8,7 +8,8 @@ When a document changes or a command is retried, a plausible answer can describe
 
 | Question | Where to look |
 |---|---|
-| What worked, and what failed? | [Experiment log](EXPERIMENT_LOG.md), [November evidence](pilots/README.md) |
+| Which experiment supports each paper result? | [Paper-to-experiment map, paired weight-edit evidence, controls and missing runs](experiments/README.md) |
+| What worked, and what failed before the paper? | [Clickable historical run register](experiments/HISTORICAL_RUNS.md), [experiment log](EXPERIMENT_LOG.md) |
 | Which models, data and hardware? | [Models](MODELS.md), [data](DATA.md), [environment extract](results/frozen/env.public.json) |
 | How do I rerun the checks or draw the figures? | [Reproduction](REPRODUCE.md), [figure number ledger](paper/figures/NUMBER_SOURCES.md) |
 | Where is the actual experiment code? | [Source directory and coverage index](code/README.md), [historical scripts](code/archive/) |

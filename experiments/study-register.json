@@ -1,0 +1,330 @@
+[
+  {
+    "finding": "Stock got the current and distractor conditions right on 3/3 repeats each; on a stale revision it requested the required reread on 0/3. Repeats are not new reports.",
+    "method": "code/archive/research/EDITH_REPORT_PILOT_2026-11-03.py",
+    "source_basename": "EDITH_REPORT_PILOT_RESULTS_2026-11-03.md",
+    "source_bytes": 3568,
+    "source_sha256": "b35a30acb99a716c20e99775e191bb69a9448f746baa4b54cd1a9763e6670f29",
+    "study": "Current, stale and extra-window report pilot"
+  },
+  {
+    "finding": "Swapping actual and forecast changed the stock answer. Readouts at three depths were observational, not causal tests.",
+    "method": "code/archive/actual_forecast_probe/probe.py",
+    "source_basename": "REPORT.md",
+    "source_bytes": 3019,
+    "source_sha256": "29bedfb41ada723a914cc362e7c3394012e3c3e679ec140b342d89ce51a5c78c",
+    "study": "Field-label probe"
+  },
+  {
+    "finding": "88/96 exact answers across six layouts. This was a fixed diagnostic, not a representative desktop sample.",
+    "method": "code/archive/actual_forecast_probe/layout_run.py",
+    "source_basename": "REPORT.md",
+    "source_bytes": 3271,
+    "source_sha256": "76ee8a8bfd9b298a5edab02d68d12debd1ad129993610301e11d86891a60b55c",
+    "study": "Layout transfer"
+  },
+  {
+    "finding": "On the eight previous failures: 0, 1 and 7 correct across the three arms. On 32 fresh requests: 24, 25 and 30. The two populations stay separate.",
+    "method": "code/archive/actual_forecast_probe/binding_run.py",
+    "source_basename": "REPORT.md",
+    "source_bytes": 3613,
+    "source_sha256": "e9a2e810bc8cfc58c3d9dd591abd841bc1deb3a7568849a58dbf30ddb6448639",
+    "study": "Explicit field binding"
+  },
+  {
+    "finding": "Stock answered 26/48 correctly; supplying the host helper result raised this to 42/48. This changes the information available, not the weights.",
+    "method": "code/archive/actual_forecast_probe/transfer_report.py",
+    "source_basename": "FINAL_REPORT.md",
+    "source_bytes": 7347,
+    "source_sha256": "d58aa418ac2786bf7787d64110cf862758912e7a547c101a61251dff14098fd3",
+    "study": "Task transfer"
+  },
+  {
+    "finding": "Route and receipt lookups were tested as software behaviors. Passing a lookup does not demonstrate general command execution.",
+    "method": "code/archive/actual_forecast_probe/fresh_desktop_gate_20261104.py",
+    "source_basename": "EDITH_QWEN_FIELD_REPORT_2026-11-04.md",
+    "source_bytes": 46137,
+    "source_sha256": "c2fbea00d31372fa95ad14960b039acb29dcbdfa29a28a3d238a5287c3fa962d",
+    "study": "Desktop routing and history"
+  },
+  {
+    "finding": "Local stock tool selection did not justify adapter training. Menu choices are not desktop execution; route checks are separate from observed effects.",
+    "method": "code/archive/actual_forecast_probe/route_gate_verify.py",
+    "source_basename": "GPU_DECISION.md",
+    "source_bytes": 5324,
+    "source_sha256": "89d20dbc0c437bc4d03f1456dd14f5d558e2ea1d0fc18306bc263435bb4908fb",
+    "study": "Tool selection and command phrasing"
+  },
+  {
+    "finding": "Reworded command and state pairs tested route choice, not physical execution. The individual request ledger is not redistributed.",
+    "method": "code/archive/actual_forecast_probe/fresh_desktop_chart_20261104.py",
+    "source_basename": "COMMAND_LEDGER.md",
+    "source_bytes": 11904,
+    "source_sha256": "f884cab0e4cd700901b1967d967dd43240bdfede248958c09ee5e5200a495582",
+    "study": "Fresh command/state decisions"
+  },
+  {
+    "finding": "40 Windows pairs, 120 attempts, 119 returned; 78 bound both values correctly. One thermal interruption. A known-layout repair replay was not a fresh holdout.",
+    "method": "code/archive/research/windows_two_report_score.py",
+    "source_basename": "EDITH_EVIDENCE_GROUNDING_RESEARCH_AND_GPU_PROTOCOL_2026-11-05.md",
+    "source_bytes": 34335,
+    "source_sha256": "5c9535a3e161025c5cea8da478ed1d462f21847ae2fbb684b134bccca789834d",
+    "study": "Live two-report reread and third window"
+  },
+  {
+    "finding": "Stock and candidate tied at 63/64. The initial task had little headroom. See first_adapter for stock-after and paired outcomes.",
+    "method": "code/archive/adapter-trial-2026-11-04/remote-results/scripts/trial.py",
+    "source_basename": "EDITH_QWEN_RESEARCH_REPORT.md",
+    "source_bytes": 28945,
+    "source_sha256": "416253cba7131c49410c5a9c09a5cfff038ec2510a93f99a564c910fe8c076af",
+    "study": "First trained adapter"
+  },
+  {
+    "finding": "File/evidence cases: stock plain/JSON 12/24 and 14/24; old adapter plain/JSON 12/24 and 17/24. OCR and policy were separate strata, not additional file cases.",
+    "method": "code/archive/qwen-followup-2026-11-05/run_study.py",
+    "source_basename": "RESULTS_AND_PRESERVATION.md",
+    "source_bytes": 10361,
+    "source_sha256": "f7be5272d5ad58d78faef97ed86e908bc6f4918d3afa70983b4dd7187407977e",
+    "study": "Adapter × evidence representation"
+  },
+  {
+    "finding": "24 source worlds × six decisions. NF4: 84→108/144; matched Q4: 89→98/144. At Q4, freshness fell from 21 to 14/24. The adapter was not promoted. See trained_adapter for every family and both directions of change.",
+    "method": "code/archive/qwen-layer-v2-2026-11-05/run_v2.py",
+    "source_basename": "EDITH_LAYER_UPDATE_RESEARCH_FINAL_2026-11-05.md",
+    "source_bytes": 29438,
+    "source_sha256": "82950577212f4c83b817b4b112b23c5865e883f4048d029bb5403963dd143a6c",
+    "study": "Layer-targeted trained adapter and matched exports"
+  },
+  {
+    "finding": "Scaling block 24 query normalization by +10% on a copy scored 60/72 vs stock 61/72. Sham, opposite, random, position and restored controls are separate arms. This was not adapter training.",
+    "method": "code/archive/direct-weight-2026-11-05/cloud-recovered/direct-weight-sources-20261105/weights.py",
+    "source_basename": "RESULTS_AND_NEXT_STEP.md",
+    "source_bytes": 13370,
+    "source_sha256": "38fe721fd441896e549d20155211406ebebe2ae482325a13869d018009ecbf21",
+    "study": "Direct tensor edit and controls"
+  },
+  {
+    "finding": "Strict prose transfer: CPU 8/20, A16 7/20; lockbox 4/12 on both. Offload reduced latency, not reliably error. The amended GPU verification is documented in the archived code.",
+    "method": "code/archive/binding_gpu_cyverse_2026_11_06/analyze_paired.py",
+    "source_basename": "EDITH_GPU_RESEARCH_RECORD.md",
+    "source_bytes": 17233,
+    "source_sha256": "b65920b3a345634438272b2d3a89f08bf1a936e3338a25d59f4a46ba34307687",
+    "study": "CPU–A16 report binding"
+  },
+  {
+    "finding": "Removing a whole block is distinct from scaling a tensor. The short test alone did not establish safe compression.",
+    "method": "code/archive/layer-cut-2026-11-06/ablate.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 8889,
+    "source_sha256": "38140bdd8cfd7e1fd1db5db008a040615291f6cd87c65f4b52de6360b87eaa04",
+    "study": "Block removal"
+  },
+  {
+    "finding": "Separate readout and cut studies: the block-24 readout scored 67/96 vs full generation 88/96. Block 10 transferred at 23/64 vs stock 60/64 after the discovery screen.",
+    "method": "code/archive/evidence-operator-2026-11-06/sweep_cut.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 10589,
+    "source_sha256": "d150c89acc0559bef78d9766cc7b3b7c4209d5fb465ee8a7099bdd38931ea067",
+    "study": "Early readout and all-block screening"
+  },
+  {
+    "finding": "Stock 8/8 on both phrasings. Muting head 2 scored 2/8 on one wording and 8/8 on its paraphrase. This was a wording-sensitive intervention.",
+    "method": "code/archive/head24-longdocs-2026-11-06/rescue_groups.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 10658,
+    "source_sha256": "e402db3ca8c919a8a848f686b84d4321b2b0036546cad4ce7ef13218e004cd69",
+    "study": "Attention, feed-forward and head rescue controls"
+  },
+  {
+    "finding": "Stock vs block-31 removal: 29/32 vs 28/32 digest facts; strict two-value outputs 0/8 for both. Masking a block-24 head affected one wording test, not evidence of a universal evidence head.",
+    "method": "code/archive/head24-longdocs-2026-11-06/head_mask.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 10658,
+    "source_sha256": "e402db3ca8c919a8a848f686b84d4321b2b0036546cad4ce7ef13218e004cd69",
+    "study": "Head interventions and long documents"
+  },
+  {
+    "finding": "On 16 missing/conflicting cases, unsupported numbers rose from 2 to 16 with the JSON contract; correct total stayed 8/32. Syntax is not verification.",
+    "method": "code/archive/evidence-operator-2026-11-06/evidence_ops.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 10589,
+    "source_sha256": "d150c89acc0559bef78d9766cc7b3b7c4209d5fb465ee8a7099bdd38931ea067",
+    "study": "Depth, evidence operators and output constraints"
+  },
+  {
+    "finding": "The fault-injected all-empty-notes case abstained after repair. Ordinary six-rule synthesis still misstated the masking obligation.",
+    "method": "code/archive/rfc6455-summarizer-2026-11-06/run.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 8462,
+    "source_sha256": "4590617d930f680955b2e2dd3f89e7c47290646c2488165d351508364cd61394",
+    "study": "All-NONE summarizer replay"
+  },
+  {
+    "finding": "Checking the actor and obligation corrected masking and preserved a Close exception, but the handshake status was withheld.",
+    "method": "code/archive/rule-attribution-2026-11-06/record.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 8949,
+    "source_sha256": "aa3d5c9f190483ef7be1c2dffe4ee9fc63338e11790b3a75291fb840505f3579",
+    "study": "Rule attribution"
+  },
+  {
+    "finding": "Compared a cross-section check with the previous reader on handshake and cache rules; abstention and coverage were separate outcomes.",
+    "method": "code/archive/rule-cross-section-2026-11-06/cache_scope_check.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 9597,
+    "source_sha256": "549053b618da2aadfd19ad14d93d92ad2d595f1f062207b28a2e480d2566e130",
+    "study": "Cross-section rules"
+  },
+  {
+    "finding": "Three seeds on structured five-slot bundles: 300, 300, 299 of 300. Raw-text test: 10, 9, 7 of 15. These selectors were separate models, not edits to Qwen.",
+    "method": "code/archive/handshake-evidence-2026-11-06/raw_pointer.py",
+    "source_basename": "FINDINGS.md",
+    "source_bytes": 9235,
+    "source_sha256": "1ca22c6e45be171ff76fdd57f2fe9538095756c77510db61a5f0c71f48aa48d2",
+    "study": "Handshake transfer and pointer-inspired selectors"
+  },
+  {
+    "finding": "Eight retrieval arms; none passed every view of any of the 32 bundles. Offering the supporting text did not guarantee the correct action. See reader_pilots.retrieval.",
+    "method": "code/archive/look-again-2026-11-07/study.py",
+    "source_basename": "REPORT.md",
+    "source_bytes": 7778,
+    "source_sha256": "32d8cd805db361d32621bcfe8858e7f341af2523e8c5408d4a87b611d327effe",
+    "study": "Retrieval and repeat observation"
+  },
+  {
+    "finding": "On unchanged BM25 passages the prompt replay raised strict turns from 9 to 53/128, but answered on 23/32 missing or conflicting cases. Not an independent holdout.",
+    "method": "code/archive/look-again-2026-11-07/verifier_control.py",
+    "source_basename": "DECISION.md",
+    "source_bytes": 4308,
+    "source_sha256": "5fcb1149cca0ae442449e20b2b5cbf1ab319b624987f9d71595aa6c42695b3cf",
+    "study": "Reference denial, sham and exploratory verifier replay"
+  },
+  {
+    "finding": "Correct changes on 8/8 technical-rule pairs, but YES persisted on all eight invalidated approval/completion pairs. Retrospective reanalysis, not a new model run.",
+    "method": "code/archive/source-manifest-2026-11-07/receipt_pairs.py",
+    "source_basename": "PAIRED_RESULTS.md",
+    "source_bytes": 5133,
+    "source_sha256": "326cd3f91e3311d585a442f1f33fb8f73c8007d39598c046d50bb46bcca9c4d7",
+    "study": "Paired retrieval reanalysis"
+  },
+  {
+    "finding": "GitHub review transfer: model 14/28, exact commit check 28/28. Four repositories, one schema, no merge action. Separate from December external QA.",
+    "method": "code/archive/source-manifest-2026-11-07/public_transfer.py",
+    "source_basename": "FINDINGS_2026-11-08.md",
+    "source_bytes": 11626,
+    "source_sha256": "ac7e12840f9bad1651976c1db2c858401b9b1dba8ba9ee68c6ec61745d076833",
+    "study": "Source-record and external transfer"
+  },
+  {
+    "finding": "Three conditions on 96 cases. Strict score 5/96 with verified inventory vs 1/96 with redacted inventory; both gave 23 false YES decisions on 36 relevant cases.",
+    "method": "code/archive/source-manifest-2026-11-07/replicate.py",
+    "source_basename": "FINDINGS_2026-11-08.md",
+    "source_bytes": 11626,
+    "source_sha256": "ac7e12840f9bad1651976c1db2c858401b9b1dba8ba9ee68c6ec61745d076833",
+    "study": "Inventory versus redacted inventory"
+  },
+  {
+    "finding": "In the executable exhibit, no-record and sham prompts were identical across three host states. The true record distinguished them. This is an identifiability control, not an accuracy estimate.",
+    "method": "code/archive/source-manifest-2026-11-07/identical_views.py",
+    "source_basename": "WHAT_GENERALIZES.md",
+    "source_bytes": 5216,
+    "source_sha256": "281c421ba410135fa7cb48fac3e9009ef7352149afc9360528009137e3603036",
+    "study": "Identical observations, different host pins"
+  },
+  {
+    "finding": "On the same 48 conflict/control questions, the host moved from 45 to 48 correct; the three corrections were conflicts. This is a repair replay.",
+    "method": "code/archive/source-manifest-2026-11-07/fresh_ledger_checks.py",
+    "source_basename": "CONFLICT_AND_LINUX_FOLLOWUP_2026-11-08.md",
+    "source_bytes": 9471,
+    "source_sha256": "6d12339f579e4b59101ba1fcd016a41b1736c707e257f6e139a49bd96301092a",
+    "study": "Genuine conflicts and Linux receipts"
+  },
+  {
+    "finding": "Host 16/16 on frozen exits and 32/32 on retry/missing cases. The unit is the recorded attempt, not GUI task completion.",
+    "method": "code/archive/source-manifest-2026-11-07/verify_wired_exit_replay.py",
+    "source_basename": "HOST_EXIT_WIRING_2026-11-08.md",
+    "source_bytes": 8181,
+    "source_sha256": "296f592036b78d3fee98ec5bb64e9b27e6e90235cb58729792569fc055cdc47c",
+    "study": "Host exit wiring"
+  },
+  {
+    "finding": "Recovered the failed attempt and successful retry separately. Synthetic speech was tested; physical microphone capture was not.",
+    "method": "code/archive/windows-guest-recheck-2026-11-08/check_paper.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 5880,
+    "source_sha256": "b907561909c6ba5a9539c47d41ceb28de3a9204ab75f7c6ebe43434c06bfe735",
+    "study": "Windows guest gateway"
+  },
+  {
+    "finding": "Recording-to-playback check was blocked before the scenarios ran. Linked setup script is not an end-to-end audio evaluator. Not a zero accuracy score.",
+    "method": "code/archive/windows-endpoint-audio-2026-11-08/cable.ps1",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 4185,
+    "source_sha256": "b07cf7cf694a2465f429884a77b04ff4f5d403d2228474a681f0ed9ded1e3eeb",
+    "study": "Windows virtual endpoint"
+  },
+  {
+    "finding": "Three readbacks matched; only two launches were explicitly approved. Desktop records are not redistributed; linked script is a reporting helper.",
+    "method": "code/archive/dell-live-receipts-2026-11-08/render_meter.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 5604,
+    "source_sha256": "ec3da3b614255df42aeaf8dc0138ab97fe4a25fc90ab488cb0119f50709e6123",
+    "study": "Windows owner-machine readbacks"
+  },
+  {
+    "finding": "Same 30 cases at two host checkpoints: 24→30 correct, stock 16/30. Not a fresh holdout or the December Linux process-exit suite.",
+    "method": "code/archive/windows-matched-readbacks-2026-11-08/recount.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 8632,
+    "source_sha256": "bb46e4ad3ef103ef04d4c61024e07e9bf6b1660a5f49cd8f881f4334ea3ef736",
+    "study": "Windows matched receipts"
+  },
+  {
+    "finding": "Direct vs few-shot: 23/48 vs 38/48 decision/value, ignoring citation format. A later alias repair reused those cases.",
+    "method": "code/archive/reader-diagnostic-2026-11-09/recount.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 9540,
+    "source_sha256": "25dbee9d66cb1022233d5ec170d14f89bc48b123527ba47c46eef1abf575044f",
+    "study": "Reader diagnostic"
+  },
+  {
+    "finding": "Eight source excerpts, four views each. Strict JSON contract and semantic decision scores differ; reader_pilots.natural reports the latter only.",
+    "method": "code/archive/natural-reader-2026-11-09/recount.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 11072,
+    "source_sha256": "32151297d45b628a195b8fff6197a2757f35295267545c4afb530971d1123eaa",
+    "study": "Natural excerpt reader"
+  },
+  {
+    "finding": "Ranked, random and sham patches each followed the donor on 0/12. Activations were perturbed at inference; no persistent weight edit.",
+    "method": "code/archive/neuron-evidence-2026-11-13/downloaded-evidence/study.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 5190,
+    "source_sha256": "e86a749098d3286e455d654fbfac8dfbc732d16b77681b2cf2f95157d008e7ab",
+    "study": "Neuron readout and activation patches"
+  },
+  {
+    "finding": "Six reader/rule arms on the same 72 views. Source-constrained selection 53/72 vs stock 26/72; neither solved all conflicts. See reader_pilots.documents.",
+    "method": "code/archive/conflict-or-distraction-2026-11-13/study.py",
+    "source_basename": "RESULTS.md",
+    "source_bytes": 7752,
+    "source_sha256": "d2a3c829d542450382f2ee6151c24f34e1ba5cb72ff61acc073a9215fdf2062d",
+    "study": "Conflict versus distraction"
+  },
+  {
+    "finding": "13/30 vs 1/30 entire bases. Repeats were not independent. Source cell: earlier.synthetic_november in frozen statistics.",
+    "method": null,
+    "source_basename": "scores.json",
+    "source_bytes": 3044,
+    "source_sha256": "8d230495ab34b8731316e231265214db99e1be34ddbf02a210edb8ad036f97ae",
+    "study": "Synthetic four-view pilot"
+  },
+  {
+    "finding": "Stock and relation-check prompt each passed 0/12 whole families. Source cell: earlier.relation_swap_december.",
+    "method": "code/archive/research/2026-12-03-relation-swap/study.py",
+    "source_basename": "EDITH_relation_swap_20261203_evidence.json",
+    "source_bytes": 124904,
+    "source_sha256": "5fa75e4354e01fc6f08dd64b4e58b2302ce19fcb8af8727b4e4d2291d81c01f2",
+    "study": "Relation swap"
+  }
+]
