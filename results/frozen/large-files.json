@@ -1,0 +1,30 @@
+[
+  {
+    "bytes": 70739555,
+    "location": "owner's machine",
+    "name": "pack-95212b53f07dd4116e61d561c11e836c2de084fb.pack",
+    "purpose": "November model research; not released",
+    "sha256": "45c23142a6e57db76ae844c1dd8050ecf94cac3f8e85bb562806b85d79f41ee9"
+  },
+  {
+    "bytes": 2497280640,
+    "location": "owner's machine",
+    "name": "scratch-model.gguf",
+    "purpose": "November model research; not released",
+    "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328"
+  },
+  {
+    "bytes": 2497280544,
+    "location": "owner's machine",
+    "name": "candidate-Q4_K_M.gguf",
+    "purpose": "November model research; not released",
+    "sha256": "4342967643de4121373a7b79dd16efbb1fd6d9c657eed12b0a5d55ee4765719a"
+  },
+  {
+    "bytes": 2497280448,
+    "location": "owner's machine",
+    "name": "stock-Q4_K_M.gguf",
+    "purpose": "November model research; not released",
+    "sha256": "4f41f3e23c2b916c5e169511f7869788b2a8d5582d95687318c461b820ab50ef"
+  }
+]

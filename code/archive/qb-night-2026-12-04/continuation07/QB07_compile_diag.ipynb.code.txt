@@ -1,0 +1,5 @@
+from pathlib import Path
+p=next(d for d in (Path.cwd()/'qb07-recovery',Path.cwd()) if (d/'guest_replay.py').is_file());o=p/'qbext05'
+for f in (p/'recovery-run.log',o/'q4-build.log'):
+ if f.exists():print(f.name, f.read_bytes()[-3600:].decode('utf8','replace'))
+

@@ -1,0 +1,23 @@
+from pathlib import Path
+import json,sys,time,subprocess
+root=next(p.resolve() for p in (Path.cwd(),Path.cwd().parent,Path.cwd()/'qb06-run') if (p/'guest06.py').is_file());o=root/'qbext05'
+assert root.name=='qb06-run' and sys.platform=='linux'
+r=json.loads((o/'completion-supervisor.json').read_bytes());print('RECEIPT_STAGE',r['stage'],'utc_unix',time.time())
+print('RECEIPT_BLOCKS',[(k,v['status'],v.get('detail','')[:110]) for k,v in r['blocks'].items()])
+print('RECEIPT_BUILD',{k:v for k,v in json.loads((o/'q4-build.json').read_bytes()).items() if k in ('sha','binary_sha256')})
+for p in Path('/proc').iterdir():
+ if not p.name.isdigit():continue
+ try: a=[w.decode(errors='replace') for w in (p/'cmdline').read_bytes().split(b'\0') if w]
+ except OSError:continue
+ if not a or not ('--served-model-name' in a or '--alias' in a):continue
+ ident=a[a.index('--served-model-name')+1] if '--served-model-name' in a else a[a.index('--alias')+1]
+ if not ident.startswith('qb05-'):continue
+ print('RECEIPT_LAUNCH',p.name,ident,'eager','--enforce-eager' in a,[(k,a[a.index(k)+1]) for k in ('--max-model-len','--gpu-memory-utilization','--max-num-seqs','--dtype','-np','--reasoning') if k in a])
+for p in sorted(o.glob('*.jsonl')):
+ if p.name.startswith(('qwen','ministral')):
+  # Count only complete terminal JSON records; do not print any predictions or questions.
+  rows=[json.loads(l) for l in p.read_bytes().splitlines(keepends=True) if l.endswith(b'\n')]; print('RECEIPT_ROWS',p.name,sum('reply' in x for x in rows),sum('error' in x for x in rows))
+print('RECEIPT_GPU',subprocess.check_output(['nvidia-smi','--query-gpu=memory.used,utilization.gpu','--format=csv,noheader'],text=True).strip())
+print('RECEIPT_POLICY',json.loads((o/'final-policy06.lock').read_bytes())['qwen35_total_remaining_launches'])
+
+

@@ -1,0 +1,12 @@
+from pathlib import Path
+import hashlib,json
+p=Path.cwd(); assert p.name=='neuron-pilot-output'
+m=json.loads((p/'manifest.json').read_text()); sha=lambda b:hashlib.sha256(b).hexdigest(); out={}; hashes={}
+names=['RESULT.json','environment.json','freeze.json','rows.jsonl','gate.json','selected.json','patches.jsonl','study.py','inputs.json','all-channel-rank.npy']
+for n in names:
+ b=(p/n).read_bytes(); hashes[n]=sha(b); assert hashes[n]==m[n],n
+ if not n.endswith('.npy'):out[n]=b.decode('utf-8')
+log=(p/'run.log').read_bytes(); after={'size':len(log),'original_sha256':m['run.log'],'observed_sha256':sha(log),'accepted_as_primary_evidence':False}; print('LOG EXCLUDED',after)
+target=p/'EDITH_neuron_evidence_20261113_results.json'; pack=json.dumps({'text_files':out,'hashes':hashes,'log_exception':after}).encode();
+with target.open('xb') as f:f.write(pack)
+assert sha(target.read_bytes())==sha(pack); print('RESULT PACKAGE',target.name,len(pack),sha(pack));print('FULL MAP',hashes['all-channel-rank.npy'])

@@ -1,0 +1,79 @@
+[
+  {
+    "bytes": 28945,
+    "custody": "owner's machine",
+    "file": "EDITH_QWEN_RESEARCH_REPORT.md",
+    "sha256": "416253cba7131c49410c5a9c09a5cfff038ec2510a93f99a564c910fe8c076af",
+    "study": "first-adapter"
+  },
+  {
+    "bytes": 29438,
+    "custody": "owner's machine",
+    "file": "EDITH_LAYER_UPDATE_RESEARCH_FINAL_2026-11-05.md",
+    "sha256": "82950577212f4c83b817b4b112b23c5865e883f4048d029bb5403963dd143a6c",
+    "study": "adapter-quantization"
+  },
+  {
+    "bytes": 13370,
+    "custody": "owner's machine",
+    "file": "RESULTS_AND_NEXT_STEP.md",
+    "sha256": "38fe721fd441896e549d20155211406ebebe2ae482325a13869d018009ecbf21",
+    "study": "direct-edit"
+  },
+  {
+    "bytes": 8889,
+    "custody": "owner's machine",
+    "file": "RESULTS.md",
+    "sha256": "38140bdd8cfd7e1fd1db5db008a040615291f6cd87c65f4b52de6360b87eaa04",
+    "study": "block-removal"
+  },
+  {
+    "bytes": 10658,
+    "custody": "owner's machine",
+    "file": "FINDINGS.md",
+    "sha256": "e402db3ca8c919a8a848f686b84d4321b2b0036546cad4ce7ef13218e004cd69",
+    "study": "head-muting"
+  },
+  {
+    "bytes": 10589,
+    "custody": "owner's machine",
+    "file": "FINDINGS.md",
+    "sha256": "d150c89acc0559bef78d9766cc7b3b7c4209d5fb465ee8a7099bdd38931ea067",
+    "study": "json-constraint"
+  },
+  {
+    "bytes": 5190,
+    "custody": "owner's machine",
+    "file": "RESULTS.md",
+    "sha256": "e86a749098d3286e455d654fbfac8dfbc732d16b77681b2cf2f95157d008e7ab",
+    "study": "neuron-patches"
+  },
+  {
+    "bytes": 9540,
+    "custody": "owner's machine",
+    "file": "RESULTS.md",
+    "sha256": "25dbee9d66cb1022233d5ec170d14f89bc48b123527ba47c46eef1abf575044f",
+    "study": "reader-pilot"
+  },
+  {
+    "bytes": 8632,
+    "custody": "owner's machine",
+    "file": "RESULTS.md",
+    "sha256": "bb46e4ad3ef103ef04d4c61024e07e9bf6b1660a5f49cd8f881f4334ea3ef736",
+    "study": "windows-conflicts"
+  },
+  {
+    "bytes": 5604,
+    "custody": "owner's machine",
+    "file": "RESULTS.md",
+    "sha256": "ec3da3b614255df42aeaf8dc0138ab97fe4a25fc90ab488cb0119f50709e6123",
+    "study": "dell"
+  },
+  {
+    "bytes": 124904,
+    "custody": "owner's machine",
+    "file": "EDITH_relation_swap_20261203_evidence.json",
+    "sha256": "5fa75e4354e01fc6f08dd64b4e58b2302ce19fcb8af8727b4e4d2291d81c01f2",
+    "study": "relation-swap"
+  }
+]

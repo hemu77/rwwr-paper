@@ -1,0 +1,12 @@
+\multicolumn{8}{l}{\emph{Host (one deterministic replay)}}\\
+Host lookup & --- & --- & 16/16 & 32/32 & 48/48 & --- & --- \\
+\midrule
+\multicolumn{8}{l}{\emph{Main study}}\\
+Qwen3-4B & BF16 & off & 12/16 & 19/32 & 31/48 & $1.53\times10^{-5}$ & $3.05\times10^{-5}$ \\
+Ministral 3 3B & BF16 & off & 13/16 & 17/32 & 30/48 & $7.63\times10^{-6}$ & $2.29\times10^{-5}$ \\
+Qwen3-4B & BF16 & on & 11/16 & 16/32 & 27/48 & --- & --- \\
+Qwen3-4B & Q4 & off & 15/16 & 25/32 & 40/48 & --- & --- \\
+Ministral 3 3B & Q4 & off & 16/16 & 29/32 & 45/48 & --- & --- \\
+\midrule
+\multicolumn{8}{l}{\emph{Follow-up}}\\
+Qwen3.5-4B & Q4 & off & 14/16 & 21/32 & 35/48 & --- & --- \\

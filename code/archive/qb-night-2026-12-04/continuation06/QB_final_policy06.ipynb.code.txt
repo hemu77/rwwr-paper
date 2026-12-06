@@ -1,0 +1,10 @@
+from pathlib import Path
+import hashlib,subprocess,sys
+root=next(p.resolve() for p in (Path.cwd(),Path.cwd().parent,Path.cwd()/'qb06-run') if (p/'guest06.py').is_file())
+assert root.name=='qb06-run' and sys.platform=='linux'
+upload=next(p for p in (Path.cwd()/'last_attempt06.py',root/'qbext05/last_attempt06.py',root/'last_attempt06.py') if p.is_file())
+assert hashlib.sha256(upload.read_bytes()).hexdigest()=='c7620dc0e3d027e2e4f3c1dec1f92d62025138b794f6567c5ad45002b9bc2073'
+# Include run root for the frozen sibling imports (not the case key).
+proc=subprocess.Popen([sys.executable,'-u','-c',"import runpy,sys;sys.path.insert(0,'.');runpy.run_path(sys.argv[1],run_name='__main__')",str(upload.resolve())],cwd=root,stdout=(root/'policy06.log').open('a'),stderr=subprocess.STDOUT,start_new_session=True)
+print('Policy worker PID',proc.pid, 'inspect policy06.log and completion-supervisor.json for acceptance')
+

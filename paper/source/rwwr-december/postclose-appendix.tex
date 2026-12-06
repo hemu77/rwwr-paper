@@ -1,0 +1,23 @@
+\CatchFileDef{\nrmore}{rwwr-december/followupnatural.tex}{}
+\CatchFileDef{\erextra}{rwwr-december/followupexternal.tex}{}
+\CatchFileDef{\pairmore}{rwwr-december/followupmatched.tex}{}
+\section{Qwen3.5 follow-up}\label{a:followup}
+After the main study had closed, we tested the same frozen inputs in a separately logged Qwen3.5 follow-up. The main-study BF16 attempt never returned a prediction; its cells and multiplicity correction remain unchanged. For BF16 we specified a startup-oriented vLLM preset with a longer readiness window, holding the checkpoint, requested precision, prompt and decoder contract fixed. For Q4 we specified the same loader source and binary as the main-study Q4 rerun, with separately pinned weights. Both modes had to pass serving health checks, outside the study items, before any experimental dispatch. No checkpoint was selected by its accuracy. Across the two requested formats we obtained \qbNewReplies{} completed replies, all at Q4; the follow-up BF16 attempt again returned no prediction. Nonresponses are not errors of factual selection.
+\begin{table*}[ht]\centering\small
+\begin{tabular}{lr@{\hspace{1em}}rrrrrrrr}\toprule
+Format & Replies (all tasks) & \texttt{000}&\texttt{001}&\texttt{010}&\texttt{011}&\texttt{100}&\texttt{101}&\texttt{110}&\texttt{111}\\\midrule
+\nrmore
+\bottomrule\end{tabular}
+\caption{Qwen3.5 follow-up, thinking off, on the original revision items. Arm codes match \tbl{tab:figure-arm-intervals}. A numeric cell requires complete coverage of every view for all \qbN{} lineages. Replies include external and exit tasks; serving health checks are excluded.}\label{t:newnat}\end{table*}
+\begin{table*}[ht]\centering\small
+\begin{tabular}{llrrrr}\toprule
+Format & External population & General & General + grammar & Quote-or-abstain & Quote-or-abstain + grammar\\\midrule
+\erextra
+\bottomrule\end{tabular}
+\smallskip\par
+\begin{tabular}{lrr@{\hspace{1em}}rrrr}\toprule
+ & \multicolumn{2}{c}{Recorded exits} & \multicolumn{4}{c}{Matched full-arm revision lineages}\\
+Format & Original & Retry/missing & Qwen3.5 only & Qwen3 only & Both correct & Both wrong\\\midrule
+\pairmore
+\bottomrule\end{tabular}
+\caption{Follow-up only, not part of the preregistered Holm families. External scores are strict, out of \qbNExt{} items each. Paired comparisons use the same lineages and the same format for both readers. Qwen3.5 BF16 returned no predictions, so it has no row.}\label{t:newext}\end{table*}

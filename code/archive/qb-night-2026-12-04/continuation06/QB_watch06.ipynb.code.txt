@@ -1,0 +1,18 @@
+from pathlib import Path
+import sys,time,json,subprocess as sp
+assert sys.platform=='linux'
+p=next(x.resolve() for x in (Path.cwd(),Path.cwd().parent,Path.cwd()/'qb06-run') if (x/'guest06.py').is_file());o=p/'qbext05'
+def rd(path):return json.loads(path.read_bytes()) if path.exists() else {}
+status=rd(o/'parity-evidence-status.json');m=rd(o/'ministral-byte-log-status.json')
+snapshot=rd(p/'QB_ext05_frozen_summary.json')
+running={}
+for suf in ('parity-evidence06.lock','ministral-byte-log06.lock'):
+ if (o/suf).is_file():
+  pid=int((o/suf).read_text().strip());pp=Path('/proc')/str(pid);running[suf]=pp.exists() and not (pp/'stat').read_text().split(') ')[1].startswith('Z')
+proof=[]
+if (o/'q4-hardware-observations.ndjson').exists():
+ for line in (o/'q4-hardware-observations.ndjson').read_bytes().splitlines():
+  x=json.loads(line);proof.append([x['server'],x['gpu_delta_mib'],x['model_buffer_mib'],x['offloaded_layers']])
+res=dict(utc=round(time.time()),main=status.get('stage'),repair=m.get('stage'),repair_blocks=m.get('blocks'),archives_at=snapshot.get('utc_unix'),transport_sha=snapshot.get('sha256'),log_lines=snapshot.get('rows'),workers=running,proof=proof,gpu=sp.check_output(['nvidia-smi','--query-gpu=memory.used,utilization.gpu','--format=csv,noheader'],text=True).strip());print('WATCH_RECEIPT '+json.dumps(res,separators=(',',':')))
+
+

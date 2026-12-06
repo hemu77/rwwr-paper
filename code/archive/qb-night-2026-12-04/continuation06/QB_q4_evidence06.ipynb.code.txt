@@ -1,0 +1,13 @@
+import json,re,sys,time
+from pathlib import Path
+assert sys.platform=='linux'
+p=next(p for p in (Path.cwd(), Path.cwd()/'qbext05',Path.cwd()/'qb06-run/qbext05') if (p/'q4-build.json').is_file())
+for name in ('qwen3-4b-q4-0-server.log','ministral3-3b-instruct-q4-0-server.log'):
+ q=p/name
+ if q.exists():
+  lines=q.read_text(errors='replace').splitlines()
+  print('Q4_DIAGNOSTIC', name, len(lines),'lines')
+  print('\n'.join(v[:330] for v in lines if re.search(r'offload|CUDA|device|memory|buffer|backend|fatal|error|warning',v,re.I))[-11000:])
+  print('END_Q4', ' '.join(lines[-3:])[:550])
+
+

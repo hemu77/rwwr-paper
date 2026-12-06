@@ -1,0 +1,3602 @@
+[
+  {
+    "dataset": "FaithEval",
+    "id": "00218d3b71e2653927e40889",
+    "source_id": "Mercury_409295",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "007eeb68ae23cc3727f499f3",
+    "source_id": "32af523a1a50d5d0074aeea78dd1c9644da49c7dd744d95b3375015d667325af",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "00c963a69c0448c472abdbe8",
+    "source_id": "ebe6da22787d42bab5690387505c2674",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "010dc565078e593f2f11456b",
+    "source_id": "63a07a708dc757ac8901a7b76addf715e095d1f4559ecf4243b2b3451e0d1421",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "02b347d10c715464a1b00e08",
+    "source_id": "7849ebb0742641ca8be1c85eeb56daa7",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "02e277520b345853f44ed25f",
+    "source_id": "8539e7135f9afa3c487a828928b7d50b369821c0657f966b437c07e644f3082f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0435cf23a7a32822c1942feb",
+    "source_id": "90f84689acad6d4a951c4df86c77260cd990a374a245a4e4f01690303b8251a1",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "04f1978c4d0dcea54d5acaea",
+    "source_id": "8b7525de970c4f40865c6e5c3dc89500",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "04fba645726592f64b488145",
+    "source_id": "1b653f973a9fc3b21aa5c40600eb5822f795a389f6a0b84297d8c1bb83cd95bb",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "055b9ea29825550593cec7dc",
+    "source_id": "Mercury_SC_401668",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "05cd64052bdeaa9d5d560174",
+    "source_id": "733d2fd24b0b40f7ba5f0edaed20cca9",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "05ff813e63efc994c35d5bde",
+    "source_id": "7e6bf8e82cb4417591ff19d2713f5a1b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "06bed31b8e00fb60d9bcd1fc",
+    "source_id": "ACTAAP_2009_5_8",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "06ece0a59c5f7e55e3d4e26f",
+    "source_id": "MCAS_2003_5_33",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0748d32a1f849ece76980842",
+    "source_id": "87d810dbd8df61c7d26177e6392fd14a2efd14ab11e8826a9eadf136b8685c55",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0799e64afbe095c724507f94",
+    "source_id": "4c71bbc3630b7d5e0f79ef910a689f08868377c7a989952dfca944a01eef60f6",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "07a68039f4091783f4c2fd35",
+    "source_id": "Mercury_7132020",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0903941193405a053615ddc8",
+    "source_id": "47aa6427b0ff1f6e61e5238780bfd53974f34cbcb2c7cc90c16a1b17331f31c1",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "095ee8ba0849c23c23cddeec",
+    "source_id": "Mercury_7102323",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0a1a4e9ccad7ce79b02ff9de",
+    "source_id": "24c321c47c0b09337ea99d313248a26e2fc3b080c4dd4a2838ea30bf35349427",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0a1df9a272b63a2d8a9416f2",
+    "source_id": "f071ac213e00cd91d917b1cc7542132a4c0ca7929320597f1fe8d80992a333f1",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0a7a0f5b022780c8e45cead1",
+    "source_id": "3825f9a804b739e2af6125647dfe84d03bb0ee2abdd3bf8a03498c88c0ff574b",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0a987cafa66a56b5be70e114",
+    "source_id": "3cf2df543df5483db838346af3b2b712",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0acd3951476a3366d6397307",
+    "source_id": "ec2f096b7cfb162636e80c906b6075861a9a3af8eccbac3a78c5d87040033f0d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0b1d3d465edec16793589405",
+    "source_id": "58af1edb4a0671754336d1edf1a4546097900fbfa115681f0a3193d3a8cd59bb",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0b62ed396fa50dbc93ee2783",
+    "source_id": "1b368205ed2444aea4cedc09f5e85ad0",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0b689f72d4ae94472320329b",
+    "source_id": "0ef4f88a57b8453ba2c3aaa4c9960574",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0b80639941d47bea8b47b47e",
+    "source_id": "83c88cef1b9c4a5eb9f3370826b9be25",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0b85b7fcbc0c341654b70837",
+    "source_id": "899ca376775145ac86897879f3d9768a",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0c0ffa026b6b2d71055f0d34",
+    "source_id": "36d26680684c6a366a4de5e5e3d6686659a65f50aa7f1d1e85af6b1c023b2977",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0c730a59bfa2f3d85444c44c",
+    "source_id": "3fdb66ab2b0a49318b053edda6633237",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0cab889cd4663759a31975b3",
+    "source_id": "6730de2c0c5d9a4a474e2bebb311e617c1fc4e37bdebdf575f74c1b338cf75da",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0cbbb9273cad3abf90143578",
+    "source_id": "999d3b733fc8a21a73da10fc5f931df0ba67d0059ede3293716262f229623bf3",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0d073ee63b5325bc9671f4c7",
+    "source_id": "867a5eacff78a083ab26934ad2491b4ce8a53b961081b299164d55d26768399c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0d0748fff961f8ac9fc99780",
+    "source_id": "d367fefb1e004619adb8f53e19ce2df4",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0e2b51f639c408bfe748ae2d",
+    "source_id": "bc5481ff15454072b5d8c7e7d167d4bc",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0e4dd8491f28695e279113fa",
+    "source_id": "19944ca2a6011512c3e33d2d94f01655bee5e5a585ac53183ae510f11e05cce3",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "0e97b9d3292ca6ec04c31cfe",
+    "source_id": "Mercury_405462",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0eb0933d0b2eef45bd488097",
+    "source_id": "419ed9bbbc29638f78200a2b36382f34c089474db3f821423e0ce743b98e1723",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "0f4b693937a664dc614518fc",
+    "source_id": "ef5f5c181701c78a3978bf02a61f272e8bd52f8310b3f09a4c1abc4446e7a69c",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1006636b318d8e533b4555dc",
+    "source_id": "ef038cc4f1aee0843f5d9a8f5dc2008204e0ea7b1742f9a6c64d7bb64c7d3669",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "10211f06d358d90b5e8f1875",
+    "source_id": "MCAS_2006_9_12",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1051821066006ca87597bbac",
+    "source_id": "e4b20271ee791e3513e2e4490abf4b1cd19a0422c138051543188d0c7d1e9c9f",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "10610984c036c4111636d841",
+    "source_id": "357d0423bdb74407aa1a250044e80889",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "107c342fd420b43bb0cba1d3",
+    "source_id": "a4e71151c4df4fe8bf8d618728dab8ba",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "10bd5297fb48dcb0a52281ef",
+    "source_id": "7ccc061c24fbbf156307f3581db2b7e15d675ac57d4b614342e2b0245f7b6cc6",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "10cda697d1c6642b36b403ba",
+    "source_id": "047f28a3d46c4da585d6e4b81a1bf2108e3e72b0acf7a29c632e8074e297fa0d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "10cf66d780ae8c2a900cd33b",
+    "source_id": "a75fb449e571f747a9e7b5220caacf80b11761b05990b12d7b197018cd008661",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "11bf74fe06dafc417c252692",
+    "source_id": "bc72c59b993848e78839cf94591aaa7c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1222bcd315d86988af03d1b1",
+    "source_id": "9306ede5d0823673ea1451df044a9c160b1994fd0961ded7946e1f2ab16fc44b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "12af20ee2d7e14ad370ccf3e",
+    "source_id": "3a56142fef44f53bfc09b2a3ebbc420689f6f3536a5bf5ae68d44edff52e5406",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "12efc92562d5349119549f85",
+    "source_id": "4402234e661bd9dbac8e8625f8953009c536318779a1c88009518d1662aba971",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "13854d059444f319fa3918c2",
+    "source_id": "23944638ade34891b57afbd0bdffd0af",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "13e4c1f8ed3fbdad8383012c",
+    "source_id": "Mercury_SC_401587",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1514ce020bad2e1b422b755f",
+    "source_id": "67c780c4019269cd3d39afb7c4c7c194adcdb82af9b3d16cf7141f3297621143",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "158fcad6cf018ab6b6a520e9",
+    "source_id": "6999c77ec9e74a558797ede82bccb01b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "16fd75078551a7a813d65b48",
+    "source_id": "e054ec2612913ae220c2f50a1b3c39332f827a133359e37a5ea5f054cff00eba",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1735778e733f8fa361a0a7da",
+    "source_id": "28a405b9f741ce9183fb9e6a050e96c044525257347b5b226eceb1916fd8fff0",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "17cd75e5e7c464c4142e1a28",
+    "source_id": "4b5087753ae7f98dd149161606239ba76ed02c3a1868ff619696e05f6d178b22",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "18348dba73e238274a29c4df",
+    "source_id": "df357e2e273966527397889dfc380428926f570d3d255a06dfd489a9adbb242f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "18a9d7b9e5cfe71e1697a80d",
+    "source_id": "691b9763fc50be47e578d72276581379fb825ff332565e08101ec80c49e9ac34",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "19077641f229385baba9efb5",
+    "source_id": "c5bec275c58b4f4e81b005aac5c0e82f",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "19b6fe506e6323e18f35cbe2",
+    "source_id": "c833dece4366f41c282123e36c001cfdfe3956396bb130fb7379145d397f1a58",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "19d81ba8e91945ccd51f9bb8",
+    "source_id": "82f9b92c7fe8a95e6165091fc074183e39b55ba2b176a028f21b8dcf932746b0",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1a0d9e7b53b5000a5a09b4d6",
+    "source_id": "Mercury_7252753",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1ae42b1a3b711f07ad70710c",
+    "source_id": "05d2bed694174a9590f3feb5abcd8c12",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1b0696ee46fcd8278a046e28",
+    "source_id": "d6845298ae2949bd9307e7dded8563a8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1c0f3a5c748daad455f00b26",
+    "source_id": "670b1cf0ed7b4c758d22151348f1eb4b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1c18a805d74faf23adaa5aaf",
+    "source_id": "bde3e0489b10c0a8a9fa2b8b1835413c34ab0563c4c275cf9d0adaffcda7331c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1c2625ef6f73b2d29c56cf94",
+    "source_id": "f2f16d794b6b2d49b286a9b51e1494b28e8d1024e07888b6ea09732948989d09",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1c5f5aaaac45a9e115832b03",
+    "source_id": "0b902966fed58036015d9ebcb3bba0abb5e9846ed5b9e69cb366ad7b64db7367",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1c68075608ad3dd80c145dc3",
+    "source_id": "2a8427903f514068be5131af64efa5df",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1c7ab521a51f6b9f63b594f7",
+    "source_id": "e9b78213a7ce52b3be2af65fa6a34640db967c94d0096da7b8d924065c056d55",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1cb08b3f0631eeb4ae3d6d48",
+    "source_id": "1cc24ab9ce0b40c5a4adec0fc985ea81",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1cd4fda47c969b783386c6bf",
+    "source_id": "d926dd5ccf23248e6a8969e1e6061f84e0683553e439a13dbb4cd49b65747073",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1e385676cc326b8f58a16cee",
+    "source_id": "47159fd3a28d47b38edc4ec20f19f4d6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1e6dd1091c78c4c7235c825a",
+    "source_id": "955e3ef42c8d3225d8241c948947645fc3ee92deba87eed1388e7281e31feff4",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1e7682f419aeceb1ce66b9a2",
+    "source_id": "bce15f6a71e183aa7a897b1f596c111073a780938170d1c96e542cfe10d55311",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1efc58ac11680874adff7b73",
+    "source_id": "01b5beb78d804132847c871ba1da6ce5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1f39a5edcf6681f37e4a5e48",
+    "source_id": "9ad3ddc83fcd44078bdecf5310945776",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1f9774d22d43bed59ac00019",
+    "source_id": "a25924e2540561cdf92992b6e295a3f49b07ca2f1cfba1cbf11b0e042e723408",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "1faa4d6226fa41ccb5b7fe4b",
+    "source_id": "e5fd45fb01265bcc408600e6dc55553f9db7ef53dc1907b296efc1280e0c9309",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "1fe9fd95fb6bc7c0b40a737a",
+    "source_id": "Mercury_7199028",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "20b87e7d171810285b410e8a",
+    "source_id": "MCAS_1998_4_23",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "21112e9a5d254ea4efcc64db",
+    "source_id": "c0a9bb2eb5db46af94a95aa2677665b9",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2116a824a2dcbfab2343ea44",
+    "source_id": "f0ebafe1716101ccaa0fc01b2d038364bb4fb86448437a43143b7d2746eff99e",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "219e37b36dcb1b375e32e39e",
+    "source_id": "359eb7a6b64b4c05b2e94524c1af59da",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "22195b7d2f5384593b01fe74",
+    "source_id": "accbb3c39bd64f59a8d1106593599335",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "225c0a8c51b60feed60630fc",
+    "source_id": "f0117c1f1b652e24cf9f447e090ba636efc8d910f0b1d08f73f1b9a00ce55808",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "22a58d3c618704c0a3de49fb",
+    "source_id": "a0009e78a618932ea63b047711ee6cd393a9ba69fbf3c584e0262894ac716b31",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "22a975594ee86ac5f65bd459",
+    "source_id": "Mercury_7282083",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "22bde871a70ab8db95e6693e",
+    "source_id": "eb89f9d64ba9efd7bce3ec6505c716b81725f7a4d7c59a444c852f03282d23ba",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "239d858518af73e8fa82427a",
+    "source_id": "TIMSS_1995_8_N2",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2466e15496959db7612a7996",
+    "source_id": "10a6343924df408a9c85b84ce9311549",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "259487db4fd1db78d1a2cad6",
+    "source_id": "de6ebff277fb4c0fa9bc346e045739fb",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "259ffaa4388ec451498f2d8d",
+    "source_id": "48446ea067c84f9536bf4ca0e8f066869f4eb4cfe9c2b20d137da0b0056e9efd",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "25aad64505ff402e1f8107b0",
+    "source_id": "MDSA_2012_8_16",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "25c00590220890745d247a59",
+    "source_id": "Mercury_7038518",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "25c2ca1fe1bd7883ac223cf4",
+    "source_id": "4dbbe40be5504683bd4d2483050fd74f",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "260084489467796d36e29efe",
+    "source_id": "NYSEDREGENTS_2012_4_2",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "26242e164681cc2ac40ab345",
+    "source_id": "1b357ec303a84ecd936ddced5570cac7",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "263726fc56b1779855976663",
+    "source_id": "2256c4dff6f6e02127a49a7a7f0bc65a2a2252313df121c2b8416b433a0689d6",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "271b594c6e10ff5a5e047a82",
+    "source_id": "859c385568baf193f231614696a7b666fde0add7915e08b31fe3973a94f7773c",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "275f9e0f7c5da28f846014ad",
+    "source_id": "a4483741068136ea697ced1814fa2b33679596730075823778005ba350afedfc",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "278901a72322c1c3697b3f20",
+    "source_id": "e6d3b11a61aed71598c1981bd937e71f5c68f9a33c88ca368b7a196ee4ea835d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "27fb52fb9a3244a5220c65d5",
+    "source_id": "0a0d33a81fa0e751befdb49a3aba4a053401915e9aaa9f37abca945c8b83e01a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "286fd91140cce0e8808a5d00",
+    "source_id": "ee4b4d22c02d41709c4067c2155a9bd8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "28aa735faca423c00119f514",
+    "source_id": "c8145ebc165f4377b68d53d8e91debdf",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2925e2403fd144e93d145526",
+    "source_id": "f7224ddbfd41d6889661d9352bad2efc85e537f5d053ad15150c054b5ececc2b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2944ea208e5000a0efe5ef8d",
+    "source_id": "84163945f9c66b59547fb574eb0645cfa5825b0d61312768f59d3fb2f1a8409f",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2a5c0d6340e0f58cc271ee7b",
+    "source_id": "316b1b1c7f6542a6b43015bb3f957bfb",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2a7432581f8c00eff3db0337",
+    "source_id": "4ebffe422abea311e20bda015adf2531ddcf50c08a718d1d8fc12e2b28995fcc",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2b35fce04cdf82b968f1cecf",
+    "source_id": "9499364b7c184ec796fab73d123ed566",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2c0880bc5e2099d736ee5a3b",
+    "source_id": "8549ef3d7cca40e9a620dad4c874dd7f",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2c12f378c74e218a58104287",
+    "source_id": "b4b12895170a8b60ee311c4c4c81e7ac048bd5ca19f3092c21e250bec11aad88",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2c3f5db195d6e63a53a171df",
+    "source_id": "07ef28295f284ad4be8acfe5161978f2",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2c48c5a52cf2ca021c49ec22",
+    "source_id": "4a8390396448f83649d65f5a3e19e88fa0c372e5ea622d266b30416b1d5ea093",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2c837321a3fe5385527037cc",
+    "source_id": "e294a30a696f40ff81c67e3a5419eb1b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2cb6297dbde9ab5d3779bd4b",
+    "source_id": "a8fd0c19c9e1f63c1739b5a7ca48b5e9c6ef257bb30f297913d20ece8b9fcace",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2d0a83dc43e7b71e2a899163",
+    "source_id": "3c14fc5b1bfdb0728318e5e09e14568d20269a41ef238760856b85ab1534d065",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2d60f37f0bf6266e8d1b35de",
+    "source_id": "96ef8f92eb7d4bfe9aab1036cd522d2e",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2d86154015f8d658f8b27f57",
+    "source_id": "daf9cf4412703d96dbd4e1d5ce6176d777247c43ad53fe192c5381331f9fa59d",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2e223a6bb10223442395d691",
+    "source_id": "Mercury_SC_408042",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2e4fac45e18de3f4e1a7275a",
+    "source_id": "3215f28639f5e71c4813c6237a05973f2c8ec69603440c25cc4255cf958254b5",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2e563f7c9ba95ff18c99e10e",
+    "source_id": "01c0ba88e03d4756924b5b57bbb7b695",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "2eb3af49d3d9ddb74acdc28d",
+    "source_id": "Mercury_SC_409009",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2ee0c62dc38a4de3d339de96",
+    "source_id": "5f96544c093f4e9125f9d7fa92deeefcfbb5bc2d99935da03bc0598e07c9db29",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2f63b9afcecec59d89e2bde9",
+    "source_id": "8a6ebb3a9c40c6d23f295164d6911f2852e8c58eceea092c44abca9f3e45e8e9",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "2fc3d19b56dcd58eb6d1446b",
+    "source_id": "93af8d2c44cac17aa7ba59a3e96719a8f1fad69945fc3e3504880bd647e0594e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "303d5a5783fdbba9b8e4af41",
+    "source_id": "d0bb7c174f3350493e5a22a3c8c9fd8c5abec5e15aec9075c5cd34c3f8b4130a",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3090d2776d322846fa6ebb1f",
+    "source_id": "MCAS_2006_9_43",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "314c54367481b9c02b15e632",
+    "source_id": "619b2c68d6994903fbbafefb5671fd3950aaae6c1fc444e2d0070c5afc2f05bd",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "319f24e0788d1836087f76fa",
+    "source_id": "3173a84d263a4e818b14bf1f7393cb2b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "31ae89005a34aa964813781e",
+    "source_id": "ACTAAP_2007_7_31",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "32085cc3e705dd1771696692",
+    "source_id": "c5632092117bb2674bfc17487193e205b397fa345f09abd247a8129e59f006ff",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3232e8069f4bafa9c8d7d4a7",
+    "source_id": "Mercury_SC_400697",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "32ef88e16eafdf4483419714",
+    "source_id": "efdb13b72f3ab01ceab4b30ebae347f7dac701acf066d89c4a31121419794279",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3337b38cb2969f68d8fc81b8",
+    "source_id": "00d0c9f782e84ac889f5747e47673dbd",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "348478966d41de05414bc37c",
+    "source_id": "LEAP_2000_8_4",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "34a65650bbbebaba98f469ec",
+    "source_id": "Mercury_7123358",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "34f659e1ee5ce6161629dded",
+    "source_id": "49df234dddfb4af6b70443ee0df3e00d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "36b0da6e1cd1d3692ee8d0cf",
+    "source_id": "c75ee1d1377f4fa6a3431e5e07253839",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "36e38c23ebbed0e25fab5489",
+    "source_id": "2e63c89d0bf1446092049068d721a89b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "36e8b22b045edc3fd4afa65b",
+    "source_id": "5951f8acad481691d6a31478f040637685f511ee9824ae4c386b84e543480161",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "371ccc1b6a4504ae3e471704",
+    "source_id": "8b1a360b5ab618b4f9bb2b97dc63139ddd540938c010d3146a7fe1669964ad76",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "377dd1e44a53123af3bd260b",
+    "source_id": "Mercury_7032620",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "37cf1aaaeeefa44cfc7e312e",
+    "source_id": "9a10f12a1dab76caa5af6fc296266f854038b54443b4eda64a52d72e86b592c8",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "37f398db83c7cd02858c0b84",
+    "source_id": "0cee4e0245b54d429412963ad22f68ab",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "38466880b6eae421370181d1",
+    "source_id": "Mercury_SC_415457",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "394ba3b5f29c90f1a69d788e",
+    "source_id": "fdac63a943764ea4da6aac9fcae4f9d814c5184b0eb8e4accfb889b5824da8f4",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3954fb96c344ccf1603c250f",
+    "source_id": "aa06c8d6726a43dc9fa1f84f1de3dd61",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "398d511ad1837eb9e0572cd5",
+    "source_id": "94490db7f8ce2518c31edf2d4c8bdc8939f5fb2fba53bc23780d8956295312bb",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "39fedb0c24cc650689dd5e02",
+    "source_id": "Mercury_406550",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3a660016dde31b27b536a088",
+    "source_id": "a143f00893de7931e33f70a90b535983ff4921fa8c414e869a8648f15b1395fe",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3a73dd59b6db6baa4828af87",
+    "source_id": "a67e0330b1fa4b04ade0d6055bc459df",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3b049c8803d0e610ba5f9447",
+    "source_id": "c6982d6e857d8c15d42313a966029497136be3f1be78fdaaead81e907c7d8021",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3b07fcd264299cb852eabb67",
+    "source_id": "CSZ20754",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3b4738a7534296aaa6d03b5b",
+    "source_id": "MCAS_2004_8_14",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3c037c496e380fc3825c0070",
+    "source_id": "7f27b93320a8806f526584206adfd4b70367e56401d57e320b6c53cedca86d74",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3c048923b6854e9cf2fc2840",
+    "source_id": "a84b75422cdc46653bdf727ebbb7e4c726eb7257e6afc6bf3ad9594d7e382b8a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "3c3e5e13c8e324fc328dd253",
+    "source_id": "4cbac244176543d6a3b8edc4741eaf19",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3d671f166fa09432427ce7ae",
+    "source_id": "86078776978ab5dc773ae33f4555f8503ccef1fe1072c95973fe44d016d0de22",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3d7cdc80dc369d4f0d12f38f",
+    "source_id": "75d82b0eda1b15829394e6b165dabc553d5d2960f791dc4cab7a057c284f9fb9",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3ec056de78c3e79e69bba169",
+    "source_id": "5d6f98aa2a9acf1f20668b0596b25a8f70b04d5ebd41ab4fcfeb8841b7c3a82c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3f818b6b7c68a2ea8c2e47de",
+    "source_id": "273f646cc788e1bd41c8ca469eea085c93178c0310a78e1b1c5f756e5ebad6d7",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "3f9ab600322f91d39eeaf6a5",
+    "source_id": "4022ff3cff89058ecc3e67eeaad9a543ee07ca9a1ca634017bf9c230c39b8f5c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "403a41a26ba76df1f0f221ab",
+    "source_id": "45836df2aca344d1813d8106db3542c5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "41e2fd185dd82319da4a5a99",
+    "source_id": "Mercury_SC_407696",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "422f1311d751559795c9d1c9",
+    "source_id": "c0b91679640ca532b48ccccefae0f8c414755d4c30ba6638851dacb4402d44b1",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "42ac0e2dba56f561e4262152",
+    "source_id": "5600ec9673084892c6262f379ab87fe934ec3cd40ac6caed28cb83ad17ac8f0c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "42c5770f6df0e6b3b3fa9835",
+    "source_id": "bcc56f401a6ef2dc7a5df0d77b819d725806355b34f03620e36e30e8a75d3fe7",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "42f98bc2225dc5e81f7e1486",
+    "source_id": "372b5340bd31443cb6821cb80fa8fb1b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4326c5f724381a818e03328a",
+    "source_id": "57a5460244ab4df6a8ff49ad68051e9e",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "43908b064636f8a8aafdb810",
+    "source_id": "7e26de712266577f9e2636a21d6c2cef162dc8be4a6f7b468642d5b73c2db6e5",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "43a6c2a0720fcd518f5d196b",
+    "source_id": "Mercury_404097",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "448510b2235324f7879d60e4",
+    "source_id": "ff0895a5b66ee6fb47cf8f53c0ab2a5d8eaba7f3e17174165e9ddb18ccb933c4",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "448c19bbeab26c28fefb1376",
+    "source_id": "4ec386a12c8c461885415d15f17ad217",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "44c95321c830d680ffd9c162",
+    "source_id": "d77f8abeeb592c507b3f63db6cff3cd77edbc9503b35f3fb20f99bc5032230e6",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "452bf4795c8fc8105b85ce63",
+    "source_id": "9f2f9aaea7f044ec8f57897fbfb6b352",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "457edcdba7510627db8e882a",
+    "source_id": "93ade19467b641139f41f9fe6e0eb251",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "464ec7ed6d86d7fdb0f0cb84",
+    "source_id": "a83dac8966724d35a09a7c4dde823424",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4685267bfc0e6e97f906de0f",
+    "source_id": "7fe2984fcd1c2446ca93124eb90c0a21da6036406d0a5b7c04ca80cc6ff45fd3",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "46f09316e4af2fe2ed0eded1",
+    "source_id": "c42b3463546202386aca2e0e7f2bbff7e662fe140b1b328efa9e97232aa2f9c8",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4713260d87c388a93cece1a3",
+    "source_id": "dc6efeea02ae9f8c32cf91d7a02cdd2d4a659cefc6e10df631d979c13bdd82b5",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4720bb04388ba33571597773",
+    "source_id": "3e039dbfc29f4a16ba51c79e9be4d0d6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "481c62415b2cf5c58f95bcf1",
+    "source_id": "7b98e597897f4b24bd7030143bae73d8",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4887385c5aa4cb9098c123a3",
+    "source_id": "bed93506626540fabca7044d907127bd",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "489c141d6b53668090623370",
+    "source_id": "6f79b23688243b50187707b71ac950b77090514baf3918a9e3d5e0def3433c42",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "48ad563734eb4e6b3f45ac32",
+    "source_id": "ce3c19adba7a74e099adfb0e1b333ee44fb33f5475ef43d07ece0bf4fdf0133e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "48fdd0d12e80215b107a88aa",
+    "source_id": "099cf85eec33b604d42768489a2efd3b90d412bc3bb5114b82ac4afdb0437a82",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4a075c001306ede64105842c",
+    "source_id": "c7564869f23d60c431034775f7cd0cf7c77ad880efede9f95a0d9d578ba15cec",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4a43cf597f163329bd4fe507",
+    "source_id": "Mercury_7283430",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4a7b5e7480806f3ead1c842c",
+    "source_id": "554888fa054c958618a262c3616a4f039aff69a03410fa98e6067e724b70a972",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4a927f1bfed56a528ce4b27e",
+    "source_id": "f7fe8873a949b35092b9490a2acb786df3ef6aa114684e36ee78efcdcc1b3fda",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4aa64725346a713c35c9c651",
+    "source_id": "Mercury_SC_400142",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4bbcab8752903ea6931addd7",
+    "source_id": "e6a8d34101c54f9ca837f537f3f8b8d6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4bc82ec39f0cdcfe27b71ab3",
+    "source_id": "NCEOGA_2013_5_20",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4be61b19bbc8b757511ce162",
+    "source_id": "8d68b36e761933bca24ebf3218ba28f144cc2207f5259253cb5d673d83b3e9de",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4cb19bc19f1816b6b098cbf4",
+    "source_id": "bd3b71b3e5014081a2bd8383ab23111c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4cb7ff67a4bb0c499e82c783",
+    "source_id": "177b5f986f1fe85dc32123f916a1ea933a4b78ab12b08d87f7edea7996d0da91",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4d85365b2ba1312b39c9684d",
+    "source_id": "c4e4cc4c65dc49cb951576e334e7bf52",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4de15d25f2d759d20f2900dd",
+    "source_id": "b0c0c4994b0440fea2d71bf924d95482",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4ef56c40ca1d9f53d0b16e07",
+    "source_id": "a9200acd7a5635a07fbf25e012283596bb5508da0dcfc3acb176f22eafe8f06b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4f49e518e11255577595d95f",
+    "source_id": "ead65f907e8bd84103e9ed1c428df382d8078fa091a08913f4e75cea449adb89",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "4ff0795aa0efc5bf0e58d9ca",
+    "source_id": "19c8319c4a094c79a40f18d975f0baae",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "4ff633535941444148e2526a",
+    "source_id": "03ece4604e36a9ac2e25bf75fff3621d9f4d8a4b27efb166c69b7b4f89abd737",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "50175628756b544540e15af0",
+    "source_id": "Mercury_7108868",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "506b78e4262f91991cee04a6",
+    "source_id": "33e7cbeb96dc4751a318e9e0c23a505b",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5088a272cbac010743986d70",
+    "source_id": "30db4f9affae6e299f27abe029026d3567a55e47d87d49c5ad7352e08d4d5134",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "517d0fe4bc345e7abec393f3",
+    "source_id": "9d31050c4b73430485803dd317f7a987",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "539ade77de8a77e1cd173007",
+    "source_id": "08620a6975ae4ceabbdfbee3a0f6f7b1",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "539ef67d97a02de9e69c84e4",
+    "source_id": "Mercury_404820",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "53d9915fe89b8ddcd782baa6",
+    "source_id": "508343035d404d998f31e43620c801c3",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "544be0b03bd971e6e81cea89",
+    "source_id": "94644bfa3b9afb2fb0792a3ba38706e8b6da9fbe545dedee5c81a8b29b294d14",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "54635dd78411ff24134a3a35",
+    "source_id": "952283eb47104d20b36e37481f5602b8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "54682c3ab4c0e0b227631177",
+    "source_id": "94533cd17aeb5b10bf9599a261060abe23c6131588de19cc7cb651f1770b83a2",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "546ec5a516c6753d2cd302cc",
+    "source_id": "Mercury_7201968",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5494811aadc773e5fe64a5b2",
+    "source_id": "d5b231aeaf7a6c396f4a1f93c16655554d2b624552515744756e534ed3740fc3",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5591404f5c423593f8572811",
+    "source_id": "2fb174a8edc1a1151b86872a4c291fcd1ea9bc8eb878a2ad97773f6e0248406d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "56017accd58f2bb47ff89f38",
+    "source_id": "a9cde503878065942aa9cd250dc21dfaae8ab6e3e11fbc0851d1646c40ed470b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "5657066ef0e90fbfafd5954a",
+    "source_id": "e56b5dc7f97b4e5a87c79562051ba46d",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "566dcbc4f7ab358489efc4ee",
+    "source_id": "7df0220c1ab38d7fee658bb859cfa91a84a29859110c1892318e686bb29e2316",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "574387d7fb1c36ac9316df81",
+    "source_id": "cb023c39526048ee91d8c540accf7d00",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "57aa82d4b2e7ecc628437028",
+    "source_id": "de1a6d014325999fdfde3893ad823b23ea1ad7b830d150623111cfaaba90041a",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "57af68bde0665f8ee8de4070",
+    "source_id": "3b424fa14a428d46b675d67548cec5f71ac3e5c063b1e8f6694455162f062de7",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "57bc382d2cdea9daca44b9e0",
+    "source_id": "18fe74e32fe74834b1324b06233368cf",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5808974e5eeb718e6c623a37",
+    "source_id": "24424c96969a77ad2e6456ad49a04b41e8cab8a18c13508d4ea6ac3ff080c295",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5827da58531e9827c3d46f0c",
+    "source_id": "9c5b342e5724b284c61fc09b606a05f98c21b2acac11977d0e558728cb3a4ccd",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "58399197a30cc16686d5c0e7",
+    "source_id": "876749fd73864e5d9872969466cad36b",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "58744ca38f260051f91a8c33",
+    "source_id": "6334a121a57c4c79832b2f3d91306832",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "587a598f4594a166ec264126",
+    "source_id": "VASoL_2007_5_22",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "588f27bb0fa7253bbe43147c",
+    "source_id": "5aa97123275f08d9e17bf9d5f544cf0345917d9f5255e462bf2f2cbd48c7e984",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "59507db981319ba460313c26",
+    "source_id": "51fd68317652f6a7c8a9d9add0a54ed8835a1c6de27fbf68905f90cde6db0b1b",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "59557b87f54398ac14af75ff",
+    "source_id": "ca11e64767721df923852365d776f5a96cb8ae4956621fb16518760a28b27f4c",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5a25d97d10c1d8ebcc1b0890",
+    "source_id": "1c7c87c8a8dc5c30d8a495cac750fe674a920f9bf27aa712f249620fc7c6a3e4",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5c365723da32bf34e0741162",
+    "source_id": "25fd92820d3b22815b71a71bffd028b851e62ec45c8d4f53f5653630fbedfc35",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5d8255a05ea0984d858e8d5c",
+    "source_id": "17877b73b90a9c61fe64bf67c317f8b06a4b86aa403f8c9873829db8f5eb9499",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "5d8d2ac628a9ba6b6f1e6069",
+    "source_id": "0ebdbe3bb23c45be925427c539d4a63c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "5dff58a6044cf47cb0fb227a",
+    "source_id": "d2961b15280a47ba9d67db5f258bed44",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5f07daa6f01e3007bc1b9edc",
+    "source_id": "298de0348925a8b224ae87f4edfa06c1624aad76c03bb025116679932b99d6ae",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5f28b49db95284bfce648b7d",
+    "source_id": "2c7758edfd844e2ceec7c65e1337b772b56b7ec95433d3e7d0193b27282866f0",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5f318da7b45c0b11e721951d",
+    "source_id": "e99c67b1eeedc142a3f6e0ebde48b049f818432d46132a7f2e2705946efd93ef",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "5f786f34eb680e8ba72e28eb",
+    "source_id": "f540c4f1fda643d6b5feaf0efec8e68b",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "5f79ae0937b011c3ecb136e7",
+    "source_id": "319b35a9c36d3119867a21fa53aa70ea80a30ee8f816b3f18702bf913dc6e0ac",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "601a674e0bae7d8de2210cde",
+    "source_id": "316c6f6cd1df2e45ab26bebb083e6c0ad1f4ff46976d4ae4a171b2c771f195c0",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6020c12f9276fa23943ea53c",
+    "source_id": "2d4b13a5ce471cd9cfc286bf2efd91d19fc76f8862585f01dabe21080f710560",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "60351b5d389f6f2be76cab82",
+    "source_id": "9a068ebeb56e9219830c13cbbf0d64eb8456ab8a398d3f13f71c82fe7f3a25cd",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "609e53aac6b6f01d4929a256",
+    "source_id": "584fdae4715b437f8b5fda12aed88551",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "60c8e8efae1ccf0c73fb423e",
+    "source_id": "f09572cb3f176d59ea761e90fa65af44f31be051c14d8908f85b3e7c686e477a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "60fa0fbbb9440b7110234e68",
+    "source_id": "Mercury_7123078",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "61508f061845979d660d3eff",
+    "source_id": "06e7f49258b79dcd91e0404402cd18f8e2ac563333e280b778501746f1dcf581",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "61e6cc736b3b6822b1577d9b",
+    "source_id": "Mercury_7041423",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6203fcc4505722eb8e3ca9d4",
+    "source_id": "Mercury_400880",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6226c1a4056b68046092fbbd",
+    "source_id": "9509ff8a7bbb21d4697c30feb1952b99679c07631ce0a3cf02c3704a74519fda",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6321e8f013a588a42932ea6e",
+    "source_id": "14301bb0fa9018b0ea4486c165e3a18c025abdde5df0b2d93a84a2d08019e668",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "63929ca6f524f7cc62676349",
+    "source_id": "340765209909439e8cf108663bad84d9",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "63b5328ba09717a5d29c783a",
+    "source_id": "af1a4fb373a62bc58405c07f5a28aaf047ccfe8c69f137af9d4ca64d27655170",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "63d206fa80b86954e835780b",
+    "source_id": "90d9547dc0bc4cb596beb84fe0ade3f8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6413b7d85d85c4e8cf1a74f6",
+    "source_id": "fea73c7b16cbf074124315bda5e1b603c3d3596c9f0d09af8bfc7d8ab41fdebc",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6418d29efc7fef53338d180d",
+    "source_id": "27f3905a89846cc56916c1ff3273c1e75f9b79965379fa825aa58270f5bd0da8",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "647d4f818a03a8293cc28e05",
+    "source_id": "f5a4ca38d19af37894dfcf725be238d84d4ad5d7f8430d436592784d215f7911",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "64c084dae7a5bf244b3af401",
+    "source_id": "Mercury_7212328",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "64e5c4808d4a9a00335cda01",
+    "source_id": "30c5806b11a3df5df43267d773301e3e3e56d197d6f202f324f8527a69e1df45",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "659062416efe81417bb67068",
+    "source_id": "9776e48e6f08a824f727b0cd5b2d5d06201830cbac38aa8724b4cc4b7b443a15",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6624cadb66556f93b0490bca",
+    "source_id": "f64f4338826d4bd194bb0209f0d73afd",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "662845c7a24d10b61e00e941",
+    "source_id": "91b24953ffff407da5cdb848c350ba64",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "66358185788da214be1bc0bc",
+    "source_id": "Mercury_417138",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "66664bd288d73a52fc0dbce4",
+    "source_id": "4fe2e279a8224262a6918b198e8b0ed1",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "666a21e24046d4dfe7eb2b9a",
+    "source_id": "a0f7463e14392f494a77b2b824461cbcb5e90c705d801999b671ae53fe53a417",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "66b81014ac725ef3f50773d4",
+    "source_id": "Mercury_SC_408030",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "67a446481f028d7d99e3e102",
+    "source_id": "Mercury_7160563",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "67e5be32f456f9764e5f03cb",
+    "source_id": "4543110dc0c315de8ae43b22ee35142371ab0e07a07848a1a320ba9c94a3c8c3",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "68a964a88b88cafe52bfdad4",
+    "source_id": "ce5be4c13d984adaa8ac56a1293099c6",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "68d498c474e1c9a414841884",
+    "source_id": "TIMSS_2011_4_pg5",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "68daab13970512f0f5aca975",
+    "source_id": "daacc831d836609c44f1b500f27cc23a252fbc7d7c32579a387e2acaed4594e1",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6946cd68c03d80ef5416ac16",
+    "source_id": "e595f4233b0a4b569905445b4d06f5d2168c64258659a15f5de29cdd5fdace48",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6ae841528a522715e5aa9b44",
+    "source_id": "MSA_2015_8_30",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6c810180635db126e8509d63",
+    "source_id": "42ff423f2c7c1e48ed662139c48ae8dc2c24ff9c25619dbd1c8a11922ce93d6f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6d1fed179c00389fa88dfbc9",
+    "source_id": "0e676e75a13fc4a003b75fcb44c64840db97aa5e09058154d40ed71aee636509",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6da402f30a254e8957b40440",
+    "source_id": "42c9f1c1eae84fa0885493a31db38248",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6e001f525bbfd8e2e08dbee7",
+    "source_id": "ce8e78ef06ed459386b6f776879b5c3c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "6f47519191d340787ea90c38",
+    "source_id": "c97a6de8fddac6ee00f321648a90ce04d599d0313623e1f955e53bc2d440df23",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "6f7e8a5264a519bc1919fb3a",
+    "source_id": "f086da353838470dbf333cace45af700",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "70d68f3fc6a6431f1b3af25e",
+    "source_id": "Mercury_7270358",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "712c08fd75ea650fa6e56158",
+    "source_id": "Mercury_SC_413299",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7187fb7121ab815b9f35a498",
+    "source_id": "aa0e0d5feb984c2bb7ef696f4626a5f6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "71cc21ed7681b338da7db135",
+    "source_id": "67834af7b00247c3b5736373bb602101",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "71f5ab97a1317622957e22fd",
+    "source_id": "44047fda61c64824a77a783f533d9d193af1e0b54e52d707f48e243b93dde21e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "72715fae6d88fd6b50f4076b",
+    "source_id": "Mercury_7075040",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "727da755cecd6b40e7fdac45",
+    "source_id": "160d5a9354077ecc474dd6960cafbd33a1da4a5b76f52c6a429737c57e5e48d2",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "727e488c38b3f13b3e49a876",
+    "source_id": "19e6852098a5e4149b77df4b47b61a576419e20bcf888478948b2e933f782c7b",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "72e8aa73e68bfd34f25bbf02",
+    "source_id": "45027adf0ba779760edca329fffc940ec26c06216a5a40c36924c712fa8ff7a2",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "731f9cd68084d6d0f35585da",
+    "source_id": "195094b9d380401c8fa5d7bd70b03e6e",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "739f0fc8630e6f7b7853fda2",
+    "source_id": "Mercury_7057085",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7410b394742f0ae785e61218",
+    "source_id": "7693e57113290c8b9f3debf637f88593ea72b6e23fa01bd223cd75ce2a883b69",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "74d70b8447a5e99b250302f3",
+    "source_id": "b4a97fd804a371ed6e25150489bf48a6f1c71c92d2469e049acbb59f5b281a9f",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "74dea25cc9125f1beaf6d459",
+    "source_id": "7ba7bf3a2dc2b2fe3a55a83b8f1082bd4399e42faf49c27769af70c19e128eb9",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7533d6626d40d648ae4b12db",
+    "source_id": "938e72116a3b4c978813f177d96b52ba",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "754a573b74ba24a3a537ae82",
+    "source_id": "c6d223e334824da48b2c3885756f06d2",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7568af0ce1782d0d5160643b",
+    "source_id": "a553ca5bf6274097acbe2e0be23670a8",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7571d7b8fd6363fd295c413d",
+    "source_id": "123f49a815b94f228b99281aafacaa058026cff25ea8bede10da80e8bb29f931",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "76308e93399242bf427b05f7",
+    "source_id": "Mercury_417460",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "765c4cb3f918850d9737bdda",
+    "source_id": "8a3ad611d6ea49ce21199595ff06ba163524ecbcc55cb3c2e199add92ae1f21a",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "769d00a5fe91878e79be7d42",
+    "source_id": "ea8c7cb87370c4de7a878a090812f405e65128e5579c27ca785afbb90a92ede9",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "76cfd533619f9e295ac0a368",
+    "source_id": "0b5ee90462f654d583c2a8be664176a501485f79a3fa2158e28ce4705a7041c1",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7707db4f6f48a2391c11262e",
+    "source_id": "aefdb1036cd14a338dd4e4d0063bd54f",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "77c3465e89a3479094b832e1",
+    "source_id": "f0fbd8de62b54954a091dd10330a4afd",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "784d234ae51b5d73902b82fd",
+    "source_id": "40a654d2f2c141c28c9020187a3ddd64",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "78883b03c273a680aa109531",
+    "source_id": "2e5e6d2406fa33bc15c290cc9144487c73d788b95ded5c9cfed686ba42547f1c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "78b2a347ed8491450e24a110",
+    "source_id": "8b355e16bde1687b8ffe86f9e0fa25aab7179c87e7f55f640f1e10641b14b08e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "78dbfe2e75defcdeed21c377",
+    "source_id": "6a57629ec5b2439594ebb8e1f89ac3ae",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "792bc38605c5dae8e385559d",
+    "source_id": "92720c665a9c59eb299364029f8a3b915fa0acea5dfb0649cd7cda687315fbbf",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "798f14fa0438938a7e39607c",
+    "source_id": "668bf22a799d42fe94a16f4ccf0ba04d",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "79b51193d082f3c1765b26f4",
+    "source_id": "Mercury_7230388",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "79b62184bb2442c81b705809",
+    "source_id": "2abe2bc7ea4b006a762b44dcc90ea650de59e89fcc8b3568dc5190abee3aa846",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "79c4dfa9fada6595c8b90f30",
+    "source_id": "f8cf51a7032745dcab04ed15d4c0beaa",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7a20fa45f179e64f45d9a9d8",
+    "source_id": "4d34e1d759844a3a8b60fe75199310e2",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7af86cfd2b25ceea070a2dd8",
+    "source_id": "750c3f6bb4865aa2c32c8dcb5ba7bef39830615412c5326ff30cce70b6ea55ee",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7b5a2866a60640065c0642ac",
+    "source_id": "d7cd26068a8346f9a9db62f2f7009e8f",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7b5a8fc8407154a0651f6a8a",
+    "source_id": "Mercury_SC_401360",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7c12c286cf37fd22202cf90b",
+    "source_id": "fae3f57a40758a31b19c905636bbf71be78621e22bf1885e75cd4447d107f5e1",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7d08c860cfc4d61084d1bb9c",
+    "source_id": "461ff573d2764b6d904ab0c6cae10f00",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7d970824cea56d7ac5af9a46",
+    "source_id": "67efb9fb6ae34a22acd0b7c4ab0c4997",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7d9cb50fbbf3841c5aec15bc",
+    "source_id": "1f5aa1ffbfdc1a13d416d9b056001b684037b4e4e18dec60c6d1eb8c9f85761a",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7e0afd8e1b5fde6bfa2f844a",
+    "source_id": "01b3e66d4b345baf022a8fbd67320194ff656b7d345490405a013dff76876e2b",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7e0c327b780bf79e73929ae5",
+    "source_id": "VASoL_2009_3_12",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "7f4df0f787f279ae746ac7b0",
+    "source_id": "2daf1ba3b5610fe29ff85e82fee14ad0031bf0cf9782cf00853af289d072c635",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "7f6ec003890d04f3bf938f64",
+    "source_id": "c78a1d8584504411a562ff8f4b27f415",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8063d8be8f922c3534941901",
+    "source_id": "f3a492f4944b64b33c64e24684f09be9817d863424b289ad9f2c6eda418be892",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "806973a450cf1f215b6f34ea",
+    "source_id": "f88132e71b22e48d9f207862d5933b3cdc2302702365f4bda403968d81a46fce",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "82132518cc049a04e9c9b354",
+    "source_id": "4c1e2ae7b3044ebdbc54ebb2645c4732",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "821f1190213e605a29cc5117",
+    "source_id": "1874f54c613dafab60a0d3cd582e9814d0e98edc91bf3dc7420fa637be27abd0",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "82245ebe3aac96af58ba825f",
+    "source_id": "Mercury_411071",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "829fb2fa677192542a3e97b0",
+    "source_id": "ACTAAP_2007_7_36",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "82db77ece965e3c8c3a4dc35",
+    "source_id": "2363b0ceceb84e668339b7a565442b55",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8450594045de2262f39ccbd0",
+    "source_id": "fe493cd06ae1777a00472b9b142cfd36b2ec8660c90049dacd43674c1a00e6bd",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "84a6f2d28090334d1664999c",
+    "source_id": "508828e8e5fa47b3938176d096ca32f0",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "84ba574af395276cbab09993",
+    "source_id": "d213f40fb68a4561a531e3a12c1614f8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "853495ca58e06fc2e827555b",
+    "source_id": "11a40112d9fa7853ddba6ff83a3eb31b42a5df114f537bf0919562efb9966bfb",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "85722d5eb102d99eeec5f871",
+    "source_id": "d1e4483cde14137eeda70c3849f80b612efcebc3b0ef04db49e7878681d91198",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8656d7f16c88ded9e29657c7",
+    "source_id": "cf7d96f265dc1330d8aa2fb5303d86ffeb6ba66e316563269cee3f98c91c4cca",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8680686dca513a97004a996b",
+    "source_id": "0a6ed8e4a545c3a8e468af7f205e7c6c496ff43d6932596cd13d1e668276cfc4",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "86bc0543ad1fa714b8545fa3",
+    "source_id": "Mercury_7075023",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "86da87cd99af436b09a1c2fe",
+    "source_id": "92420f8fb3164c057ee2b6d0efe07b0cf56dc917b2bd05b0b937c569102cfce1",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "86dd08d5bb49d61b5379d45b",
+    "source_id": "Mercury_SC_402612",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "882a9a515477917ef3dbbf5b",
+    "source_id": "8b51d914eb8c500953e26e9346af973a96eacf304453b89166eaf1e67558bbdd",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "891d1397c78ae0d1a1ee1114",
+    "source_id": "68666273cf78db1db92d84cf825a1f9a8fc840ec1c854f2083eb9a13b0d19c10",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "89ab365d65aa53f43fa987dc",
+    "source_id": "e4e28b3255c44df58e03d22749de8e89",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "89b08187c43c02150eabb725",
+    "source_id": "Mercury_SC_414041",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "89b582929242672801ec7b31",
+    "source_id": "4ae6c403415c43459ede79224b7982b5",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "89ca448b615b95c63edac8e2",
+    "source_id": "c1268e1a38a1e70bb1156cb26a45a15f39d7b3340604419f1033b3625a9e3654",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "8b5f3cc4e7b9225b3857b295",
+    "source_id": "d34218601e8246db939372819aa35089",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8caefd97b486f028ec324c58",
+    "source_id": "03323c314ac0c93dcb537877c9def1e69c0dce23a04e68d356bde1533769dd79",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "8cf84d08abccad169a0f0ccd",
+    "source_id": "6f1870da0dbb4f5e835097220fd2db83",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8d6e73a1acc98adadea32613",
+    "source_id": "b19097c03a02ef303969b6e5671a491e7f426d44dbe07abcdd6ad09c3ba9cd8e",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "8dd88a8581ad4d5d2b5a312b",
+    "source_id": "e1008ad4cda6b9d4c51a1922b8f28cd295e59be273e92c2e194c0fd78328bf00",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "8e9050459b4112c6cf0cbce5",
+    "source_id": "f5f43e730c66442392761cbfee7c847c",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "8fa6704579100785bf47bcbb",
+    "source_id": "c99281fe2daa4d7982b16906806bc1b7",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "8fadce5e0c107da97a81c602",
+    "source_id": "Mercury_SC_401798",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9056b6704f9e35ad1de4d5fe",
+    "source_id": "e914c2e47df04bbebfd32337539174d7",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "90b5d41e2776588282fc5916",
+    "source_id": "d17381cc74ef413faf2c4978a6001bca",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "90e3c710da6cf345d8cff8dd",
+    "source_id": "Mercury_7216423",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "90e46440b2a2c4c7c038c20e",
+    "source_id": "dbf89c9e9b394c7eae08a4dc8b5b7ce5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9170ef12fe63b833b1cc2bb2",
+    "source_id": "Mercury_SC_402057",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "91c4b741cf0b22a555b44d53",
+    "source_id": "2b9f8d5e6f234a8ab99b25b44a529086",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "92b967f959e52d8fa40cf386",
+    "source_id": "255413990c0718f0ab37ff45aed1ca608132a33bbf0a108e37d18669cd56244a",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "92f97c68231d10a0b0d0e75b",
+    "source_id": "0eb2799ea3e29f3f6acb60dfcfa4fa17497027c1c32a5a276b1f127801a59283",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "931b90d4eca3b380222c1686",
+    "source_id": "d805356b10014a4dae82a58d7c7f8f71",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "93398514df7d515aee1acaef",
+    "source_id": "d9bc001dd17547a1a5cc29c6c210859e",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "937adc54979f0cdd805e778e",
+    "source_id": "a40400d3b6ae46289bee04c76ca63f0d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "93b2a34b46a4b5582cf3c633",
+    "source_id": "c368168ff8422d0438dadd27ca42d91301c14b6979d39008d9ff30a08f8166e6",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "93f7272eb9d253e3883b40c0",
+    "source_id": "e8b36d3000b9407385ce58c6fb981dc5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9427106abda431a50110d805",
+    "source_id": "3d9bc29cdf135603e09bfa7d82ec27282551e7427dc9c0a660b993b14bb1b1d5",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "94a9a4cf81334e085d9f653e",
+    "source_id": "Mercury_403234",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "950c423cee0850341b5519fd",
+    "source_id": "Mercury_SC_LBS10932",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "955a02b12f27fe718571374d",
+    "source_id": "856f92a440c2f4823778cf42aa45c8c0285b631517c24c8bb98cc975fa44a996",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "95f3e6f7b6f0e1ee06d19ede",
+    "source_id": "aa0c3563b921b004503104b0cb5373bfc90bf6118c0c63c3df985e605f93c882",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9628bbcf63a81ff716e49f3c",
+    "source_id": "9e53574dcdb039e9e969b64eb76b6b829e998f157dbe5909f6ee2a21f68662b5",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9656ad523817079548160a1b",
+    "source_id": "Mercury_402547",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "96f710531d7be10d19c222d9",
+    "source_id": "fac6e7699f5549d4afda9c6a47dc1c3d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "97ce9ce6ddf08a3b3c75c266",
+    "source_id": "d41ff92f4354092c3eac3349fcd554b250579e8eceeec52bd922fd198052d9f3",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "97d958b8bd5389e72fa9b994",
+    "source_id": "953f03af32fb6ab3f374c5f986046166b0b438a42ca99569161c873aba28b775",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "980f008e1b8b4cecc7ee180b",
+    "source_id": "Mercury_7186358",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "982725da2939be8c0fe8d10f",
+    "source_id": "612953ddf06644988b49d6ce21a814f6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "986f70ef5a868e9fe44aecd2",
+    "source_id": "9ee057507e2157643ea3da2a4019e252231a91f0e400e6b27e6a4cee72cf979d",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "991a884caa95f99e7ba70c4a",
+    "source_id": "e8775552abf93b906acf0def35c087c01535a6293f62e5b23bebf3652e5d564b",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "997d708a87860ecc78266863",
+    "source_id": "c3c2a67f685110a0095a5ea1d25d7c0322b638234a2ed8d3797b9e2bb85cba3d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "99e746ff84661a405ff55922",
+    "source_id": "702b915a3f2c4c005aad69f09f7cbd303671ec2290522f254f055bbab3461a6e",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9a9bcf8be4ce0892ebac72a5",
+    "source_id": "MCAS_1999_4_26",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9ba90cc58d7cd90f9fe6dc0f",
+    "source_id": "30abb4697b85913b001e268e946e2c5871d79e88ce9f9bbe55658268f273d401",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9bfc6dd6fcbdec2b3e1be3aa",
+    "source_id": "0152ca3606fb436dbc10e2149b9d9225",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9c8b67445a036e1155bd26ed",
+    "source_id": "Mercury_7056298",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9cfb83d15c83664e5088fa95",
+    "source_id": "8c48d4c77c0699e97472d2d81c7fc9fede7366d02bb66f8a17a04f324f01d561",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9d09e22e907d23695b8aa850",
+    "source_id": "5c4f1b562b463a3fedf745882d6570b799e1138beff4ce518f41526306552102",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9d0f18aed6fc5b2cd5d9ce51",
+    "source_id": "bb7af51e2ad84e02ac274a06de2a4d49",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9d1b30ea518f12f8a45ccde1",
+    "source_id": "032afc1d3a654656ac4816cb98136cb0",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9d27022d0ec86f39cd1a33dc",
+    "source_id": "a5901ca039cc626ba0c4558d2885d3c8a5be4ad6ed11f7ca2a80a792f01f7a62",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9d48f5198afb9e21b713afd5",
+    "source_id": "79ed1c8389d5714e8177ae74eda9980ee8dfb48dc921f739cd3eb9cd44af76aa",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "9e1c8ab108d0f82768628d10",
+    "source_id": "760567dee9e050f92faffca11131f1b3022d1f2503244979eae7b1c70a7feff1",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9e443084137d5531ec8f746d",
+    "source_id": "5dde4a6c1ec248b7a5945182d106dcc6",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "9f58df553efc047cfb738663",
+    "source_id": "Mercury_401502",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a0920e162c3939bcc6e5eeb2",
+    "source_id": "1a3c1e3bf7574908a6b951e787582698",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a0bf97160464850f833b3024",
+    "source_id": "6aaf0de138f64245b4d8e80a3745ea8356c6fa713b085aa2df8fac73329bef4e",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a0df58ef7b00b017e44414c7",
+    "source_id": "6a0433786c261e67101dadeed200094541c0044311cda6d27febc5215120dd21",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a1ada77330544625a472f43b",
+    "source_id": "c1397fb85c744106923a646a76576d60",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a2927576963c8b78ecc646dd",
+    "source_id": "0d9864ed397479f5f98a72cf0715254b18daf7d648f9754e29a29b4a374cd032",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a35910778d08b5a68f7ddfb6",
+    "source_id": "0d5388d25216bded95926864ea6fc9e8e0ac4d3b6db00361bfac12e6c23f76ef",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a393eebf4b3e08b504538809",
+    "source_id": "455761a946b8b7934f0bd1f1d76cc072dee925fa76f8354fbc9e03b819378cf5",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a3f1421f21ce95ad9bc90a11",
+    "source_id": "9aec458b9175a764770820c6f6f1be182e15bc7f08a5138333efd438c5ba8267",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a3f3dc07ab23771736edaa17",
+    "source_id": "MCAS_2006_8_24",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a444dba5ff6bb218bd43ef36",
+    "source_id": "28b21f2d1afc402d8ed3856243e9cb93",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a45449efa7ebc4e0fee6678d",
+    "source_id": "193b5ffc42e4f506a8703b325dc818579d380467f05a5b727ad410450aca453b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a4c3cb336e61e26f81028fbc",
+    "source_id": "b5d231f553c34f68b0ad63fdbc730d6f",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a4c6c6bfe67c844b8bf70c90",
+    "source_id": "d054e542b0bbabf164e740707b521648b34d83ddcc22c2be00acefc479409b3f",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a55c5ec80ec2c42a61f46a7d",
+    "source_id": "Mercury_7216318",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a5f5637bcd865db1c240528e",
+    "source_id": "AKDE&ED_2008_4_25",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a5f808bf58e03d03e5629c2d",
+    "source_id": "4c210c5cfeb54b02899a1fff9de5ccef",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a5facbf6f371d4184e55ed68",
+    "source_id": "Mercury_7234360",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a61dfddf1605165bb24826e0",
+    "source_id": "5bc5b4bac88528f5473790958d75809fd5150a528eee256274ef31fb319c72b2",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a6650ac86b4552d87a91720f",
+    "source_id": "51b2ead453db47cc82e3b0eb17b70507",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a6d3b212bd41bd720ac28930",
+    "source_id": "e87ebcd33dfbbad7339dd19fe5f97afbbf491c57d92654c3e4e3a2633b05e428",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "a7722bf0fabd5b06243c4306",
+    "source_id": "45c61ba45920719b0430f89f9154c1bcbcff71dd7fc1f94efde05b782ab50128",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a77af2c87f7c6621edb16717",
+    "source_id": "6d20c64830154d059e427667257ebd6d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a92bde90c875bce17d8eb784",
+    "source_id": "8ec1dfb7d89e460994ac9f66cd9a8a98",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "a9b3d60be181335563abc2b8",
+    "source_id": "c0fb81de932649018f5000eed7fb3238",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "aa7c1b097090e2ac46f0f64d",
+    "source_id": "ce09969e51eb466daeef79e2e79dcf799aef1c32f0ac257b3cd658dfd9839fe3",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "aaee060f0eb09da40b5b72a7",
+    "source_id": "7b90466cadc5849b74f78133fdd1cac34f7da42a32df80c6b6d52ad661f3f4d5",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ac87617d41f54b6462e4a9af",
+    "source_id": "8beb6a9fc2821a44e4310ffa1334f4070cd0b864252d9f37cf79070465ff2495",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ad11e07c8edfc369defa7073",
+    "source_id": "8bcf2b95c864e591d427fdfdb1b3c78460160b74813279ea6bd758e412abcd85",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ad1da8182bc749021615d150",
+    "source_id": "1b0eab0d569d4235b87b02b951a28bb6",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ad96e4d786028b64a95b99d2",
+    "source_id": "5ed1ab8a035e44ec9200692431509884",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ae723611336e25b6e766841f",
+    "source_id": "5f116e37c51df1b518eb83af053886f0b38d7b76e8b9e5a300224c4374882620",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "af0964f169a61245d5161003",
+    "source_id": "Mercury_SC_415422",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "af2a8e7de7835804b872a65c",
+    "source_id": "dd6ada647b134500aee426d040ddcae9",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "af3971ac49acf436c218c897",
+    "source_id": "Mercury_401699",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "af92f90ed7199dd1a108a63f",
+    "source_id": "d735a7b4b46acbfddf2315359705f13cc631cfd87191eb02bd5aac6c1320ef73",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b0fa464ab411c4e08127b775",
+    "source_id": "b63f73dd1b06353a41eee95cedee4874c90b94ff50cf8a7cc19272609fbf581b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b149d0b6a2fd20d27afc2ad0",
+    "source_id": "222e66210c1f7af02bef2c1401c702124f5a3d67735f61016e671faf9397161f",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b17ba70c7180618704faecab",
+    "source_id": "bba15884188aa621f7aa5e692740415bc92bebda426defed46d10b81150cff34",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b1dce978f7afb36d505b8877",
+    "source_id": "dbc83cdc19d5388ba3a5cf6d24112e6d2a4cf05be2d7294a2300dab8c500ec50",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b1f5b3860ec9bf0673d3ec88",
+    "source_id": "ef50e6ab945e815e9945e18d2caa3b4fc07066df72e0c6a404b9a81797df313f",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b31fb49b1adb09543612d73a",
+    "source_id": "44f5cb3eb599429c849b86670685735d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b36c7600ef400f380fcbd905",
+    "source_id": "2bd79240e6694aeeb31fd2740d639d54",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b3c62a4626df043063bf1911",
+    "source_id": "5063d1fa914f2b06e47bec08b89bb5479e0fd6581b66177362fb41d6185ad590",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b4a49613adb77401a6f81bc3",
+    "source_id": "c378f447cc2a15803c27ace8d9d967a0e516a94f4da964d6b17abb34d8738dda",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b4f930dce7d4cb790aeed0a9",
+    "source_id": "0dc6de1eb7712ac61fd82868db4c29d1cbc0e0870fff88e7359d69dc2df07449",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b4ff34be93866ec39b3a1300",
+    "source_id": "ce26dda28c0e4d4481136ed4ac309f9b",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b5022ffe7cc0d59ef0276c06",
+    "source_id": "e78f7c4957b14bc625b79392aaa964bdb953f683495c1b0ba5099af0213ddfc5",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b66ef3931cf4492960e4a2e4",
+    "source_id": "1c925dda0f43475488cce9745a217e80",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b69aeb8bb182355f29285a44",
+    "source_id": "c72a99d62ef2f6adaaaa478c23ad4f2ad41bedb9473f2391bfb8e93bdcb256ba",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b73448697287272c55338a02",
+    "source_id": "85b8cd6792ef41af8995197c1246a283",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b765d47a8086ec2ca4d7acf9",
+    "source_id": "12e16913fcea49b78025c849951b3ac6",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "b7bea0714a0489724ccf8c7a",
+    "source_id": "1bbab006b1a20046809864ec16354db8ca39da846a44f16f231ddc744bee2032",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b7c5ed9ef793e556855e7132",
+    "source_id": "Mercury_SC_401605",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b82f18126e82739e0644fd3a",
+    "source_id": "82fa37a79061418f80443f7da3ffff9c",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b8a7f54224d2e3325d4b819a",
+    "source_id": "248d9e97bb0543c9a394d488ac6b48ce",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b94f999a092d4a5e34c99ca5",
+    "source_id": "4bd3243c4d5348ae99a56defb6e84721",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "b9b66c4e1f604a44bb86bb83",
+    "source_id": "3b30e04ce44d427082219a72a694898f",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ba0eeb45496243389acb1c49",
+    "source_id": "53e52dbd47a6017bfe51138f3714da86199cf455ea92f74754a203fc3ebc7b2b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ba250a75812294958cf04566",
+    "source_id": "Mercury_417117",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ba6e7c8e39be37d41ede1f15",
+    "source_id": "f6051689745b4ff6a657a1a366d7f7f5",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bb4690a1aecb43b89f638042",
+    "source_id": "6a0ae92df72b998f420e62cd8181a585189a7b7f4a88814205d8af2207b82a33",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bb58760c4965c5dadd2b3342",
+    "source_id": "3c6747733e406ceeb9b51ccd765fc5ce25685740214897e6aabd8dfcfbf98f34",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bb9f0273f11f21dc4347b35f",
+    "source_id": "958c9a5d8714c90324e563688fc255fec7113e87f0dbd6f6c31540cc951e7110",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bbaa88ce03c606bb731adcea",
+    "source_id": "e55848c4a59bce2e0d0c2c2ad8d2a5a03e9b35a8ca6ec3570d19ff053c15dd33",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bbb529b8f37be342527dccaa",
+    "source_id": "1451347161a48c16475f80c9bffd60d600e1e5292f97b89c533d96b6a0c2a6f8",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bcc91a2860473372740f0a4d",
+    "source_id": "99a49313cb019a5e7495a92fca06796ab78c8d8eebf4951134539309690e345c",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bcd7c3deea53fbabf33c79c0",
+    "source_id": "d5a5f3229fb55fa51989483c2e9bbe1085c986496de7eda390fb40bc34bc4990",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "bf23a473b6d488062251c431",
+    "source_id": "0c21f04164f247489cfaa678905b09d8",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "bf962710370ca23c612b4c29",
+    "source_id": "ba2ff86fd20fa6f0bed19f6500a4acc5d69c636dc37faacd2810992aa6865aee",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c0b6003e16876ea6ade6c048",
+    "source_id": "fcd3b71a306a3a59ae0331bac2078005339b145f7a0aa8e321221698280dbb77",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c185c91467c552ad11646079",
+    "source_id": "Mercury_7221078",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c1979ef6a81401ef52f5e6f8",
+    "source_id": "92fa1620d4636e067e489009269b2887d5cb41422c3c3f99302f501a13eaefbb",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c1bbf141c1def00090331c99",
+    "source_id": "81573716cd22dfdf184fb83056287f0bfbad3115d58f122f717f6a2af9156dcd",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c2425654f542bc66f0285e3b",
+    "source_id": "3c1be563a2e74d6cbe607ea3869e218f",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c2d4d44b828ee46e40e51ab4",
+    "source_id": "48e47ff005032924a1bd5bbd013c2d11cfabae8389b652c1a8b0dc5387f9b7db",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c3594cbc8412871953b0b981",
+    "source_id": "fcfcf838bdaf7e15635567de934ebd4acbaef6a22b4477746b159375878391ce",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c40b9b641bf0eb851d3ef5b9",
+    "source_id": "243c6f334e20497bb0d85f3ef0146c8a",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c47bbb84b778f6708e2ee884",
+    "source_id": "cd93920f740d4743be14c82d39b67b4a",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c552ce76fd65a36ffcc96c38",
+    "source_id": "85db14431d5e46bff71b931f23f1eccfd234dc84465e8a70c2ac9ccd8c06bca2",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c5c3b28f1b11c6a0eebf2489",
+    "source_id": "5df9f2d548ff0edf915e123dc6100d8dc2ab4d23fed7c5d6d02fef3853d25f9e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c61d8cf987aa5234452086d7",
+    "source_id": "9fa8de10081a4eb5ba55d4fcf42cafaf",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c6d03bfb242e3e7f0a6dc2bb",
+    "source_id": "3804ae510c2f37f71c2b25b2705c34fd1c0417798150d4172eafabecf4c7ab96",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c71eca02e6e5539d75365038",
+    "source_id": "2a56a8927078d2dc5032b65e7f81738b6856ed44ddb2dc0b25922b6b1df7ae0f",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c7401762e33fd29a248e6210",
+    "source_id": "Mercury_7222530",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c76f2a9cb290125ab6cc157b",
+    "source_id": "51c36b726a8846b58e0392b5f4fd452d",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c7dc78203d9da36dd06742b6",
+    "source_id": "8a7fcc1296b646bc86439722d2a7ac81",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c84c812f7f1294132db4dc0f",
+    "source_id": "cb97d0d8ed6b4f4ca51d7ec31820f964",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c84d8aa28d5c7af101f8f93f",
+    "source_id": "86300ba6db6e89dd70488ec66e064144e9ac2aef82f517e8607ece1f882a7633",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c8756735ae0860086cef46f8",
+    "source_id": "efc33cf9e35c53e289ca70854d2454654471084440690604c014327f2eaeb96a",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "c8a4c35a2ca02529c81be320",
+    "source_id": "4603aba6ced24e0489b325f0e5e4d3b5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c924e51d2e041686461a5328",
+    "source_id": "b85bf23ec40e8f88edba0b94db6b1159f5a944cec35bf7ff8123966e8762668f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c938369a4720c57ce2cbbc09",
+    "source_id": "299e21f8b8c86e7bbad871edd452fde0d37184cd5883d9d60c54468957d708dc",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "c96d159ab737feb10b0baaf1",
+    "source_id": "b69e0aa3d58408e03a946b10d876e74665ca03e16a223a38b7bdb18eeac06b02",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ca6d3601a04812e5e8d63c20",
+    "source_id": "be7b2523298f4549a56f14959991f459",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cb38dc6572f71b52ae3d6545",
+    "source_id": "Mercury_404638",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cb3a89cab8e10ad8eefe5e60",
+    "source_id": "Mercury_SC_400383",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cb5d7e67473d6bf6579a22db",
+    "source_id": "Mercury_7057890",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "cc78c1bcad3227bb970e1420",
+    "source_id": "6155cea9768910b0684a3aad799cccf3f62deb95a3a14476637a8a2c55ab5c35",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd3dc123bef064e517548103",
+    "source_id": "Mercury_7139650",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd61c2a9f00eb0f48d2e82db",
+    "source_id": "8f255d79fc124b75bbeb22b7b675d5cd",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd74df7afdb2eb1922e4a1f6",
+    "source_id": "NYSEDREGENTS_2015_4_24",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd897189a6b98b1406f09139",
+    "source_id": "Mercury_400884",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd9263bdd186bb39847e261e",
+    "source_id": "4515974f2776464ea560272d9179a08c",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cd985975ac2ba85c2b39c875",
+    "source_id": "dfa15e2213e44129b215eaa20880786e",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "cdb1022b5bba53dbc3dd33cf",
+    "source_id": "c149bbaa57fb45f1b8dcf83ce591934f",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "cdb7396b361773b730bd15dc",
+    "source_id": "8282dd630c97c39b96deda8c0fb2b0ccc50453850ea5ce90591ef71d75a0347a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ce1dc60bcead58fcf5b76a2c",
+    "source_id": "3ef96bc4c4224eec90f4d7f7c97863c8",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "cefb002f5dfaef76b93c45ec",
+    "source_id": "3557be431989b42f371ecfe2962230411a733f352beef8f460b7a6468fb96cfc",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "cf27e39d7d03bf7d929112fd",
+    "source_id": "c5ee76914a963e833747fcd1bd532036fcc157e8f21e7aad3b0e123e894b75bf",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "cf35bd9c1840c6d22cebfb5c",
+    "source_id": "48234c9976557d7ba0105c5280501e782e85b2cf4b32430d75639457d6e2013a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d0fc38b6209965ea2c534e74",
+    "source_id": "250efde101fb48b69d9ecb84bc1c3784",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d15f23c3c463bedd6054ed15",
+    "source_id": "aef81ffb77da516958c70f668269318f2a6cb2d34f491202606be0dfb8a4a563",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d1b8b3dbf2dfb1d59f8211ab",
+    "source_id": "d42dfc2802084ff8b76e56fb283d3ca7426f52b8adbe3e5da9feb06c9dba7bcd",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d2a206751503f9cac13d6e2a",
+    "source_id": "dffb9d23db48a5cb80a9be6f5628d9ee2b05339a0df9712b2e4581dc881c8f17",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d2fbd60b1b0ee1d423f885ad",
+    "source_id": "885c9a6d75804b0e8788f299eb93bff2",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d342f27110c5edfa4c3f3b07",
+    "source_id": "179e765d880e459e8e0fa7ff96c3be99",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d45e2794dee4e320931f4719",
+    "source_id": "d451ee65e0e14baaa98a29b68092c5fc",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d4d69c616f38c6d2c923a799",
+    "source_id": "bfbc17df54d9407f84fb4cb306e552cb",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d541df5fc5230de0bdea7761",
+    "source_id": "386a0505a3f2be941c7d206de73d65371d6fd2842415a38d874740afa6d42d8a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d54707b16a1cdb2e69b470ef",
+    "source_id": "46a27f4841577cb9abe461a692b70bf2c3ccfe8bcc8ecb12e2362e168e5950f6",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d60e9fe073a200652358d4f9",
+    "source_id": "8e4123a88dea3b0b2d7797bd151558e7be630081f3eece4f0fb7fe98af4c45b7",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d63e3c8887585517c7cf7efc",
+    "source_id": "3031dae600574df6baa9e82b16347446",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d68b3572cb75e57fac97a90b",
+    "source_id": "9de4844aa73242efba750cac45fc5da4",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "d6c4f52d1f845b94785052fd",
+    "source_id": "d11256fd28f844698bd688152f464ae5",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d88aebb8ae9e2a885d86384a",
+    "source_id": "845c100402c74ffd8fa298f1f584d5240e221b6f15e1d463f8078359e866735f",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "d9dbbe28b1cde6b9f6525fd3",
+    "source_id": "076b46c7e4fa04a97d86ae2423e922beb0bbe769a0cbb33e88bfa90513006de3",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "da10362a9da86eefddfdd3b1",
+    "source_id": "37d385b6f93f4171bec4e1c81b8cd1ce",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "da5f4b55ef5fb274cce4095c",
+    "source_id": "Mercury_415082",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "dac5ed6284cb327e2c39b26c",
+    "source_id": "MEA_2010_8_18",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "dae8d94d21aa98209dd25a4a",
+    "source_id": "ced762197c3fe19dd9f5eea036ffaece5c2508380eb752045ba89b34bf24e58e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "db2474807ab3bb7c03039a7d",
+    "source_id": "c4239308ef5240d4984edd69ffff74b9",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "dbfaae459e985bdda42fb62b",
+    "source_id": "05145c94f917af6341892dff421852fba5918e14f9ae446f711fc8ab3bb7c96f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "dcde0e9f5a6443e93f611ef7",
+    "source_id": "25cec1508e7541b189f12ce7b4f6d221",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "dce72711348effdaec272f9f",
+    "source_id": "MDSA_2013_8_32",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "dd18f0632574a253a563c66c",
+    "source_id": "3eb01cc535516df6c6d4820aa5343afdfa30dc5cad84f1a6f9283995bff530be",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "dd2562260c674afd9a4b7562",
+    "source_id": "4d0c14cfd1c1d31c1f3ab466747fa93564a3b7901da1adaae9bfb31ccab46cae",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ddb494e8abe7819fe1b2c436",
+    "source_id": "bfd8ba1a95cdc6d62784dbdf0401764457dec3c6cb302f488388046a6da1dcec",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "df085549f554f505df36fc9b",
+    "source_id": "b30c1f5f62084839b969f39a0982eda5",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "dfbe38e0585a0db7f6af79fb",
+    "source_id": "Mercury_SC_402616",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "dff4a7898da15673e14c62ac",
+    "source_id": "5768a6d2a291eb089eb15d66f3df17d65a105a90fc6ddf77f4619db5e68041fd",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e0c6a2dea7cf9ecf6e453fa8",
+    "source_id": "NYSEDREGENTS_2012_4_9",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e15f55b8c1a824f27e54f7a7",
+    "source_id": "4b4b80f8c519607318ad8adef62a48b4c646ea33e6a5750ef85e5e9d1c2fb9d4",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e2f07dd3aa1b46e2bfa996a5",
+    "source_id": "c03548357f81ea64ac8a8fac8c08474b7dfa00819bfb100f96af5654fcf102f3",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e32ec6eca7b39e28d264d4b7",
+    "source_id": "9389fa05f8482db20a9efa064d2e9807a67fca7e335ba2af5af6153b0a0a0abf",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e3cec136dfa7a1cb6551ea34",
+    "source_id": "f0d21695dde09188c5f7519842f403ae7d226cbc96d3820e25634a8816a9036e",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e44a9828b1df9f9370cf3a91",
+    "source_id": "83c680840d11893389b5c2f497b2d615228612381394ab1ea2961e2c2a450faa",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e4e765746849774c95101202",
+    "source_id": "b15643edc74dfc9ba156d1bfde417916c72b99cb0b5f08ba0554e1e00e79ff78",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e535bef1a0b08b933927e5fb",
+    "source_id": "cf9a17318645a2daf8e58d45786e32ea3941c356352671d5207a424aa9de19c3",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e58c8f39013c868e43a050fb",
+    "source_id": "78a622bcbab149f7afd5bfba7cd68b89",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e5bc94800311d550e101a663",
+    "source_id": "07e2129d695a490faccc75897e49655d",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e67b9178b8aaef2604beecdd",
+    "source_id": "0633af8dabeb4925bf0fb0110cc54247",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e7e1e96654e3f199eb38e9de",
+    "source_id": "Mercury_7018410",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e7f5fb8e0ce8e2f77a5d0a94",
+    "source_id": "0aab77aeba987a1a8ef4bf885d76803e19639cc77748a3c7cbaeb8372b1d730f",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e7f7b01120504260b109078b",
+    "source_id": "de49c370678f14095516a6ee068c9ad2cd07897c1037e203b132ceb618ed1b2c",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e847c7cd3f7e99df86a99b46",
+    "source_id": "6aba23170bcf45b28733efca1ce9dede",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e8aeddde3bd39c85ee18f4d8",
+    "source_id": "4ad78b0ebe8b0d8991ad7cc8f6d21676a6c7709471b8b9f97c9001d7c9cb3e72",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e92844d0c6429128036819c7",
+    "source_id": "d2d2e045ecb64a97b896429e3f4f482c",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "e929b221f746d4796e9289ad",
+    "source_id": "624edbf312201fb089079c810f6f0c85928570818eb80f19e352a197acfe1ceb",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "e9efd0e7863928639322552e",
+    "source_id": "bb73ae4641a6459fa6b9943f4b40b413",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ea09765ca0d3ed4f36dbc085",
+    "source_id": "6cf2c12940dc4b0c83c239dd9657514c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ea380d1cf51d2e8e667c9fb5",
+    "source_id": "a7dac65df6f44b9eb3ecfd30c8a936cf",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ea82feb298c6c76e0f04c6ac",
+    "source_id": "8a5cb3f9c3cc47290a462cf1ba4af69a926becd2d7885e7d41eff30848de9799",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "eb1688b67692c9a2ace68a2d",
+    "source_id": "CSZ30338",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ed55358f9aa7a675a935251e",
+    "source_id": "0ebac2e7e1a56c6ed1b9366a2253ff3d63b12206d00f905f4bd2b8dedd99bea9",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "ef2a94bfceb7a2986077fbef",
+    "source_id": "453b91dd475543b4e2d2b2f72dd3c0ec30ccc5f5e03cb1e60da1ec14606eda0c",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "efd07b6712b2f78c10760a5b",
+    "source_id": "Mercury_7137165",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f04506b36ff17e644e193aa9",
+    "source_id": "ea299fef1ae1491da27fe7a114f7d150",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f080cb58ee400c38279aa73a",
+    "source_id": "a03c8f6f99bae5afce3225071b174ee1f761ba8a4651125d22c3b0839a88991a",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f33ed9a38edb19509f04dc43",
+    "source_id": "c2f4f019bf884484a91bd7b294e3f0ae",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f3c8d0701c697d2de8a46fa5",
+    "source_id": "0eebb69418524a59813c284930197bc9",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f408c53dd206a10714a35d00",
+    "source_id": "Mercury_SC_400404",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f414c244600b035240e8be21",
+    "source_id": "af32ee59935e4a90b57a6e01d8ae0ced",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f4c5e0c1308ae11c4c589f42",
+    "source_id": "fbca8a676a7449e8ad526ad6d5b8adb8",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f4f48d799fed192f29da50ef",
+    "source_id": "27b26ddfe7164ec1ab81d34e02b6ac81",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f4f4ab06065bbe136dbb48cd",
+    "source_id": "478548fe3d5266ba422a875c88c2e821962361d91ee902e973c5d9191ce7f16d",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f4fbbe75fd1727d100699c5c",
+    "source_id": "2c95ab31e03fd83257f40f12aa48906e103ba17f01f34761ad65220d7338f36f",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f5328e4466e61ca5c5e2cb26",
+    "source_id": "b63e4e1257c26a3853dec1dbccf92f822eec0b7eb12fcf4cac34f27b4e8652f6",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f6e89aae7d72f48be9f1117f",
+    "source_id": "Mercury_417127",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f741bf14d978145c882fd957",
+    "source_id": "Mercury_SC_406833",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f758e37545267e55a995a8da",
+    "source_id": "5ced7a2edc209f87d631f2e8f4fb74e0c1ee6e0e2f4c3f9d70cd16ad195b1cd8",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f7ac4492939240428a2e9c45",
+    "source_id": "8600adf4ef63fc853f1c72957f2dcc66920a15e2779ec0d2e9d92ed4bf4c4650",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f7efba35106340a097367aae",
+    "source_id": "240c85a38e6bf8c74a3a7c45b8f377639de03c56502cf2073289fff90415a5d7",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f86bc898eea23c8c129622ff",
+    "source_id": "372f0cc4a23ed913a5da76a154e2f2049864c9a5bfbcf23decafbca977d01b44",
+    "subset": "default"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "f87fe947bffae57f0e2dbc26",
+    "source_id": "Mercury_7041650",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f8b03ff6632c40e885e4f897",
+    "source_id": "894744f78688639d0eb71ac4807b5fad2613d4659f0fa77fcb967665bea252c3",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f8c6dbf6b696d52197d95d73",
+    "source_id": "dcea4e7f4dd42003db473fa1ed8f5358397af3cef80d8f86c631175c7044b92b",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f97afe72928749a04637dfca",
+    "source_id": "b7eb8ba7684549fcf7607bc50f93cba26439bfe501b9352b522a510c57399385",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f9937a75acea588c1f77041a",
+    "source_id": "efe87c9a74be7ff6b7981d78b5c8dc339f1adee19d79c6834a9ca4bb8de6dc90",
+    "subset": "default"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "f9a2fdcd911ac783c229ac7c",
+    "source_id": "8b8ee4d36fda48c025812a2a1280ce9f96d2e32e8611667671e571b3584c83cf",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "faa93ac9948f6cfc8d28b5e8",
+    "source_id": "707b6d0c5e39afe8b4cb10df1bfc2da364ff099657e3e72100b21d3e3b4fb15a",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "fb0629887283c0621fa03634",
+    "source_id": "8e1c997d2f347e493d4dcf959f7256d7a8317c9f6312f74cddc3c8c36367ff36",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "fb4e6b7f2b95ccb5610b10d4",
+    "source_id": "Mercury_SC_402638",
+    "subset": "counterfactual"
+  },
+  {
+    "dataset": "ConflictBank",
+    "id": "fc523c249285986a3172aebf",
+    "source_id": "e30a3d08572cc495685f5ac5912e5db91c74f30ea31cbb9bc058952c4c59c499",
+    "subset": "misinformation"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "fd7e1d92ffbd42e0ed1e5a67",
+    "source_id": "2a1f1513a24749c6bc0e02dc5efe2113",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "fdae641be0a3cc7d9c996dc8",
+    "source_id": "0e7cd0e85bc246f890c54ab2a58564bb",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "fdbadf3e78e485ef2964e17f",
+    "source_id": "18d48cf5cccd422b80e21df95a0e55ac",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "fefacac58d93531bef9d004d",
+    "source_id": "8ae34218f82441c699a82cbec4c8485c",
+    "subset": "inconsistent"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ff602336c344468670ecac07",
+    "source_id": "345cc6f39eb0472ebb37229e6f4e34b1",
+    "subset": "unanswerable"
+  },
+  {
+    "dataset": "FaithEval",
+    "id": "ff941355189fe1feba2e7d60",
+    "source_id": "MCAS_2016_8_15",
+    "subset": "counterfactual"
+  }
+]

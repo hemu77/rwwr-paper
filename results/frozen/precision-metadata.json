@@ -1,0 +1,54 @@
+[
+  {
+    "repo": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B/tree/1cfa9a7208912126459214e8b04321603b3df60c",
+    "scope": "repository-wide indexed tensor elements; not active text-only parameter counts or observed GPU arithmetic",
+    "reported_dtype_elements": {
+      "BF16": 4022468096
+    },
+    "reported_total": 4022468096,
+    "architecture": [
+      "Qwen3ForCausalLM"
+    ],
+    "model_type": "qwen3",
+    "vision_config_present": false,
+    "text_width": 2560,
+    "text_blocks": 36
+  },
+  {
+    "repo": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "scope": "repository-wide indexed tensor elements; not active text-only parameter counts or observed GPU arithmetic",
+    "reported_dtype_elements": {
+      "BF16": 4659861248,
+      "F32": 3840
+    },
+    "reported_total": 4659865088,
+    "architecture": [
+      "Qwen3_5ForConditionalGeneration"
+    ],
+    "model_type": "qwen3_5",
+    "vision_config_present": true,
+    "text_width": 2560,
+    "text_blocks": 32
+  },
+  {
+    "repo": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+    "revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+    "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512-BF16/tree/ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+    "scope": "repository-wide indexed tensor elements; not active text-only parameter counts or observed GPU arithmetic",
+    "reported_dtype_elements": {
+      "BF16": 3849090048
+    },
+    "reported_total": 3849090048,
+    "architecture": [
+      "Mistral3ForConditionalGeneration"
+    ],
+    "model_type": "mistral3",
+    "vision_config_present": true,
+    "text_width": 3072,
+    "text_blocks": 26
+  }
+]

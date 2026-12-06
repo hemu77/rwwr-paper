@@ -1,0 +1,5 @@
+from pathlib import Path
+import subprocess as sp,sys
+p=next(d for d in (Path.cwd()/'qb07-recovery',Path.cwd()) if (d/'guest_replay.py').is_file());assert p.name=='qb07-recovery'
+assert (p/'challenge.sha256').read_text()=='87f54bb1a6c17ddfb9544ed81a754c6b37a366d21281e77d18e04589112f526a' and not (p/'QB_ext05_frozen_transport.txt').exists() and not (p/'qbext05/readback-run.lock').exists()
+log=(p/'recovery-run.log').open('x');child=sp.Popen([sys.executable,'-u','guest_replay.py','87f54bb1a6c17ddfb9544ed81a754c6b37a366d21281e77d18e04589112f526a'],cwd=p,stdout=log,stderr=sp.STDOUT,start_new_session=True);print('Verified-storage Q4 recovery PID',child.pid)

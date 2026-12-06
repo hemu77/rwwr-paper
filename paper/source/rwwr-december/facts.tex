@@ -1,0 +1,95 @@
+\newcommand{\qbN}{133}
+\newcommand{\qbRule}{132}
+\newcommand{\qbBest}{129}
+\newcommand{\qbFull}{126}
+\newcommand{\qbFilter}{0}
+\newcommand{\qbInstruction}{126}
+\newcommand{\qbBls}{54}
+\newcommand{\qbOther}{6}
+\newcommand{\qbAbsFull}{128}
+\newcommand{\qbAbsBase}{0}
+\newcommand{\qbPreAnswer}{379}
+\newcommand{\qbPostAnswer}{395}
+\newcommand{\qbAnswerN}{399}
+\newcommand{\qbK}{10,000}
+\newcommand{\qbReparse}{289}
+\newcommand{\qbReparseN}{300}
+\newcommand{\qbStrict}{0}
+\newcommand{\qbStrictN}{300}
+\newcommand{\qbNExt}{300}
+\newcommand{\qbCbStrata}{150}
+\newcommand{\qbFeStrata}{100}
+\newcommand{\qbFailedKeep}{1}
+\newcommand{\qbFailedScreen}{25}
+\newcommand{\qbFailedStale}{8}
+\newcommand{\qbPhaseGains}{126}
+\newcommand{\qbPhaseLosses}{0}
+\newcommand{\qbExitOrig}{16}
+\newcommand{\qbExitRetry}{32}
+\newcommand{\qbExitOrigRight}{16}
+\newcommand{\qbExitRetryRight}{32}
+\newcommand{\qbPrimaryP}{2.35\times10^{-38}}
+\newcommand{\qbMbfSpans}{7}
+\newcommand{\qbMbfAbstentions}{89}
+\newcommand{\qbMqSpans}{301}
+\newcommand{\qbMqAbstentions}{133}
+\newcommand{\qbQwenOnly}{125}
+\newcommand{\qbMinOnly}{0}
+\newcommand{\qbBetweenP}{9.40\times10^{-38}}
+\newcommand{\qbLineageClusters}{133}
+\newcommand{\qbLineageLo}{91.0}
+\newcommand{\qbLineageHi}{98.5}
+\newcommand{\qbFieldClusters}{7}
+\newcommand{\qbFieldLo}{33.3}
+\newcommand{\qbFieldHi}{98.4}
+\newcommand{\qbFieldExactLo}{30.0}
+\newcommand{\qbFieldExactHi}{98.5}
+\newcommand{\qbPublisherClusters}{6}
+\newcommand{\qbPublisherLo}{12.5}
+\newcommand{\qbPublisherHi}{97.8}
+\newcommand{\qbPublisherExactLo}{12.5}
+\newcommand{\qbPublisherExactHi}{97.8}
+\newcommand{\qbFrameClusters}{62}
+\newcommand{\qbFrameLo}{83.1}
+\newcommand{\qbFrameHi}{98.5}
+\newcommand{\qbGain}{94.7}
+\newcommand{\qbCeiling}{2}
+\newcommand{\qbConf}{95}
+\newcommand{\qbNewReplies}{6704}
+\newcommand{\qbGpuMinutes}{523}
+% The manuscript states the post-closure comparison in its selection context.
+\newcommand{\qbNewQfourFull}{133}
+\newcommand{\qbAcqNote}{These Q4 rows come from a separately logged rerun with the same frozen requests, pinned weights and backend source revision, but a separately compiled executable. The original GPU job completed its queues, but its final response file could not be independently retrieved. We did not select between runs by score or pool their outputs.}
+% Round-1 additions; every value is in stats.json or is a sum of two such values.
+\newcommand{\qbTwoPub}{127}% freeze/by_source NOAA 73 + BLS 54
+\newcommand{\qbExitN}{48}% host_exit groups 16 + 32
+\newcommand{\qbExitLo}{27}% exit qwen3-4b/bf16/on 11 + 16
+\newcommand{\qbExitHi}{45}% exit ministral q4/off 16 + 29
+\newcommand{\qbViews}{532}% freeze/n_views
+\newcommand{\qbWrongGen}{75}% terminal_outcome_counts qwen3-4b/bf16/off/natural/f0p0g0 wrong_revision
+\newcommand{\qbWrongQuote}{159}% terminal_outcome_counts qwen3-4b/bf16/off/natural/f0p1g0 wrong_revision
+\newcommand{\qbPressure}{69}% source_field_sensitivity NOAA / pressure n
+\newcommand{\qbWind}{4}% source_field_sensitivity NOAA / wind n
+\newcommand{\qbTwoTemplates}{123}% 69 + 54
+\newcommand{\qbArms}{8}% method_settings/n_arms
+\newcommand{\qbSeed}{4120721}% method_settings/seed
+\newcommand{\qbMalformed}{532}% terminal_outcome_counts ministral no-grammar arms
+\newcommand{\qbOnMalformed}{529}% terminal_outcome_counts qwen3-4b/bf16/on/natural/f1p0g0 malformed
+\newcommand{\qbOnTruncated}{3}% same cell, truncated_or_missing
+% Round-2 additions; every value is in stats.json.
+\newcommand{\qbAlwaysCurrent}{128}% host_rules/first_numeric_current/correct
+\newcommand{\qbGenNonexact}{272}% terminal_outcome_counts qwen3-4b/bf16/off/natural/f0p0g0 unsupported_or_nonexact
+\newcommand{\qbExitErrQ}{17}% host_exit/host_minus_reader/qwen3-4b/gains
+\newcommand{\qbExitErrM}{18}% host_exit/host_minus_reader/ministral3-3b-instruct/gains
+\newcommand{\qbExitPQ}{3.05\times10^{-5}}% host_exit/host_minus_reader/qwen3-4b/p_holm
+\newcommand{\qbExitPM}{2.29\times10^{-5}}% host_exit/host_minus_reader/ministral3-3b-instruct/p_holm
+\newcommand{\qbQfourGains}{3}% q4_vs_bf16/qwen3-4b/gains
+\newcommand{\qbQfourLosses}{0}% q4_vs_bf16/qwen3-4b/losses
+\newcommand{\qbQfourP}{0.5}% q4_vs_bf16/qwen3-4b/p_holm
+\newcommand{\qbNewMalformed}{1058}% post_close_followup/formats/q4/score_categories/malformed
+\newcommand{\qbOnFull}{129}% natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/correct
+\newcommand{\qbMinBfFull}{1}% natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/correct
+\newcommand{\qbMinQfourFull}{97}% natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/correct
+\newcommand{\qbQfourFull}{129}% natural/qwen3-4b~1q4~1off/f1p1g1/allviews/correct
+\newcommand{\qbExitWrongLo}{3}% fewest wrong verdicts of any reader configuration: exit ministral q4/off, 48 - 45
+\newcommand{\qbExitWrongHi}{21}% most wrong verdicts of any reader configuration: exit qwen3-4b/bf16/on, 48 - 27

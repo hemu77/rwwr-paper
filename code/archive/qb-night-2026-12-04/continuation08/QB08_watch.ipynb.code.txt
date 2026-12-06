@@ -1,0 +1,10 @@
+from pathlib import Path
+import json,subprocess as sp,time
+p=next(d for d in (Path.cwd()/'qb08-q35',Path.cwd().parent/'qb08-q35',Path.cwd()) if d.name=='qb08-q35' and (d/'guest08.py').exists())
+o=p/'qbext05'
+def rd(f):
+ try:return json.loads(f.read_bytes())
+ except (ValueError,FileNotFoundError):return {}
+s=rd(o/'followup-stage.json');a=rd(p/'QB08_followup_receipt.json');sm=[f.name for f in o.glob('smoke-*.json')]
+diag=o/'qwen35-4b-residual-server.log'
+print('Q8REC '+json.dumps(dict(stage=s.get('stage'),blocks=s.get('blocks'),archive=a,smoke=sm,gpu=sp.check_output(['nvidia-smi','--query-gpu=memory.used,utilization.gpu','--format=csv,noheader'],text=True).strip(),server_log_bytes=diag.stat().st_size if diag.exists() else 0,utc=time.time()),separators=(',',':')))

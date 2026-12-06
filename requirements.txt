@@ -1,0 +1,3 @@
+# CPU reproduction is standard-library only. This extra builds vector figures.
+matplotlib==3.10.9
+numpy==2.4.6

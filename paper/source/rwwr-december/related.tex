@@ -1,0 +1,35 @@
+\section{Related work}
+
+\paragraph{Freshness and changing records.}
+FreshLLMs scores answers against the current state of the world and studies search augmentation for keeping them current \citep{vu2023fresh}.
+evolveQA builds a separate reference for each model's knowledge cutoff from naturally changing corpora \citep{nakshatri2025evolveqa}.
+\citet{ozer2025temporal} find that several in-context versions of a fact mislead models, and they filter evolving facts through a structured external memory before reasoning; our host filter applies the same idea with provenance the host already records, rather than memory a model builds.
+The outdated-information category of CONFLICTS expects a search-augmented model to identify the conflict and prefer the most recent source \citep{cattan2025dragged}.
+STALE asks whether an agent notices that a later observation invalidates an earlier memory \citep{chao2026stale}.
+In our setting the reader does not have to decide which record is newer, because the host supplies that. The test is whether the answer follows the controlling revision when that revision changes and stays fixed when only the archive changes.
+
+\paragraph{Knowledge conflicts.}
+ConflictBank constructs conflicts from misinformation, temporal mismatch and semantic divergence \citep{su2024conflictbank}. We score only its original-evidence and misinformation-evidence items, so our external results say nothing about its temporal subset.
+WikiContradict pairs equally credible, contradictory Wikipedia passages and rewards answers that surface the conflict \citep{hou2024wikicontradict}.
+In our lineages the two records are not equals: one revision controls, so reporting both values counts as wrong.
+
+\paragraph{Grounding and abstention.}
+FaithEval tests unanswerable, inconsistent and counterfactual contexts \citep{ming2024faitheval}. Its inconsistent contexts contain competing spans, but none is designated as controlling.
+Sufficient Context finds that models often answer rather than abstain when retrieved context does not support an answer \citep{joren2024sufficient}.
+AbstentionBench finds that reasoning fine-tuning can degrade abstention \citep{kirichenko2025abstention}.
+Abstention when a passage lacks support was added to reading comprehension by \citet{rajpurkar2018know}. Our removal view is a narrower case: in unfiltered arms a plausible value remains only in the archive, and in the filtered primary arms the current text usually holds no candidate quantity at all (Section~\ref{s:design}), so it tests abstention without a competing distractor. The primary arms ran with thinking off, so we do not test the reasoning effect; one descriptive Qwen3 thinking-on run passed \qbOnFull{}/\qbN{} revision lineages but only \qbExitLo{}/\qbExitN{} exits (Tables~\ref{tab:figure-arm-intervals} and~\ref{t:exit}).
+
+\paragraph{Shortcut baselines.}
+Hypothesis-only baselines exposed annotation artifacts in natural language inference \citep{poliak2018hypothesis,gururangan2018annotation}, and question-only or passage-only baselines did the same for reading comprehension \citep{kaushik2018much}.
+Our question-blind rule plays the same role for revision grounding: it measures how much of the endpoint can be reached without the question. It is the analogue of a passage-only baseline, but a fixed diff over the two records rather than a learned model. Our four views work like a contrast set, which compares predictions across small edits of an item \citep{gardner2020contrast}. \citet{kaushik2020counterfactual} collect minimal revisions that change a label; theirs are written by humans and ours are not. Here the edits are tied to which revision controls.
+
+\paragraph{Structured output.}
+\citet{tam2024format} report that format restrictions can lower reasoning performance but can help classification-like tasks; grammar-constrained decoding enforces output structure at decoding time \citep{geng2023grammar}.
+We request the same JSON object in every arm and vary only the decoding grammar, separately from the quote-or-abstain instruction.
+Our grammar contrast (Section~\ref{s:results}) is confounded with reader and serving stack, and our tasks, extracting one span or abstaining, resemble their classification setting more than their reasoning setting. Valid JSON alone does not establish that an answer is supported.
+
+\paragraph{Computer-use verification.}
+OSWorld checks agents with execution-based scripts on the final environment state \citep{xie2024osworld}.
+\citet{rosset2026verifiers} judge web-task trajectories from screenshots, with separate process and outcome rewards.
+\citet{xu2026toctou} shows that UI state can change between an agent's observation and its action, and proposes re-checking the screen before execution.
+Our verifier is narrower than all of these. It reads terminal receipts already recorded for one requested invocation, after the fact. It addresses confusing a past success with its retry, not stale screens or task completion. Unlike hybrid API and GUI agents \citep{zhang2025ufo2}, it neither re-executes the command nor verifies GUI state or other side effects.

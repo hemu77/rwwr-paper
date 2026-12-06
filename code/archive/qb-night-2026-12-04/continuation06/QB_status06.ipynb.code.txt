@@ -1,0 +1,10 @@
+from pathlib import Path
+import sys,subprocess,datetime
+assert sys.platform=='linux' and Path('/dev/nvidiactl').exists()
+root=next(p for p in (Path.cwd(),Path.cwd()/'qb06-run',Path.cwd().parent) if (p/'guest06.py').is_file());o=root/'qbext05'
+print('UTC',datetime.datetime.now(datetime.timezone.utc).isoformat());print('SUPERVISOR',(o/'completion-supervisor.json').read_text()[-1200:])
+for n in ['memory.events','memory.current','memory.max','pids.current','pids.max']:
+ p=Path('/sys/fs/cgroup')/n; print(n,p.read_text().strip() if p.is_file() else 'unavailable')
+print('GPU',subprocess.check_output(['nvidia-smi','--query-gpu=memory.used,utilization.gpu','--format=csv,noheader'],text=True).strip())
+print('PROCESSES', '\n'.join(l for l in subprocess.check_output(['ps','-eo','pid,comm,state,rss,pcpu'],text=True).splitlines() if any(t in l.lower() for t in ['vllm','cc1','ninja','ptxas','llama','nvcc']))[-950:])
+print('FILES',[(p.name,p.stat().st_size) for p in sorted(o.glob('*.jsonl'))], 'BUILD',[(p.name,p.stat().st_size) for p in o.glob('q4-build*')]);print('TAIL',(root/'run06.log').read_text(errors='replace')[-500:])

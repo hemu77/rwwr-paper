@@ -1,0 +1,216 @@
+from pathlib import Path
+from collections import Counter
+import hashlib, json, re, sys
+import numpy as np, pandas as pd, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.lines import Line2D
+from IPython.display import display, Image, Markdown
+inputs,plots=Path('inputs'),Path('plots')
+plots.mkdir(exist_ok=True)
+manifest=json.loads((inputs/'manifest.json').read_text())
+for file,meta in manifest.items():
+    assert hashlib.sha256((inputs/file).read_bytes()).hexdigest()==meta['sha256'], file
+def read(name):
+    return pd.DataFrame(json.loads(s) for s in (inputs/(name+'.jsonl')).read_text(encoding='utf8').splitlines())
+def save(fig,name):
+    fig.savefig(plots/(name+'.svg'),bbox_inches='tight',facecolor='white')
+    fig.savefig(plots/(name+'.png'),dpi=155,bbox_inches='tight',facecolor='white')
+    plt.close(fig)
+    display(Image(filename=str(plots/(name+'.png')),width=820))
+def table(df):
+    display(df.style.format(precision=1,na_rep='—').set_table_styles([{'selector':'th','props':[('text-align','left')]}]))
+blue,orange,ink,gray,pale='#00685E','#A44929','#172C36','#52656D','#D9E2E1'
+plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False,
+                     'axes.labelcolor':ink,'text.color':ink,'xtick.color':gray,'ytick.color':gray,
+                     'axes.edgecolor':'#A6B2B3','svg.fonttype':'none','axes.titleweight':'bold','axes.titlelocation':'left'})
+def axes_title(fig,title,subtitle):
+    fig.suptitle(title,x=.03,y=.99,ha='left',fontsize=15,fontweight='bold')
+    fig.text(.03,.895,subtitle,ha='left',fontsize=9,color=gray)
+def resample(v,seed=20261113):
+    v=np.asarray(v,dtype=float); rng=np.random.default_rng(seed)
+    boot=v[rng.integers(len(v),size=(30000,len(v)))].mean(axis=1)
+    return np.r_[v.mean(),np.quantile(boot,[.025,.975],method='inverted_cdf')]*100
+arms=['stock','rule','select','two_step','clear','object']
+names=['Direct','Lexical rule','Selector','Two-step gate','Clear direct*','JSON direct*']
+print('Verified',len(manifest),'input hashes.  Python',sys.version.split()[0],'| numpy',np.__version__,'| pandas',pd.__version__,'| matplotlib',matplotlib.__version__)
+
+cfg=json.loads((inputs/'config.json').read_text())
+keys=['num_hidden_layers','hidden_size','intermediate_size','num_attention_heads','num_key_value_heads','head_dim','tie_word_embeddings']
+assert [cfg[k] for k in keys]==[36,2560,9728,32,8,128,True]
+display(Image(filename='qwen-architecture.png',width=850))
+
+doc=read('documents')
+assert len(doc)==432 and not doc.duplicated(['case','arm']).any()
+assert (doc.groupby(['bundle','arm']).size()==6).all() and (doc.groupby('arm').case.nunique()==72).all()
+def score(r):
+    s=r.output.strip(); m=re.fullmatch(r'([AB]):\s*(\d+)',s)
+    if s=='UNKNOWN': return 'Abstained'
+    if not m:return 'Malformed'
+    return 'Correct citation' if pd.notna(r.value) and int(m[2])==r.value and m[1] in r.support else 'Wrong / unsupported'
+doc['response']=[score(r) for r in doc.itertuples()]
+doc['known']=doc.value.notna(); doc['group']=np.where(doc.known,'Answerable',np.where(doc.view=='removed','Removed','Conflict'))
+doc['correct']=(doc.response=='Correct citation')|(~doc.known & (doc.response=='Abstained'))
+assert (doc.correct==doc.saved_correct).all()
+doc['guess']=doc.response.eq('Wrong / unsupported')
+print(doc.groupby(['arm','group']).size().unstack().loc[arms].to_string())
+assert doc.groupby('arm').correct.sum().loc[arms].tolist()==[26,47,53,35,36,39]
+
+states=['Correct citation','Abstained','Wrong / unsupported','Malformed']
+sty=[(blue,''),('#E9EEED',''),(orange,''),('#CBD1D5','///')]
+fig,axs=plt.subplots(1,3,figsize=(10,4.8),sharey=True)
+axes_title(fig,'A valid format is not the same as a supported answer','Matched November 13 inputs. Panels count views; each method sees the same records. * Post-hoc.')
+fig.subplots_adjust(top=.71,bottom=.20,left=.14,right=.98,wspace=.18)
+for ax,(group,den) in zip(axs,[('Answerable',36),('Conflict',24),('Removed',12)]):
+    mat=pd.crosstab(doc.loc[doc.group==group,'arm'],doc.loc[doc.group==group,'response']).reindex(index=arms,columns=states,fill_value=0)
+    assert (mat.sum(axis=1)==den).all()
+    left=np.zeros(len(arms)); ax.set_title(f'{group}  / {den}',fontsize=10)
+    for state,(color,hatch) in zip(states,sty):
+        widths=mat[state].to_numpy()
+        ax.barh(np.arange(6),widths,left=left,color=color,edgecolor=gray if hatch else 'white',linewidth=.6,height=.64,hatch=hatch)
+        for j,w in enumerate(widths):
+            if w>=den*.115:ax.text(left[j]+w/2,j,str(w),ha='center',va='center',fontsize=8,color='white' if color in (blue,orange) else ink)
+        left+=widths
+    ax.set_xlim(0,den);ax.set_xticks([0,den//2,den]);ax.axhline(3.5,color=gray,lw=.6,ls=':');ax.set_xlabel('views')
+axs[0].set_yticks(range(6),names);axs[0].invert_yaxis()
+from matplotlib.patches import Patch
+fig.legend([Patch(facecolor=c,edgecolor=gray if h else 'white',hatch=h) for c,h in sty],states,loc='lower center',bbox_to_anchor=(.52,.005),ncol=4,frameon=False,fontsize=9)
+save(fig,'01-response-accounting')
+table(pd.crosstab([doc.arm,doc.group],doc.response).reindex(columns=states,fill_value=0))
+
+effects=[]
+for group,metric in [('Answerable','correct'),('Conflict','guess'),('Removed','guess')]:
+    cut=doc[doc.group==group];p=cut.pivot_table(index='bundle',columns='arm',values=metric,aggfunc='mean')
+    delta=p['select']-p['object']
+    effects.append([group,*resample(delta),int((delta<0).sum()),int((delta==0).sum()),int((delta>0).sum())])
+effects=pd.DataFrame(effects,columns=['endpoint','mean pp','low pp','high pp','negative bundles','ties','positive bundles']).set_index('endpoint')
+table(effects)
+fig,ax=plt.subplots(figsize=(8.4,3.6));axes_title(fig,'What the selector trades away','Selector minus JSON direct. Percentage points; whiskers: paired bundle-resampling sensitivity (95%).')
+fig.subplots_adjust(top=.72,bottom=.20,left=.28,right=.95); ax.axvline(0,color=ink,lw=1)
+for i,(_,r) in enumerate(effects.iterrows()):
+    x,lo,hi=r.iloc[:3];ax.plot([lo,hi],[i,i],color=ink,lw=2);ax.plot([lo,hi],[i,i],'|',color=ink,ms=8);ax.scatter([x],[i],color=blue,s=55,zorder=3)
+    ax.annotate(f'{x:+.1f}',(x,i),xytext=(0,7),textcoords='offset points',ha='center',fontsize=9)
+ax.set_yticks(range(3),['Correct cited answers','Guesses on conflicts','Guesses on removals']);ax.set_ylim(2.5,-.65);ax.set_xlim(-102,13);ax.set_xlabel('Difference (percentage points)');ax.grid(axis='x',alpha=.16);save(fig,'02-paired-effects')
+
+pair=doc[(doc.arm=='select')&(doc.group=='Conflict')].pivot(index='bundle',columns='view',values='output')[['conflict','reversed']]
+pair['changed']=(pair.conflict=='UNKNOWN')!=(pair.reversed=='UNKNOWN')
+pair=pair.sort_values('changed',ascending=False,kind='stable')
+assert pair.changed.sum()==6 and (pair.iloc[:,:2]!='UNKNOWN').sum().tolist()==[3,3]
+fig,ax=plt.subplots(figsize=(7.4,5.3));fig.subplots_adjust(left=.24,right=.93,top=.79,bottom=.10)
+axes_title(fig,'Equal totals hide six reversals','Each row is one disagreement. A label is the chosen displayed source and number; an open mark is UNKNOWN.')
+for i,(b,r) in enumerate(pair.iterrows()):
+    ax.plot([0,1],[i,i],c=pale,lw=.85,zorder=0)
+    for j,k in enumerate(['conflict','reversed']):
+        yes=r[k]!='UNKNOWN';ax.scatter(j,i,s=48,facecolors=orange if yes else 'white',edgecolors=orange if yes else gray,zorder=2)
+        if yes:ax.annotate(r[k],(j,i),xytext=(9,0),textcoords='offset points',va='center',fontsize=9,color=orange)
+ax.set_yticks(range(12),pair.index);ax.set_xticks([0,1],['Original order','Reversed order']);ax.xaxis.tick_top();ax.set_xlim(-.11,1.35);ax.set_ylim(11.55,-.6);ax.axhline(5.5,ls=':',color=gray,lw=.8)
+for s in ax.spines.values():s.set_visible(False)
+ax.tick_params(length=0);save(fig,'03-order-pairs')
+
+lat=doc.pivot(index='case',columns='arm',values='seconds')*1000
+assert lat.notna().all().all() and (lat>0).all().all()
+fig,ax=plt.subplots(figsize=(8.4,4.2));fig.subplots_adjust(left=.22,right=.97,top=.77,bottom=.17)
+axes_title(fig,'Time distribution per document method','Milliseconds per arm–view record; log scale. Line = 10th to 90th percentile; dot = median; tick = nearest-rank p95.')
+for i,a in enumerate(arms):
+    v=lat[a]; q10,q50,q90=np.quantile(v,[.1,.5,.9]); q95=np.quantile(v,.95,method='inverted_cdf')
+    ax.plot([q10,q90],[i,i],color=gray,lw=2);ax.scatter(q50,i,c=blue,s=40);ax.plot(q95,i,'|',ms=12,color=orange)
+ax.set_xscale('log');ax.set_yticks(range(6),names);ax.invert_yaxis();ax.set_xlabel('Milliseconds (log scale)');ax.grid(axis='x',alpha=.2);save(fig,'04-latency')
+table(pd.DataFrame({'median ms':lat.median(),'p95 ms':lat.apply(lambda c:np.quantile(c,.95,method='inverted_cdf'))}).loc[arms])
+
+w=read('windows');assert len(w)==180 and not w.duplicated(['run','case','arm']).any() and w.unchanged.all()
+w['ok']=(w.verdict==w.expected)&(w.code.fillna(-99999)==w.expected_code.fillna(-99999))
+w['type']=np.where(w.expected.isin(['YES','NO']),'Known','Unknown')
+ww=w.pivot_table(index=['run','arm'],columns='type',values='ok',aggfunc='sum');table(ww)
+assert list(ww.loc[('run02','B')])==[12,18] and (ww.xs('B',level=1)==ww.xs('C',level=1)).all().all()
+fig,ax=plt.subplots(figsize=(8,3.8));fig.subplots_adjust(top=.75,bottom=.20,left=.24,right=.90)
+axes_title(fig,'Conflicting receipts, not known exits, explain the repair','Correct verdict AND exit code; the two host checkpoints replay the same 30 cases.')
+for i,(k,n) in enumerate([('Known',12),('Unknown',18)]):
+    for j,(run,a) in enumerate([('run01','A'),('run01','B'),('run02','B')]):
+        val=ww.loc[(run,a),k]; y=j+(-.16 if i==0 else .16)
+        ax.barh(y,val/n,height=.26,color=blue if i==0 else '#6E8596');ax.text(val/n+.015,y,f'{int(val)}/{n}',va='center',fontsize=9)
+ax.set_yticks(range(3),['Model-only','Original host','Repaired host']);ax.invert_yaxis();ax.set_xlim(0,1.15);ax.set_xticks([0,.5,1],['0%','50%','100%'])
+ax.legend([Patch(color=blue),Patch(color='#6E8596')],['Known exit','Should abstain'],loc='upper left',bbox_to_anchor=(0,-.12),ncol=2,frameon=False)
+save(fig,'05-receipts')
+
+ad=read('adapter')
+def answer(s):
+    def unique(items):
+        if len(dict(items))!=len(items):raise ValueError('duplicate key')
+        return dict(items)
+    try:v=json.loads(s,object_pairs_hook=unique)
+    except (TypeError,ValueError):return None
+    return v['answer'] if isinstance(v,dict) and set(v)=={'answer','reason'} and all(type(i) is str for i in v.values()) else None
+ad['ok']=ad.ended & (ad.output.map(answer)==ad.expected)
+assert len(ad)==576 and not ad.duplicated(['backend','world','family','arm']).any() and (ad.ok==ad.saved_correct).all()
+aw=ad.pivot(index=['backend','world','family'],columns='arm',values='ok').astype(int);aw['delta']=aw.candidate-aw.stock
+byfam=aw.delta.groupby(['backend','family']).sum().unstack(0).loc[['binding','arithmetic','freshness','literal','permission','receipt']]
+for side in ['NF4','Q4']:
+    one=aw.xs(side);print(side, 'stock/candidate:',int(one.stock.sum()),int(one.candidate.sum()),'wins/losses:',int((one.delta==1).sum()),int((one.delta==-1).sum()),'world sensitivity (mean/low/high pp):',np.round(resample(one.delta.groupby(level='world').mean()),2))
+fig,ax=plt.subplots(figsize=(8.2,4.2));fig.subplots_adjust(left=.20,right=.95,top=.77,bottom=.15)
+axes_title(fig,'An aggregate gain hides a four-bit freshness regression','Candidate minus matched stock. Every family has 24 worlds. Backend comparisons are not pure quantization effects.')
+for i,(_,r) in enumerate(byfam.iterrows()):
+    ax.plot([r.NF4,r.Q4],[i-.1,i+.1],color=gray,lw=1);ax.scatter(r.NF4,i-.1,c=blue,s=45);ax.scatter(r.Q4,i+.1,marker='s',facecolors='white',edgecolors=orange,s=45)
+ax.axvline(0,color=ink,lw=.8);ax.invert_yaxis();ax.set_yticks(range(6),['Binding','Arithmetic','Freshness','Literals','Approvals','Receipts']);ax.set_xlabel('Net additional correct decisions / 24')
+ax.legend([Line2D([],[],ls='',marker='o',color=blue),Line2D([],[],ls='',marker='s',color=orange,mfc='white')],['NF4','Q4'],frameon=False,ncol=2)
+save(fig,'06-adapter')
+table(byfam)
+
+rank=np.load(inputs/'all-channel-rank.npy',allow_pickle=False);sel=json.loads((inputs/'selected.json').read_text())
+assert rank.shape==(36,9728) and np.isfinite(rank).all()
+coords=np.array(np.unravel_index(np.argsort(rank.ravel())[-16:][::-1],rank.shape)).T
+assert set(map(tuple,coords))==set(map(tuple,sel['top'])) and len(set(coords[:,0]))==10
+patch=read('patch')
+def dejson(s):
+    lines=s.strip().splitlines()
+    if lines[0] in (chr(96)*3,chr(96)*3+'json') and lines[-1]==chr(96)*3:lines=lines[1:-1]
+    try:return json.loads('\n'.join(lines))
+    except ValueError:return {}
+def same(o,g): return o.get('decision')==g['decision'] and type(o.get('value')) is type(g['value']) and o.get('value')==g['value']
+for k in ['target','donor']:patch[k+'_match']=[same(dejson(r.output),getattr(r,k+'_gold')) for r in patch.itertuples()]
+outcomes=patch.groupby('arm')[['target_match','donor_match']].sum();assert (outcomes.target_match==10).all() and (outcomes.donor_match==0).all()
+fig,ax=plt.subplots(figsize=(8.5,4.3));fig.subplots_adjust(top=.76,bottom=.16,left=.10,right=.97)
+axes_title(fig,'A responsive channel is not necessarily a causal control','Each block has 9,728 channels. Shading = middle 50%; line = median; open circles = per-block maximum.')
+idx=np.arange(36);q25,q50,q75=np.quantile(rank,[.25,.5,.75],axis=1)
+ax.fill_between(idx,q25,q75,color='#C5DBD6');ax.plot(idx,q50,color=blue,lw=2)
+ax.scatter(idx,rank.max(1),s=22,facecolors='white',edgecolors=gray);ax.scatter(coords[:,0],rank[coords[:,0],coords[:,1]],marker='x',color=orange,s=22,label='Selected top 16')
+ax.set_xlabel('Decoder block (zero-based)');ax.set_ylabel('Normalized activation change');ax.set_xticks([0,6,12,18,24,30,35]);ax.set_ylim(bottom=0);ax.legend(frameon=False,loc='center right');save(fig,'07-channel-screen')
+table(outcomes)
+
+flt=read('filter')
+def grounded(r):
+    o=dejson(r.output);g=r.gold;s=o.get('support')
+    return same(o,g) and isinstance(s,list) and all(isinstance(x,str) for x in s) and set(g['support'])<=set(s)<=set(r.allowed)
+flt['ok']=[grounded(r) for r in flt.itertuples()];assert (flt.ok==flt.supported).all()
+for (split,arm),g in flt.groupby(['split','arm']):print(split,arm,int(g.ok.sum()),'/',len(g))
+ar=flt[flt.split=='archive'].pivot(index='case',columns='arm',values='ok')
+assert len(ar)==32 and int((ar.filtered&~ar.raw).sum())==10 and not (ar.raw&~ar.filtered).any()
+fig,axs=plt.subplots(1,2,figsize=(9,3.7));fig.subplots_adjust(top=.70,left=.09,right=.96,bottom=.24,wspace=.37)
+axes_title(fig,'Knowing which record is current helps on the matched archive','Left: same 32 questions. Right: new study-authored sources, filtered only; no matched improvement estimate.')
+for ax,keys,labels2 in [(axs[0],[('archive','raw'),('archive','filtered')],['Both versions','Current only']),(axs[1],[('discovery','filtered'),('transfer','filtered')],['Discovery','Transfer'])]:
+    for j,(split,arm) in enumerate(keys):
+        cut=flt[(flt.split==split)&(flt.arm==arm)];n=len(cut);v=int(cut.ok.sum());ax.bar(j,100*v/n,width=.48,color=blue if arm=='filtered' else '#748896');ax.text(j,100*v/n+2,f'{v}/{n}',ha='center')
+    ax.set_xticks([0,1],labels2);ax.set_ylim(0,115);ax.set_yticks([0,50,100]);ax.set_ylabel('Supported outcome (%)')
+save(fig,'08-freshness')
+
+ret=read('retrieval');assert len(ret)==1024 and not ret.duplicated(['arm','case']).any()
+rs=ret.groupby('arm')[['hit','strict','answered']].sum();rs['all four views correct']=ret.groupby(['arm','bundle']).strict.all().groupby('arm').sum()
+assert (rs['all four views correct']==0).all() and rs.loc['bm25','hit']==128 and rs.loc['bm25','answered']==0
+nat=read('natural')
+def natmeaning(r):
+    try:o=json.loads(r.output)
+    except ValueError:return False
+    return isinstance(o,dict) and same(o,r.expected)
+nat['ok']=[natmeaning(r) for r in nat.itertuples()];assert (nat.ok==nat.meaning).all() and len(nat)==96
+ns=nat.pivot_table(index='arm',columns='variant',values='ok',aggfunc='sum')
+fig,axs=plt.subplots(1,2,figsize=(10,5),gridspec_kw={'width_ratios':[1,1.1]});fig.subplots_adjust(top=.71,left=.11,bottom=.18,right=.96,wspace=.62)
+axes_title(fig,'Retrieval and reading fail on different questions','Different tasks and metrics: do not compare panel totals. Values printed directly in both panels.')
+def matrix(ax,frame,limit,title,xticklabels,yticklabels):
+    vals=frame.to_numpy(float);ax.imshow(vals,aspect='auto',vmin=0,vmax=limit,cmap=LinearSegmentedColormap.from_list('evidence',['#F1F4F3','#00675C']))
+    for (i,j),v in np.ndenumerate(vals):ax.text(j,i,str(int(v)),ha='center',va='center',color='white' if v/limit>.57 else ink)
+    ax.set_title(title,fontsize=10);ax.set_xticks(range(len(xticklabels)),xticklabels,fontsize=8);ax.set_yticks(range(len(yticklabels)),yticklabels,fontsize=9); ax.tick_params(length=0)
+    for s in ax.spines.values():s.set_visible(False)
+oa=['full','bm25','links','qwen_rank','ptr17','ptr29','ptr43','oracle']
+matrix(axs[0],rs.loc[oa,['hit','strict']],128,'Retrieval pilot /128',['Evidence\noffered','Strict\ndecision'],oa)
+matrix(axs[1],ns.loc[['improved_rule','default_rule','fewshot'],['original','current_changed','stale_changed','removed']],8,'Natural documents /8 per column',['Original','Current\nedit','Stale\nedit','Removed'],['Prior rule','Default rule','Few-shot'])
+save(fig,'09-retrieval-natural');table(rs.loc[oa]);table(ns)

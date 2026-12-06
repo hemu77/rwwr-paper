@@ -1,0 +1,18 @@
+from pathlib import Path
+import sys,subprocess as sp,json,os,shutil
+p=next(d for d in (Path.cwd()/'qb07-recovery',Path.cwd()) if (d/'guest_replay.py').is_file());o=p/'qbext05'
+assert p.name=='qb07-recovery' and sys.platform=='linux'
+state=json.loads((o/'completion-supervisor.json').read_bytes());assert state['stage']=='closed: operational failure'
+assert 'CMake was unable to find a build program corresponding to "Ninja"' in (o/'q4-build.log').read_text()
+assert not list(o.glob('*.jsonl')) and not (o/'q4-build.json').exists()
+old=int((o/'readback-run.lock').read_text());proc=Path('/proc')/str(old);assert not proc.exists() or (proc/'stat').read_text().split(') ')[1].startswith('Z')
+src=(p/'guest_replay.py').read_text()
+for a,b in [('readback-run.lock','readback-ninja.lock'),('"cmake==3.31.6"','"cmake==3.31.6","ninja==1.11.1.4"')]:
+ assert src.count(a)==1;src=src.replace(a,b)
+compile(src,'guest_replay_ninja.py','exec')
+with (p/'guest_replay_ninja.py').open('x') as f:f.write(src)
+print('Toolchain:',{name:shutil.which(name) for name in ('gcc','g++','nvcc','ninja')})
+log=(p/'recovery-ninja.log').open('x')
+q=sp.Popen([sys.executable,'-u','guest_replay_ninja.py','87f54bb1a6c17ddfb9544ed81a754c6b37a366d21281e77d18e04589112f526a'],cwd=p,stdout=log,stderr=sp.STDOUT,start_new_session=True)
+print('Ninja-provisioned build PID',q.pid)
+

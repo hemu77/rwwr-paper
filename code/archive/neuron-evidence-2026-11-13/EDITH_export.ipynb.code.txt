@@ -1,0 +1,15 @@
+from pathlib import Path
+import hashlib, json
+p=Path.cwd(); assert p.name=='neuron-pilot-output'
+m=json.loads((p/'manifest.json').read_text()); assert 'RESULT.json' in m and 'rows.jsonl' in m and 'freeze.json' in m
+names=['RESULT.json','environment.json','freeze.json','rows.jsonl','gate.json','selected.json','patches.jsonl','run.log','study.py','inputs.json','all-channel-rank.npy']
+if json.loads((p/'gate.json').read_text())['go']: assert all(x in m for x in ['selected.json','patches.jsonl','all-channel-rank.npy'])
+out={}; hashes={}
+for name in names:
+ if name not in m: continue
+ b=(p/name).read_bytes(); digest=hashlib.sha256(b).hexdigest(); assert digest==m[name],name; hashes[name]=digest
+ if not name.endswith('.npy'): out[name]=b.decode('utf-8')
+target=p/'EDITH_neuron_evidence_20261113_results.json'; package=json.dumps({'text_files':out,'hashes':hashes},ensure_ascii=True).encode();
+with target.open('xb') as f:f.write(package)
+assert hashlib.sha256(target.read_bytes()).digest()==hashlib.sha256(package).digest(); print('RESULT PACKAGE',target.name,len(package),hashlib.sha256(package).hexdigest()); print('FULL MAP',hashes.get('all-channel-rank.npy','not run'))
+

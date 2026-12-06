@@ -1,0 +1,7 @@
+from pathlib import Path
+import hashlib,sys,subprocess
+root=next(p.resolve() for p in (Path.cwd(),Path.cwd().parent,Path.cwd()/'qb06-run') if (p/'guest06.py').is_file())
+p=root/'qbext05/verified_parity06.py';assert sys.platform=='linux' and root.name=='qb06-run' and hashlib.sha256(p.read_bytes()).hexdigest()=='c732fd213d44b0f3149026190156ad58aec78b2bfd6789d74965b1a656151106'
+assert not (root/'qbext05/parity-evidence06.lock').exists(), 'already queued; no second launch'
+z=subprocess.Popen([sys.executable,'-u','-c',"import runpy,sys;sys.path.insert(0,'.');runpy.run_path(sys.argv[1],run_name='__main__')",str(p)],cwd=root,stdout=(root/'parity06.log').open('a'),stderr=subprocess.STDOUT,start_new_session=True);print('Parity queue PID',z.pid)
+

@@ -1,0 +1,2747 @@
+{
+  "input_sha256": {
+    "stats.json": "c86864897caeca72585d4637c9a357da8ec2a6f183f0edb970a4f2818eef6d80"
+  },
+  "records": [
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 000 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 000 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 000 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 000 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 001 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 001 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 001 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 001 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 010 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 010 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 010 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 010 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 011 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 011 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 011 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 011 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 101 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 101 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 101 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 101 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 110 correct",
+      "value": 126,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 110 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 110 CI lower",
+      "value": 121.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 110 CI upper",
+      "value": 131.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 111 correct",
+      "value": 126,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 111 CI lower",
+      "value": 121.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/off 111 CI upper",
+      "value": 131.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 000 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f0p0g0/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 001 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f0p0g1/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 010 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f0p1g0/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 011 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f0p1g1/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1on/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 101 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p0g1/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 110 not scored",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p1g0/allviews"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 111 correct",
+      "value": 129,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 111 CI lower",
+      "value": 125.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 BF16/on 111 CI upper",
+      "value": 132.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1on/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 000 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 000 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 000 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 000 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 001 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 001 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 001 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 001 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 010 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 010 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 010 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 010 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 011 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 011 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 011 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 011 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 101 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 101 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 101 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 101 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 110 correct",
+      "value": 129,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 110 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 110 CI lower",
+      "value": 125.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 110 CI upper",
+      "value": 132.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 111 correct",
+      "value": 129,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 111 CI lower",
+      "value": 125.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3 Q4/off 111 CI upper",
+      "value": 132.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 000 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 000 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 000 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 000 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 001 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 001 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 001 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 001 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 010 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 010 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 010 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 010 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 011 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 011 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 011 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 011 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 101 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 101 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 101 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 101 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 110 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 110 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 110 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 110 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 111 correct",
+      "value": 1,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 111 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral BF16/off 111 CI upper",
+      "value": 3.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 000 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 000 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 000 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 000 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 001 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 001 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 001 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 001 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 010 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 010 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 010 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 010 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 011 correct",
+      "value": 90,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 011 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 011 CI lower",
+      "value": 79.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 011 CI upper",
+      "value": 101.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 101 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 101 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 101 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 101 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 110 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 110 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 110 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 110 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 111 correct",
+      "value": 97,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 111 CI lower",
+      "value": 87.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Ministral Q4/off 111 CI upper",
+      "value": 107.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 000 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 000 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 000 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 000 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f0p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 001 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 001 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 001 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 001 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f0p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 010 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 010 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 010 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 010 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f0p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 011 correct",
+      "value": 15,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 011 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 011 CI lower",
+      "value": 8.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 011 CI upper",
+      "value": 22.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f0p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 100 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 100 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 100 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 100 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f1p0g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 101 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 101 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 101 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 101 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f1p0g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 110 correct",
+      "value": 0,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 110 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 110 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 110 CI upper",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f1p1g0/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 111 correct",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 111 CI lower",
+      "value": 133.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 Q4/off 111 CI upper",
+      "value": 133.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Question-blind",
+      "value": 132,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/question_blind_current_minus_archived/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Question-blind CI lower",
+      "value": 130.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/question_blind_current_minus_archived/ci95/0",
+        "/host_rules/question_blind_current_minus_archived/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Question-blind CI upper",
+      "value": 133.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/question_blind_current_minus_archived/ci95/1",
+        "/host_rules/question_blind_current_minus_archived/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Always-current",
+      "value": 128,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/first_numeric_current/correct"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Always-current CI lower",
+      "value": 123.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/first_numeric_current/ci95/0",
+        "/host_rules/first_numeric_current/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Always-current CI upper",
+      "value": 132.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/host_rules/first_numeric_current/ci95/1",
+        "/host_rules/first_numeric_current/n"
+      ]
+    },
+    {
+      "figure": 3,
+      "label": "Qwen3.5 BF16/off 111 (not scored)",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/bf16/natural/f1p1g1/allviews"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "lineages groups",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/lineage/clusters"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "lineages difference",
+      "value": 94.73684210526315,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/lineage/delta"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "lineages lower",
+      "value": 90.97744360902256,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/lineage/ci95/0"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "lineages upper",
+      "value": 98.49624060150376,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/lineage/ci95/1"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "question frames groups",
+      "value": 62,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_exact_masked_frame/clusters"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "question frames difference",
+      "value": 94.73684210526315,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_exact_masked_frame/delta"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "question frames lower",
+      "value": 83.07692307692308,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_exact_masked_frame/ci95/0"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "question frames upper",
+      "value": 98.49624060150376,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_exact_masked_frame/ci95/1"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "field templates groups",
+      "value": 7,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_field_template/clusters"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "field templates difference",
+      "value": 94.73684210526315,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_field_template/delta"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "field templates lower",
+      "value": 30.0,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_field_template/exact_bootstrap_ci95/0"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "field templates upper",
+      "value": 98.48484848484848,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher_field_template/exact_bootstrap_ci95/1"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "publishers groups",
+      "value": 6,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher/clusters"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "publishers difference",
+      "value": 94.73684210526315,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher/delta"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "publishers lower",
+      "value": 12.5,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher/exact_bootstrap_ci95/0"
+      ]
+    },
+    {
+      "figure": 4,
+      "label": "publishers upper",
+      "value": 97.81818181818181,
+      "operation": "percentage points",
+      "source": "stats.json",
+      "pointers": [
+        "/paired_sensitivity/qwen3-4b~1bf16~1off/publisher/exact_bootstrap_ci95/1"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host frozen errors",
+      "value": 0,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/frozen/n",
+        "/host_exit/groups/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/frozen/n"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host fresh errors",
+      "value": 0,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/fresh/n",
+        "/host_exit/groups/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/fresh/n"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/frozen/n",
+        "/host_exit/groups/fresh/n"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Host total errors",
+      "value": 0,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/host_exit/groups/frozen/n",
+        "/host_exit/groups/frozen/correct",
+        "/host_exit/groups/fresh/n",
+        "/host_exit/groups/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off frozen errors",
+      "value": 4,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1off/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off fresh errors",
+      "value": 13,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/fresh/observed",
+        "/exit/qwen3-4b~1bf16~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/off total errors",
+      "value": 17,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1off/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1off/frozen/correct",
+        "/exit/qwen3-4b~1bf16~1off/fresh/observed",
+        "/exit/qwen3-4b~1bf16~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on frozen errors",
+      "value": 5,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1on/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on fresh errors",
+      "value": 16,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/fresh/observed",
+        "/exit/qwen3-4b~1bf16~1on/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1on/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 BF16/on total errors",
+      "value": 21,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1bf16~1on/frozen/observed",
+        "/exit/qwen3-4b~1bf16~1on/frozen/correct",
+        "/exit/qwen3-4b~1bf16~1on/fresh/observed",
+        "/exit/qwen3-4b~1bf16~1on/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off frozen errors",
+      "value": 1,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/frozen/observed",
+        "/exit/qwen3-4b~1q4~1off/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off fresh errors",
+      "value": 7,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/fresh/observed",
+        "/exit/qwen3-4b~1q4~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/frozen/observed",
+        "/exit/qwen3-4b~1q4~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3 Q4/off total errors",
+      "value": 8,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/qwen3-4b~1q4~1off/frozen/observed",
+        "/exit/qwen3-4b~1q4~1off/frozen/correct",
+        "/exit/qwen3-4b~1q4~1off/fresh/observed",
+        "/exit/qwen3-4b~1q4~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off frozen errors",
+      "value": 3,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off fresh errors",
+      "value": 15,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/observed",
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral BF16/off total errors",
+      "value": 18,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1bf16~1off/frozen/correct",
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/observed",
+        "/exit/ministral3-3b-instruct~1bf16~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off frozen errors",
+      "value": 0,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off fresh errors",
+      "value": 3,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/observed",
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Ministral Q4/off total errors",
+      "value": 3,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/observed",
+        "/exit/ministral3-3b-instruct~1q4~1off/frozen/correct",
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/observed",
+        "/exit/ministral3-3b-instruct~1q4~1off/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off frozen errors",
+      "value": 2,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/frozen/observed",
+        "/post_close_followup/formats/q4/exit/frozen/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off frozen n",
+      "value": 16,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/frozen/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off fresh errors",
+      "value": 11,
+      "operation": "errors",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/fresh/observed",
+        "/post_close_followup/formats/q4/exit/fresh/correct"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off fresh n",
+      "value": 32,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off combined n",
+      "value": 48,
+      "operation": "sum",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/frozen/observed",
+        "/post_close_followup/formats/q4/exit/fresh/observed"
+      ]
+    },
+    {
+      "figure": 5,
+      "label": "Qwen3.5 Q4/off total errors",
+      "value": 13,
+      "operation": "original n − correct + retry/missing n − correct",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/exit/frozen/observed",
+        "/post_close_followup/formats/q4/exit/frozen/correct",
+        "/post_close_followup/formats/q4/exit/fresh/observed",
+        "/post_close_followup/formats/q4/exit/fresh/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 BF16/off 111 correct",
+      "value": 126,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 BF16/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 BF16/off 111 CI lower",
+      "value": 121.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 BF16/off 111 CI upper",
+      "value": 131.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 Q4/off 111 correct",
+      "value": 129,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 Q4/off 111 CI lower",
+      "value": 125.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/ci95/0",
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3 Q4/off 111 CI upper",
+      "value": 132.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/ci95/1",
+        "/natural/qwen3-4b~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral BF16/off 111 correct",
+      "value": 1,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral BF16/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral BF16/off 111 CI lower",
+      "value": 0.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral BF16/off 111 CI upper",
+      "value": 3.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1bf16~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral Q4/off 111 correct",
+      "value": 97,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral Q4/off 111 CI lower",
+      "value": 87.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/ci95/0",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Ministral Q4/off 111 CI upper",
+      "value": 107.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/ci95/1",
+        "/natural/ministral3-3b-instruct~1q4~1off/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3.5 Q4/off 111 correct",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/correct"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3.5 Q4/off 111 n",
+      "value": 133,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3.5 Q4/off 111 CI lower",
+      "value": 133.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/ci95/0",
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3.5 Q4/off 111 CI upper",
+      "value": 133.0,
+      "operation": "count scale",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/ci95/1",
+        "/post_close_followup/formats/q4/natural/f1p1g1/allviews/n"
+      ]
+    },
+    {
+      "figure": 6,
+      "label": "Qwen3.5 BF16 all-views (not scored)",
+      "value": null,
+      "operation": "identity",
+      "source": "stats.json",
+      "pointers": [
+        "/post_close_followup/formats/bf16/natural/f1p1g1/allviews"
+      ]
+    }
+  ]
+}

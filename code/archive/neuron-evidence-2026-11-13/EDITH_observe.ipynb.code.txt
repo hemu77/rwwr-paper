@@ -1,0 +1,12 @@
+from pathlib import Path
+import os, subprocess, time, json
+p=Path.cwd(); assert p.name=='neuron-pilot-output'
+print('UTC',time.strftime('%H:%M:%S',time.gmtime()))
+print(subprocess.check_output(['nvidia-smi','--query-gpu=name,memory.used,utilization.gpu','--format=csv'],text=True))
+for f in sorted(p.glob('*')):
+ if f.is_file() and f.suffix in ('.json','.jsonl','.log','.npy','.txt'): print(f.name,f.stat().st_size)
+h=Path('/tmp/edith-neuron-hf'); print('checkpoint bytes in blobs, including partials:',sum(f.stat().st_size for f in h.glob('hub/models--Qwen--Qwen3-4B/blobs/*') if f.is_file()))
+if (p/'run.log').exists(): print((p/'run.log').read_text(errors='replace')[-1800:])
+if (p/'rows.jsonl').exists():
+ lines=(p/'rows.jsonl').read_text().splitlines(); print('completed rows',len(lines))
+if (p/'RESULT.json').exists(): print((p/'RESULT.json').read_text())

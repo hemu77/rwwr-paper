@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,subprocess as sp,time
+p=next(d for d in (Path.cwd()/'qb07-recovery',Path.cwd()) if (d/'guest_replay.py').is_file());o=p/'qbext05'
+r=lambda f:json.loads(f.read_bytes()) if f.is_file() else {}
+s=r(o/'completion-supervisor.json');a=r(p/'QB07_recovery_receipt.json');print('Q7REC '+json.dumps(dict(stage=s.get('stage'),blocks=s.get('blocks'),archive=a,gpu=sp.check_output(['nvidia-smi','--query-gpu=memory.used,utilization.gpu','--format=csv,noheader'],text=True).strip(),utc=time.time()),separators=(',',':')))

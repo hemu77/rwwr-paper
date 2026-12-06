@@ -1,0 +1,1 @@
+Use the [official ACL template](https://github.com/acl-org/acl-style-files/tree/d5adc823ff0f80f98c80405ca0ab66c68e684409). Place acl.sty and acl_natbib.bst beside reading-edition.tex; also put acl_natbib.bst in rwwr-december/ if your BibTeX cannot find it. Compile with Tectonic or latexmk. They are external, not MIT-licensed project code.

@@ -1,0 +1,10 @@
+\section{Deployment parity: same requests, different backend}\label{a:parity}
+The main text centres on the preregistered BF16, thinking-off condition. Here we also show whole-lineage counts for the deployment format. A gain is a lineage that passed with Q4 but not BF16; a loss is the reverse. These are comparisons of deployment stacks, not a pure test of precision. A dash is an unmeasured comparison, not evidence of equivalence. \qbAcqNote{}
+
+Figure~\ref{f:stack} shows full-arm scores on the two stacks. The largest stack difference was for Ministral. On the full arm, exact supported spans rose from \qbMbfSpans{} to \qbMqSpans{} of \qbAnswerN{}, and correct removal abstentions from \qbMbfAbstentions{} to \qbMqAbstentions{} of \qbN{}. Thus the observed difference was not just a shift in refusal rate. These endpoints do not identify whether the weights, chat rendering, grammar implementation or their interaction produced it. All measured arms are in \tbl{tab:figure-arm-intervals} and all exit conditions in \tbl{t:exit}.
+\begin{table*}[!ht]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+Reader & BF16 full & Q4 full & Q4-only gains & BF16-only losses & Holm $p$\\\midrule
+\parityrows
+\bottomrule\end{tabular}
+\caption{Paired full-arm comparisons on identical lineages, thinking off. Holm covers the three preregistered format comparisons, including the unavailable Qwen3.5 slot. Q4 values come from the rerun described in Appendix~\ref{a:parity}, a deviation from the planned run.}\label{t:parity}\end{table*}

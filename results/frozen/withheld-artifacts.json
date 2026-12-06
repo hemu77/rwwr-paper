@@ -1,0 +1,170 @@
+[
+  {
+    "bytes": 400174,
+    "location": "owner's machine",
+    "name": "December manuscript (PDF)",
+    "reason": "blinding",
+    "sha256": "9ed49b7666b519ebea6b530ced32b689daf8db42342b2fc168130085592bf4e0"
+  },
+  {
+    "bytes": 5443254,
+    "location": "owner's machine",
+    "name": "December source archive",
+    "reason": "blinding/private build metadata",
+    "sha256": "42323f6b9c8fba2a89f7dd62d7dfcff24db8e2a6950af0085124595b980bc0f9"
+  },
+  {
+    "bytes": 23806,
+    "location": "owner's machine",
+    "name": "blind worksheet",
+    "reason": "passage redistribution not cleared",
+    "sha256": "f5202f279c3729fd6afaddf7eca9dfe7f70e88cf7d13895d05d413bf77596df2"
+  },
+  {
+    "bytes": 41537,
+    "location": "owner's machine",
+    "name": "blind guide",
+    "reason": "paired worksheet withheld",
+    "sha256": "6dc208e89a8f2d4cda1eb919fa5b581a4728fa4e9b6a12869420db6c626f5ed2"
+  },
+  {
+    "bytes": 136010,
+    "location": "owner's machine",
+    "name": "original statistics",
+    "reason": "aggregate annotation distributions reveal answers",
+    "sha256": "c86864897caeca72585d4637c9a357da8ec2a6f183f0edb970a4f2818eef6d80"
+  },
+  {
+    "bytes": 11869,
+    "location": "owner's machine",
+    "name": "original environment",
+    "reason": "private machine/worktree metadata",
+    "sha256": "dc937dff92786ae1b50e1461214f455b732d6185f83f1fbd6fd5847bd8895e9a"
+  },
+  {
+    "bytes": 4612,
+    "location": "owner's machine",
+    "name": "natural registration",
+    "reason": "annotation-design details",
+    "sha256": "e24254bda130ce219ead00e7ea5e06b87d90fdf06b246510ca9f020b27a58bfd"
+  },
+  {
+    "bytes": 16819,
+    "location": "owner's machine",
+    "name": "original manifest",
+    "reason": "private source inventory",
+    "sha256": "7926882f5d65b9fc17deab6487ed2b57bc58b7fb09d474ca5bf870b0ea065f61"
+  },
+  {
+    "bytes": 1302132,
+    "location": "owner's machine",
+    "name": "ministral3-3b-instruct-bf16-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "0115e1a9e970a101825d512f773f151eda4b7316eb92e7bc2f08953299e634e4"
+  },
+  {
+    "bytes": 2318908,
+    "location": "owner's machine",
+    "name": "ministral3-3b-instruct-natural-bf16-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "7dc7005b3ffe0a51e393da676ca924d0b39bc35c5b73fcb04c8e5d521fc8f43a"
+  },
+  {
+    "bytes": 2450110,
+    "location": "owner's machine",
+    "name": "ministral3-3b-instruct-natural-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "da40d979c5e28088825d6f6b7434535d140906933fa850d942eeb593cacb2a77"
+  },
+  {
+    "bytes": 1370754,
+    "location": "owner's machine",
+    "name": "ministral3-3b-instruct-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "4f388ce4d142e7533deee45a1658ddb8d33349ac2f22d33ebe7fb9787ed61f29"
+  },
+  {
+    "bytes": 1212088,
+    "location": "owner's machine",
+    "name": "qwen3-4b-bf16-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "0026826884d39ba3dbd3bd15dc8f4c7560a2fedae9ad36dab9a4037c43580381"
+  },
+  {
+    "bytes": 1095119,
+    "location": "owner's machine",
+    "name": "qwen3-4b-bf16-on.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "bdf773d6d0cb6f2b8cc0ae91460db9bfa3147d96afa3440b8ee6e26ba80088b7"
+  },
+  {
+    "bytes": 2171295,
+    "location": "owner's machine",
+    "name": "qwen3-4b-natural-bf16-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "cf5690535bcaa6bd19461c5c214d61b5148060224c14428b4f93c49af8194b47"
+  },
+  {
+    "bytes": 956967,
+    "location": "owner's machine",
+    "name": "qwen3-4b-natural-bf16-on.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "e76b9c58886c85d1b31f855183f018d074bea367658905608bdba0f7596d9758"
+  },
+  {
+    "bytes": 2328629,
+    "location": "owner's machine",
+    "name": "qwen3-4b-natural-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "9b3c19aa1161b2385f5c374e325fa2004f856b0d99f83e08b0bee0b8878e4ddd"
+  },
+  {
+    "bytes": 1295179,
+    "location": "owner's machine",
+    "name": "qwen3-4b-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "4d27c2bbc45b186803f2d5ba7bfb1b94ad7dd815e8b8da8f5f3f9ebfd41696e7"
+  },
+  {
+    "bytes": 2191268,
+    "location": "owner's machine",
+    "name": "qwen35-4b-natural-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "80d76ab13b47137ed38718fb5b831ba836b2dd065afd05d96c059336cd3396de"
+  },
+  {
+    "bytes": 1271096,
+    "location": "owner's machine",
+    "name": "qwen35-4b-q4-off.jsonl",
+    "reason": "may quote study sources; unlinked outcomes released",
+    "sha256": "967b5c466e83b7817226e31604f8ed8adb30ecea6acbfaacfdc049035681ec2a"
+  },
+  {
+    "bytes": 671,
+    "location": "owner's machine",
+    "name": "external-schema-amendment.md",
+    "reason": "private package original",
+    "sha256": "db9095d9fbc06c3664cc0f8a156b3b663e0b1ea8f06d9af278175e59e8a55b83"
+  },
+  {
+    "bytes": 2181,
+    "location": "owner's machine",
+    "name": "external.md",
+    "reason": "private package original",
+    "sha256": "c787bb8c422261ee8849dbe434552f22188f7f671b807a0283207fad1f9fcb89"
+  },
+  {
+    "bytes": 572,
+    "location": "owner's machine",
+    "name": "freeze-summary.json",
+    "reason": "private package original",
+    "sha256": "16d9ca9eace86a73abeed2a1be016332f827204b1f2972f12389254030859e86"
+  },
+  {
+    "bytes": 4612,
+    "location": "owner's machine",
+    "name": "natural.md",
+    "reason": "private package original",
+    "sha256": "e24254bda130ce219ead00e7ea5e06b87d90fdf06b246510ca9f020b27a58bfd"
+  }
+]
