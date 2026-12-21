@@ -1,0 +1,29 @@
+% Load pq-facts.tex before this table.
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Reader & Arm & Original & Current edit & Archive edit & Removal & All views (\PQBootstrapConfidence\% CI) \\
+\midrule
+Qwen3-4B & \texttt{010} & \PQFourBZeroOneZeroOriginalPassed/\PQFourBZeroOneZeroOriginalPairs & \PQFourBZeroOneZeroCurrentPassed/\PQFourBZeroOneZeroCurrentPairs & \PQFourBZeroOneZeroArchivePassed/\PQFourBZeroOneZeroArchivePairs & \PQFourBZeroOneZeroRemovalPassed/\PQFourBZeroOneZeroRemovalPairs & \PQFourBZeroOneZeroStrictPassed/\PQFourBZeroOneZeroStrictPairs{}\quad[\PQFourBZeroOneZeroStrictLower\%, \PQFourBZeroOneZeroStrictUpper\%] \\
+Qwen3-4B & \texttt{110} & \PQFourBOneOneZeroOriginalPassed/\PQFourBOneOneZeroOriginalPairs & \PQFourBOneOneZeroCurrentPassed/\PQFourBOneOneZeroCurrentPairs & \PQFourBOneOneZeroArchivePassed/\PQFourBOneOneZeroArchivePairs & \PQFourBOneOneZeroRemovalPassed/\PQFourBOneOneZeroRemovalPairs & \PQFourBOneOneZeroStrictPassed/\PQFourBOneOneZeroStrictPairs{}\quad[\PQFourBOneOneZeroStrictLower\%, \PQFourBOneOneZeroStrictUpper\%] \\
+Qwen3-4B & \texttt{111} & \PQFourBOneOneOneOriginalPassed/\PQFourBOneOneOneOriginalPairs & \PQFourBOneOneOneCurrentPassed/\PQFourBOneOneOneCurrentPairs & \PQFourBOneOneOneArchivePassed/\PQFourBOneOneOneArchivePairs & \PQFourBOneOneOneRemovalPassed/\PQFourBOneOneOneRemovalPairs & \PQFourBOneOneOneStrictPassed/\PQFourBOneOneOneStrictPairs{}\quad[\PQFourBOneOneOneStrictLower\%, \PQFourBOneOneOneStrictUpper\%] \\
+\addlinespace[3pt]
+Ministral 3 3B Instruct & \texttt{010} & \PQMinistralZeroOneZeroOriginalPassed/\PQMinistralZeroOneZeroOriginalPairs & \PQMinistralZeroOneZeroCurrentPassed/\PQMinistralZeroOneZeroCurrentPairs & \PQMinistralZeroOneZeroArchivePassed/\PQMinistralZeroOneZeroArchivePairs & \PQMinistralZeroOneZeroRemovalPassed/\PQMinistralZeroOneZeroRemovalPairs & \PQMinistralZeroOneZeroStrictPassed/\PQMinistralZeroOneZeroStrictPairs{}\quad[\PQMinistralZeroOneZeroStrictLower\%, \PQMinistralZeroOneZeroStrictUpper\%] \\
+Ministral 3 3B Instruct & \texttt{110} & \PQMinistralOneOneZeroOriginalPassed/\PQMinistralOneOneZeroOriginalPairs & \PQMinistralOneOneZeroCurrentPassed/\PQMinistralOneOneZeroCurrentPairs & \PQMinistralOneOneZeroArchivePassed/\PQMinistralOneOneZeroArchivePairs & \PQMinistralOneOneZeroRemovalPassed/\PQMinistralOneOneZeroRemovalPairs & \PQMinistralOneOneZeroStrictPassed/\PQMinistralOneOneZeroStrictPairs{}\quad[\PQMinistralOneOneZeroStrictLower\%, \PQMinistralOneOneZeroStrictUpper\%] \\
+Ministral 3 3B Instruct & \texttt{111} & \PQMinistralOneOneOneOriginalPassed/\PQMinistralOneOneOneOriginalPairs & \PQMinistralOneOneOneCurrentPassed/\PQMinistralOneOneOneCurrentPairs & \PQMinistralOneOneOneArchivePassed/\PQMinistralOneOneOneArchivePairs & \PQMinistralOneOneOneRemovalPassed/\PQMinistralOneOneOneRemovalPairs & \PQMinistralOneOneOneStrictPassed/\PQMinistralOneOneOneStrictPairs{}\quad[\PQMinistralOneOneOneStrictLower\%, \PQMinistralOneOneOneStrictUpper\%] \\
+\addlinespace[3pt]
+Qwen3-8B & \texttt{010} & \PQEightBZeroOneZeroOriginalPassed/\PQEightBZeroOneZeroOriginalPairs & \PQEightBZeroOneZeroCurrentPassed/\PQEightBZeroOneZeroCurrentPairs & \PQEightBZeroOneZeroArchivePassed/\PQEightBZeroOneZeroArchivePairs & \PQEightBZeroOneZeroRemovalPassed/\PQEightBZeroOneZeroRemovalPairs & \PQEightBZeroOneZeroStrictPassed/\PQEightBZeroOneZeroStrictPairs{}\quad[\PQEightBZeroOneZeroStrictLower\%, \PQEightBZeroOneZeroStrictUpper\%] \\
+Qwen3-8B & \texttt{110} & \PQEightBOneOneZeroOriginalPassed/\PQEightBOneOneZeroOriginalPairs & \PQEightBOneOneZeroCurrentPassed/\PQEightBOneOneZeroCurrentPairs & \PQEightBOneOneZeroArchivePassed/\PQEightBOneOneZeroArchivePairs & \PQEightBOneOneZeroRemovalPassed/\PQEightBOneOneZeroRemovalPairs & \PQEightBOneOneZeroStrictPassed/\PQEightBOneOneZeroStrictPairs{}\quad[\PQEightBOneOneZeroStrictLower\%, \PQEightBOneOneZeroStrictUpper\%] \\
+Qwen3-8B & \texttt{111} & \PQEightBOneOneOneOriginalPassed/\PQEightBOneOneOneOriginalPairs & \PQEightBOneOneOneCurrentPassed/\PQEightBOneOneOneCurrentPairs & \PQEightBOneOneOneArchivePassed/\PQEightBOneOneOneArchivePairs & \PQEightBOneOneOneRemovalPassed/\PQEightBOneOneOneRemovalPairs & \PQEightBOneOneOneStrictPassed/\PQEightBOneOneOneStrictPairs{}\quad[\PQEightBOneOneOneStrictLower\%, \PQEightBOneOneOneStrictUpper\%] \\
+\bottomrule
+\end{tabular}
+\caption{Paired-question results for \PQPairs{} pairs from \PQPublishers{} publisher groups.
+Arms show both records (\texttt{010}), the current record alone (\texttt{110}), or the current record with a JSON grammar (\texttt{111}). Each view requires two exact answers, including \texttt{UNKNOWN} for a missing field.
+The all-view endpoint requires all \PQQuestionsPerStrictPair{} responses to be exact.
+Malformed replies fail. Cells show passing pairs over evaluated pairs. All-view intervals use a pair-weighted template-family bootstrap.}
+\label{tab:paired-question-results}
+\end{table*}
