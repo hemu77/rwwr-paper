@@ -9,6 +9,7 @@ When a document changes or a command is retried, a plausible answer can describe
 | Question | Where to look |
 |---|---|
 | What happened when two questions required different answers on the same records? | [Paired-question follow-up, aggregate results and LaTeX](experiments/paired-questions/) |
+| What if the question does not name the field? Should a host hide the old record, or show it and check the answer? | [Name-free questions and answer checks: two follow-ups with plans, code and statistics](experiments/name-free-questions/) |
 | Which experiment supports each paper result? | [Paper-to-experiment map, paired weight-edit evidence, controls and missing runs](experiments/README.md) |
 | What worked, and what failed before the paper? | [Clickable historical run register](experiments/HISTORICAL_RUNS.md), [experiment log](EXPERIMENT_LOG.md) |
 | Which models, data and hardware? | [Models](MODELS.md), [data](DATA.md), [environment extract](results/frozen/env.public.json) |
