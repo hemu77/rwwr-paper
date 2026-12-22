@@ -1,12 +1,12 @@
 # Questions that do not name the field, and a check on the answer
 
-**22 December 2026 | Two preregistered follow-ups | Human annotation pending**
+**22 December 2026 | Two planned follow-ups and two added comparisons | Human annotation pending**
 
 If you are completing a blind worksheet, please return it before reading these results.
 
 The [paired-question test](../paired-questions/) had a gap: its questions quoted the field name, so a simple name lookup solved every item. These two tests close that gap and then ask a practical question. Should a host hide the old record from the model, or show it and check the answer?
 
-[All statistics](stats.json) | [Plan 1](plan-name-free.md) | [Plan 2](plan-confirmation.md) | [Code](code/) | [Check the arithmetic](check.py)
+[All statistics](stats.json) | [Plan 1](plan-name-free.md) | [Plan 2](plan-confirmation.md) | [Plan 3](plan-added-policies.md) | [Plan 4](plan-grammar.md) | [Policy statistics](stats-policies.json) | [Code](code/) | [Check the arithmetic](check.py)
 
 ## Test 1: name-free questions, 268 pairs
 
@@ -32,9 +32,9 @@ The **field check** asks the same reader whether the field it quoted from fits t
 
 ## Test 2: hide the old record, or show it and check? 140 fresh pairs
 
-The **provenance check** rejects any answer that the current record does not print. It needs no model call. An unplanned look at test 1 suggested that showing both records with this check beats hiding the archive, so we wrote a new plan and tested it on fresh pairs. A fifth view removes the field from *both* records.
+The **answer check** (called "provenance check" in the plans and code) rejects any answer that the current record does not print. It needs no model call. An unplanned look at test 1 suggested that showing both records with this check beats hiding the archive, so we wrote a new plan and tested it on fresh pairs. A fifth view removes the field from *both* records.
 
-Name-free questions, provenance check always on:
+Name-free questions, answer check always on:
 
 | Reader (Q4) | Both records, 4 views | Archive hidden, 4 views | Both records, 5 views | Archive hidden, 5 views | Agreement rule, 4 / 5 views |
 |---|---:|---:|---:|---:|---:|
@@ -62,15 +62,40 @@ The three planned contrasts for Qwen3-4B:
 
 **Reading.** The old record acts as a decoy. When a field was removed, a reader that sees the archive returns the old value, and the host can reject it. Without the archive the reader often returns a different current field, which the host cannot recognise as wrong. The same setup is worse when neither record ever had the field, so it is not a general fix. The gain appeared for the three Qwen3 readers and not for Ministral. The **agreement rule** reads both ways and keeps only matching answers. It was defined after the Qwen3-4B results of test 2 were known, before it was computed, and no fresh data have tested it.
 
+## Added comparisons on the same 140 pairs (exploratory)
+
+These reuse the pairs of test 2, so they are not a second confirmation. Each plan was hashed before its run. In *choose a field*, the reader sees only the question and the field names, picks one or `NONE`, and the host looks up the value. Cells give pairs passed over four views / five views, name-free questions.
+
+| Host policy | Qwen3-4B | Ministral 3 3B | Qwen3-8B | Qwen3-14B |
+|---|---:|---:|---:|---:|
+| Both records, answer check | 116 / 36 | 47 / 16 | 111 / 68 | 129 / 100 |
+| Archive hidden, answer check | 81 / 81 | 45 / 45 | 83 / 83 | 106 / 106 |
+| The same with a JSON grammar: both records | 116 / 35 | 69 / 68 | 110 / 69 | 129 / 83 |
+| The same with a JSON grammar: archive hidden | 73 / 73 | 63 / 63 | 84 / 84 | 83 / 83 |
+| Both records, answer check and field check | 97 / 76 | 31 / 9 | 86 / 77 | 128 / 125 |
+| Archive hidden, field check | 87 / 87 | 30 / 30 | 80 / 80 | 127 / 127 |
+| Choose a field, host looks up the value | 86 / 86 | 89 / 89 | 78 / 78 | 126 / 126 |
+
+Showing both records against hiding the archive, four views, **with a grammar on every reply**:
+
+| Reader | Pairs | Gains / losses | Points [95% interval] | Holm p |
+|---|---:|---:|---:|---:|
+| Qwen3-4B | 116 vs 73 | +47 / -4 | +30.7 [10.1, 55.0] | 7.2 x 10^-10 |
+| Ministral 3 3B | 69 vs 63 | +13 / -7 | +4.3 [-2.9, 10.4] | 0.53 |
+| Qwen3-8B | 110 vs 84 | +29 / -3 | +18.6 [7.1, 32.1] | 7.7 x 10^-6 |
+| Qwen3-14B | 129 vs 83 | +47 / -1 | +32.9 [18.4, 51.6] | 1.0 x 10^-12 |
+
+**Reading.** Output format does not explain the four-view gain of the Qwen3 readers. Over five views hiding the archive still leads for Qwen3-4B and Qwen3-8B, ties for Qwen3-14B, and trails slightly for Ministral once replies are well formed. Choosing a field comes within six pairs of the best policy over five views for every reader, but showing and checking does better for the Qwen3 readers when the archive holds the missing field. No fresh items have tested it.
+
 ## Limits
 
-- Both plans were written with knowledge of earlier results. They are hash-committed private plans, not public registrations.
+- All four plans were written with knowledge of earlier results. They are hash-committed private plans, not public registrations.
 - The questions were written by an AI assistant and have not been checked by people. A language model (Phi-4 14B) agreed with 846 of 1,072 question and field pairings in test 1 (79%) and 528 of 560 in test 2 (94%).
-- Archived and current values never coincide in these items, which favours the provenance check. The share of removed fields is set by the design.
+- Archived and current values never coincide in these items, which favours the answer check. The share of removed fields is set by the design.
 - "Which release" wordings led readers to drop the caret in npm versions. Ignoring it changes no conclusion of test 1.
 - Intervals resample template families (15 and 7). The sign tests treat pairs as independent.
 - Scoring here is the lenient reading, fixed in advance. Strict scores are in `stats.json`.
 
 ## What is public
 
-Plans, hash lists, request builder, runner, both scorers and aggregate statistics. Item files, question wordings (beyond the one example above), raw replies and the worksheet are withheld until the blind annotation is returned; `freeze-*.sha256` commits to them. Run `python -B check.py` here to recheck the counts, exact tests, Holm corrections and plan hashes. It does not regrade any reply.
+Plans, hash lists, request builder, runner, the scorers and aggregate statistics. `score3.py` and `score4.py` hold local paths and are left out; their hashes are in the freeze lists. Item files, question wordings (beyond the one example above), raw replies and the worksheet are withheld until the blind annotation is returned; `freeze-*.sha256` commits to them. Run `python -B check.py` here to recheck the counts, exact tests, Holm corrections and plan hashes. It does not regrade any reply.
