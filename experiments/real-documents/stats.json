@@ -1,0 +1,2102 @@
+{
+ "gemma3-12b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 10,
+    "both+check": 15,
+    "both+value": 18,
+    "hidden": 14,
+    "hidden+check": 14,
+    "hidden+value": 18,
+    "line": 17
+   },
+   "cloud": {
+    "both": 22,
+    "both+check": 25,
+    "both+value": 29,
+    "hidden": 22,
+    "hidden+check": 23,
+    "hidden+value": 29,
+    "line": 25
+   },
+   "edu": {
+    "both": 16,
+    "both+check": 19,
+    "both+value": 19,
+    "hidden": 18,
+    "hidden+check": 18,
+    "hidden+value": 19,
+    "line": 18
+   },
+   "gov": {
+    "both": 13,
+    "both+check": 17,
+    "both+value": 19,
+    "hidden": 15,
+    "hidden+check": 15,
+    "hidden+value": 19,
+    "line": 19
+   },
+   "hand": {
+    "both": 20,
+    "both+check": 22,
+    "both+value": 24,
+    "hidden": 19,
+    "hidden+check": 19,
+    "hidden+value": 24,
+    "line": 21
+   },
+   "hpc": {
+    "both": 33,
+    "both+check": 41,
+    "both+value": 44,
+    "hidden": 32,
+    "hidden+check": 33,
+    "hidden+value": 44,
+    "line": 43
+   },
+   "hw": {
+    "both": 30,
+    "both+check": 36,
+    "both+value": 39,
+    "hidden": 32,
+    "hidden+check": 32,
+    "hidden+value": 38,
+    "line": 38
+   },
+   "policy": {
+    "both": 21,
+    "both+check": 25,
+    "both+value": 25,
+    "hidden": 23,
+    "hidden+check": 23,
+    "hidden+value": 24,
+    "line": 25
+   },
+   "rules": {
+    "both": 12,
+    "both+check": 16,
+    "both+value": 18,
+    "hidden": 16,
+    "hidden+check": 16,
+    "hidden+value": 19,
+    "line": 18
+   },
+   "sci": {
+    "both": 17,
+    "both+check": 19,
+    "both+value": 21,
+    "hidden": 17,
+    "hidden+check": 17,
+    "hidden+value": 20,
+    "line": 20
+   },
+   "spec": {
+    "both": 15,
+    "both+check": 20,
+    "both+value": 22,
+    "hidden": 15,
+    "hidden+check": 16,
+    "hidden+value": 20,
+    "line": 20
+   }
+  },
+  "exploratory": [
+   {
+    "a": 255,
+    "b": 226,
+    "ci": [
+     5.6,
+     14.3
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 39,
+    "losses": 10,
+    "n": 291,
+    "p": 7.109995931386948e-05,
+    "points": 9.97
+   },
+   {
+    "a": 274,
+    "b": 226,
+    "ci": [
+     12.4,
+     20.6
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 51,
+    "losses": 3,
+    "n": 291,
+    "p": 3.001332515850663e-11,
+    "points": 16.49
+   },
+   {
+    "a": 278,
+    "b": 255,
+    "ci": [
+     4.7,
+     11.1
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 26,
+    "losses": 3,
+    "n": 291,
+    "p": 1.5236437320709229e-05,
+    "points": 7.9
+   },
+   {
+    "a": 264,
+    "b": 226,
+    "ci": [
+     8.8,
+     17.4
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 45,
+    "losses": 7,
+    "n": 291,
+    "p": 1.1394149623811245e-07,
+    "points": 13.06
+   }
+  ],
+  "planned": [
+   {
+    "a": 50,
+    "b": 25,
+    "ci": [
+     28.8,
+     59.3
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 26,
+    "losses": 1,
+    "n": 57,
+    "p": 2.6226043701171875e-06,
+    "p_holm": 7.867813110351562e-06,
+    "points": 43.86
+   },
+   {
+    "a": 58,
+    "b": 54,
+    "ci": [
+     -4.9,
+     14.8
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 11,
+    "losses": 7,
+    "n": 81,
+    "p": 0.480682373046875,
+    "p_holm": 0.96136474609375,
+    "points": 4.94
+   },
+   {
+    "a": 147,
+    "b": 147,
+    "ci": [
+     -2.6,
+     2.6
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 2,
+    "losses": 2,
+    "n": 153,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": 0.0
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 0,
+    "points_if_one_in_ten_missing": 2.4
+   },
+   "both+value": {
+    "break_even_percent_missing": 4,
+    "points_if_one_in_ten_missing": 2.4
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 5,
+    "points_if_one_in_ten_missing": 2.1
+   },
+   "line": {
+    "break_even_percent_missing": 8,
+    "points_if_one_in_ten_missing": 0.7
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 209,
+    "archived_value_on_deleted": 43,
+    "changed": 48,
+    "deleted": 4,
+    "kept": 64,
+    "never": 57,
+    "new": 36,
+    "stated": 148
+   },
+   "both+check": {
+    "all": 255,
+    "archived_value_on_deleted": 3,
+    "changed": 48,
+    "deleted": 50,
+    "kept": 63,
+    "never": 58,
+    "new": 36,
+    "stated": 147
+   },
+   "both+value": {
+    "all": 278,
+    "archived_value_on_deleted": 0,
+    "changed": 47,
+    "deleted": 55,
+    "kept": 63,
+    "never": 79,
+    "new": 34,
+    "stated": 144
+   },
+   "hidden": {
+    "all": 223,
+    "archived_value_on_deleted": 0,
+    "changed": 49,
+    "deleted": 23,
+    "kept": 62,
+    "never": 53,
+    "new": 36,
+    "stated": 147
+   },
+   "hidden+check": {
+    "all": 226,
+    "archived_value_on_deleted": 0,
+    "changed": 49,
+    "deleted": 25,
+    "kept": 62,
+    "never": 54,
+    "new": 36,
+    "stated": 147
+   },
+   "hidden+value": {
+    "all": 274,
+    "archived_value_on_deleted": 0,
+    "changed": 48,
+    "deleted": 52,
+    "kept": 62,
+    "never": 78,
+    "new": 34,
+    "stated": 144
+   },
+   "line": {
+    "all": 264,
+    "archived_value_on_deleted": 0,
+    "changed": 46,
+    "deleted": 44,
+    "kept": 62,
+    "never": 77,
+    "new": 35,
+    "stated": 143
+   }
+  }
+ },
+ "gemma3-4b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 11,
+    "both+check": 17,
+    "both+value": 17,
+    "hidden": 13,
+    "hidden+check": 14,
+    "hidden+value": 16,
+    "line": 15
+   },
+   "cloud": {
+    "both": 17,
+    "both+check": 19,
+    "both+value": 22,
+    "hidden": 21,
+    "hidden+check": 22,
+    "hidden+value": 24,
+    "line": 23
+   },
+   "edu": {
+    "both": 11,
+    "both+check": 14,
+    "both+value": 14,
+    "hidden": 15,
+    "hidden+check": 15,
+    "hidden+value": 16,
+    "line": 18
+   },
+   "gov": {
+    "both": 11,
+    "both+check": 15,
+    "both+value": 18,
+    "hidden": 14,
+    "hidden+check": 15,
+    "hidden+value": 19,
+    "line": 15
+   },
+   "hand": {
+    "both": 16,
+    "both+check": 18,
+    "both+value": 19,
+    "hidden": 17,
+    "hidden+check": 17,
+    "hidden+value": 19,
+    "line": 22
+   },
+   "hpc": {
+    "both": 28,
+    "both+check": 38,
+    "both+value": 40,
+    "hidden": 31,
+    "hidden+check": 31,
+    "hidden+value": 39,
+    "line": 33
+   },
+   "hw": {
+    "both": 27,
+    "both+check": 36,
+    "both+value": 37,
+    "hidden": 32,
+    "hidden+check": 32,
+    "hidden+value": 37,
+    "line": 33
+   },
+   "policy": {
+    "both": 18,
+    "both+check": 23,
+    "both+value": 23,
+    "hidden": 18,
+    "hidden+check": 19,
+    "hidden+value": 21,
+    "line": 22
+   },
+   "rules": {
+    "both": 13,
+    "both+check": 15,
+    "both+value": 18,
+    "hidden": 15,
+    "hidden+check": 15,
+    "hidden+value": 17,
+    "line": 16
+   },
+   "sci": {
+    "both": 17,
+    "both+check": 19,
+    "both+value": 19,
+    "hidden": 14,
+    "hidden+check": 14,
+    "hidden+value": 17,
+    "line": 20
+   },
+   "spec": {
+    "both": 13,
+    "both+check": 18,
+    "both+value": 21,
+    "hidden": 15,
+    "hidden+check": 16,
+    "hidden+value": 20,
+    "line": 19
+   }
+  },
+  "exploratory": [
+   {
+    "a": 232,
+    "b": 210,
+    "ci": [
+     2.4,
+     12.9
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 42,
+    "losses": 20,
+    "n": 291,
+    "p": 0.009823248063639767,
+    "points": 7.56
+   },
+   {
+    "a": 245,
+    "b": 210,
+    "ci": [
+     8.2,
+     16.0
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 43,
+    "losses": 8,
+    "n": 291,
+    "p": 5.133915692567825e-08,
+    "points": 12.03
+   },
+   {
+    "a": 248,
+    "b": 232,
+    "ci": [
+     1.4,
+     9.4
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 22,
+    "losses": 6,
+    "n": 291,
+    "p": 0.012671947479248047,
+    "points": 5.5
+   },
+   {
+    "a": 236,
+    "b": 210,
+    "ci": [
+     4.7,
+     13.1
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 37,
+    "losses": 11,
+    "n": 291,
+    "p": 0.00016063099610619247,
+    "points": 8.93
+   }
+  ],
+  "planned": [
+   {
+    "a": 49,
+    "b": 22,
+    "ci": [
+     32.8,
+     62.3
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 28,
+    "losses": 1,
+    "n": 57,
+    "p": 3.8743019104003906e-07,
+    "p_holm": 1.1622905731201172e-06,
+    "points": 47.37
+   },
+   {
+    "a": 59,
+    "b": 52,
+    "ci": [
+     1.2,
+     17.3
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 9,
+    "losses": 2,
+    "n": 81,
+    "p": 0.0654296875,
+    "p_holm": 0.0654296875,
+    "points": 8.64
+   },
+   {
+    "a": 124,
+    "b": 136,
+    "ci": [
+     -13.2,
+     -2.5
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 5,
+    "losses": 17,
+    "n": 153,
+    "p": 0.01181793212890625,
+    "p_holm": 0.0236358642578125,
+    "points": -7.84
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 22,
+    "points_if_one_in_ten_missing": -4.3
+   },
+   "both+value": {
+    "break_even_percent_missing": 22,
+    "points_if_one_in_ten_missing": -6.3
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 14,
+    "points_if_one_in_ten_missing": -1.5
+   },
+   "line": {
+    "break_even_percent_missing": 6,
+    "points_if_one_in_ten_missing": 0.8
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 182,
+    "archived_value_on_deleted": 40,
+    "changed": 35,
+    "deleted": 0,
+    "kept": 61,
+    "never": 56,
+    "new": 30,
+    "stated": 126
+   },
+   "both+check": {
+    "all": 232,
+    "archived_value_on_deleted": 2,
+    "changed": 35,
+    "deleted": 49,
+    "kept": 59,
+    "never": 59,
+    "new": 30,
+    "stated": 124
+   },
+   "both+value": {
+    "all": 248,
+    "archived_value_on_deleted": 1,
+    "changed": 33,
+    "deleted": 54,
+    "kept": 57,
+    "never": 76,
+    "new": 28,
+    "stated": 118
+   },
+   "hidden": {
+    "all": 205,
+    "archived_value_on_deleted": 0,
+    "changed": 44,
+    "deleted": 18,
+    "kept": 60,
+    "never": 51,
+    "new": 32,
+    "stated": 136
+   },
+   "hidden+check": {
+    "all": 210,
+    "archived_value_on_deleted": 0,
+    "changed": 44,
+    "deleted": 22,
+    "kept": 60,
+    "never": 52,
+    "new": 32,
+    "stated": 136
+   },
+   "hidden+value": {
+    "all": 245,
+    "archived_value_on_deleted": 0,
+    "changed": 42,
+    "deleted": 42,
+    "kept": 56,
+    "never": 75,
+    "new": 30,
+    "stated": 128
+   },
+   "line": {
+    "all": 236,
+    "archived_value_on_deleted": 0,
+    "changed": 45,
+    "deleted": 32,
+    "kept": 60,
+    "never": 70,
+    "new": 29,
+    "stated": 134
+   }
+  }
+ },
+ "granite41-8b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 11,
+    "both+check": 16,
+    "both+value": 18,
+    "hidden": 14,
+    "hidden+check": 14,
+    "hidden+value": 18,
+    "line": 17
+   },
+   "cloud": {
+    "both": 27,
+    "both+check": 30,
+    "both+value": 29,
+    "hidden": 27,
+    "hidden+check": 27,
+    "hidden+value": 27,
+    "line": 22
+   },
+   "edu": {
+    "both": 16,
+    "both+check": 20,
+    "both+value": 19,
+    "hidden": 20,
+    "hidden+check": 20,
+    "hidden+value": 19,
+    "line": 19
+   },
+   "gov": {
+    "both": 13,
+    "both+check": 17,
+    "both+value": 19,
+    "hidden": 14,
+    "hidden+check": 15,
+    "hidden+value": 19,
+    "line": 16
+   },
+   "hand": {
+    "both": 20,
+    "both+check": 23,
+    "both+value": 24,
+    "hidden": 20,
+    "hidden+check": 22,
+    "hidden+value": 23,
+    "line": 23
+   },
+   "hpc": {
+    "both": 30,
+    "both+check": 40,
+    "both+value": 44,
+    "hidden": 37,
+    "hidden+check": 38,
+    "hidden+value": 45,
+    "line": 41
+   },
+   "hw": {
+    "both": 30,
+    "both+check": 39,
+    "both+value": 40,
+    "hidden": 33,
+    "hidden+check": 33,
+    "hidden+value": 38,
+    "line": 36
+   },
+   "policy": {
+    "both": 23,
+    "both+check": 27,
+    "both+value": 27,
+    "hidden": 25,
+    "hidden+check": 26,
+    "hidden+value": 26,
+    "line": 26
+   },
+   "rules": {
+    "both": 13,
+    "both+check": 17,
+    "both+value": 19,
+    "hidden": 17,
+    "hidden+check": 17,
+    "hidden+value": 20,
+    "line": 19
+   },
+   "sci": {
+    "both": 17,
+    "both+check": 19,
+    "both+value": 21,
+    "hidden": 18,
+    "hidden+check": 18,
+    "hidden+value": 21,
+    "line": 20
+   },
+   "spec": {
+    "both": 13,
+    "both+check": 19,
+    "both+value": 22,
+    "hidden": 16,
+    "hidden+check": 17,
+    "hidden+value": 21,
+    "line": 20
+   }
+  },
+  "exploratory": [
+   {
+    "a": 267,
+    "b": 247,
+    "ci": [
+     3.7,
+     10.3
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 26,
+    "losses": 6,
+    "n": 291,
+    "p": 0.0002193450927734375,
+    "points": 6.87
+   },
+   {
+    "a": 277,
+    "b": 247,
+    "ci": [
+     6.3,
+     14.4
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 35,
+    "losses": 5,
+    "n": 291,
+    "p": 6.100861355662346e-06,
+    "points": 10.31
+   },
+   {
+    "a": 282,
+    "b": 267,
+    "ci": [
+     2.3,
+     8.1
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 19,
+    "losses": 4,
+    "n": 291,
+    "p": 0.00225067138671875,
+    "points": 5.15
+   },
+   {
+    "a": 259,
+    "b": 247,
+    "ci": [
+     -0.3,
+     8.4
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 29,
+    "losses": 17,
+    "n": 291,
+    "p": 0.09628544002771378,
+    "points": 4.12
+   }
+  ],
+  "planned": [
+   {
+    "a": 50,
+    "b": 29,
+    "ci": [
+     22.8,
+     51.7
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 22,
+    "losses": 1,
+    "n": 57,
+    "p": 1.9073486328125e-05,
+    "p_holm": 5.7220458984375e-05,
+    "points": 36.84
+   },
+   {
+    "a": 67,
+    "b": 67,
+    "ci": [
+     -6.2,
+     6.2
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 3,
+    "losses": 3,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": 0.0
+   },
+   {
+    "a": 150,
+    "b": 151,
+    "ci": [
+     -3.1,
+     1.3
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 1,
+    "losses": 2,
+    "n": 153,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": -0.65
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 3,
+    "points_if_one_in_ten_missing": 1.3
+   },
+   "both+value": {
+    "break_even_percent_missing": 9,
+    "points_if_one_in_ten_missing": 0.2
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 11,
+    "points_if_one_in_ten_missing": -0.2
+   },
+   "line": {
+    "break_even_percent_missing": 31,
+    "points_if_one_in_ten_missing": -6.2
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 213,
+    "archived_value_on_deleted": 50,
+    "changed": 50,
+    "deleted": 0,
+    "kept": 65,
+    "never": 62,
+    "new": 36,
+    "stated": 151
+   },
+   "both+check": {
+    "all": 267,
+    "archived_value_on_deleted": 3,
+    "changed": 50,
+    "deleted": 50,
+    "kept": 64,
+    "never": 67,
+    "new": 36,
+    "stated": 150
+   },
+   "both+value": {
+    "all": 282,
+    "archived_value_on_deleted": 0,
+    "changed": 48,
+    "deleted": 55,
+    "kept": 63,
+    "never": 81,
+    "new": 35,
+    "stated": 146
+   },
+   "hidden": {
+    "all": 241,
+    "archived_value_on_deleted": 0,
+    "changed": 51,
+    "deleted": 24,
+    "kept": 64,
+    "never": 66,
+    "new": 36,
+    "stated": 151
+   },
+   "hidden+check": {
+    "all": 247,
+    "archived_value_on_deleted": 0,
+    "changed": 51,
+    "deleted": 29,
+    "kept": 64,
+    "never": 67,
+    "new": 36,
+    "stated": 151
+   },
+   "hidden+value": {
+    "all": 277,
+    "archived_value_on_deleted": 0,
+    "changed": 48,
+    "deleted": 50,
+    "kept": 63,
+    "never": 81,
+    "new": 35,
+    "stated": 146
+   },
+   "line": {
+    "all": 259,
+    "archived_value_on_deleted": 0,
+    "changed": 43,
+    "deleted": 44,
+    "kept": 61,
+    "never": 78,
+    "new": 33,
+    "stated": 137
+   }
+  }
+ },
+ "label check": {
+  "agree": 715,
+  "judgements": 735,
+  "questions": 291,
+  "questions_all_agree": 272
+ },
+ "ministral3-3b-instruct": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 12,
+    "both+check": 18,
+    "both+value": 14,
+    "hidden": 16,
+    "hidden+check": 16,
+    "hidden+value": 14,
+    "line": 17
+   },
+   "cloud": {
+    "both": 26,
+    "both+check": 28,
+    "both+value": 22,
+    "hidden": 25,
+    "hidden+check": 26,
+    "hidden+value": 22,
+    "line": 25
+   },
+   "edu": {
+    "both": 15,
+    "both+check": 17,
+    "both+value": 12,
+    "hidden": 18,
+    "hidden+check": 18,
+    "hidden+value": 12,
+    "line": 14
+   },
+   "gov": {
+    "both": 12,
+    "both+check": 15,
+    "both+value": 13,
+    "hidden": 13,
+    "hidden+check": 14,
+    "hidden+value": 13,
+    "line": 13
+   },
+   "hand": {
+    "both": 19,
+    "both+check": 21,
+    "both+value": 19,
+    "hidden": 21,
+    "hidden+check": 22,
+    "hidden+value": 21,
+    "line": 22
+   },
+   "hpc": {
+    "both": 36,
+    "both+check": 44,
+    "both+value": 34,
+    "hidden": 40,
+    "hidden+check": 41,
+    "hidden+value": 33,
+    "line": 38
+   },
+   "hw": {
+    "both": 31,
+    "both+check": 37,
+    "both+value": 28,
+    "hidden": 34,
+    "hidden+check": 35,
+    "hidden+value": 30,
+    "line": 33
+   },
+   "policy": {
+    "both": 19,
+    "both+check": 23,
+    "both+value": 18,
+    "hidden": 26,
+    "hidden+check": 26,
+    "hidden+value": 20,
+    "line": 24
+   },
+   "rules": {
+    "both": 14,
+    "both+check": 18,
+    "both+value": 17,
+    "hidden": 19,
+    "hidden+check": 19,
+    "hidden+value": 17,
+    "line": 19
+   },
+   "sci": {
+    "both": 19,
+    "both+check": 21,
+    "both+value": 19,
+    "hidden": 20,
+    "hidden+check": 20,
+    "hidden+value": 19,
+    "line": 21
+   },
+   "spec": {
+    "both": 13,
+    "both+check": 18,
+    "both+value": 18,
+    "hidden": 19,
+    "hidden+check": 19,
+    "hidden+value": 19,
+    "line": 21
+   }
+  },
+  "exploratory": [
+   {
+    "a": 260,
+    "b": 256,
+    "ci": [
+     -2.1,
+     5.0
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 17,
+    "losses": 13,
+    "n": 291,
+    "p": 0.5746011734008789,
+    "points": 1.37
+   },
+   {
+    "a": 220,
+    "b": 256,
+    "ci": [
+     -17.7,
+     -6.8
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 16,
+    "losses": 52,
+    "n": 291,
+    "p": 2.9542757829403854e-05,
+    "points": -12.37
+   },
+   {
+    "a": 214,
+    "b": 260,
+    "ci": [
+     -20.6,
+     -11.1
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 7,
+    "losses": 53,
+    "n": 291,
+    "p": 2.8608155844267458e-09,
+    "points": -15.81
+   },
+   {
+    "a": 247,
+    "b": 256,
+    "ci": [
+     -8.2,
+     1.7
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 20,
+    "losses": 29,
+    "n": 291,
+    "p": 0.2827756714541465,
+    "points": -3.09
+   }
+  ],
+  "planned": [
+   {
+    "a": 52,
+    "b": 43,
+    "ci": [
+     3.4,
+     29.5
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 11,
+    "losses": 2,
+    "n": 57,
+    "p": 0.046875,
+    "p_holm": 0.140625,
+    "points": 15.79
+   },
+   {
+    "a": 78,
+    "b": 77,
+    "ci": [
+     -2.5,
+     6.2
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 2,
+    "losses": 1,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": 1.23
+   },
+   {
+    "a": 130,
+    "b": 136,
+    "ci": [
+     -8.8,
+     0.7
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 4,
+    "losses": 10,
+    "n": 153,
+    "p": 0.1795654296875,
+    "p_holm": 0.359130859375,
+    "points": -3.92
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 32,
+    "points_if_one_in_ten_missing": -2.7
+   },
+   "both+value": {
+    "break_even_percent_missing": 74,
+    "points_if_one_in_ten_missing": -33.3
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 72,
+    "points_if_one_in_ten_missing": -29.3
+   },
+   "line": {
+    "break_even_percent_missing": 56,
+    "points_if_one_in_ten_missing": -12.9
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 216,
+    "archived_value_on_deleted": 39,
+    "changed": 42,
+    "deleted": 10,
+    "kept": 60,
+    "never": 74,
+    "new": 30,
+    "stated": 132
+   },
+   "both+check": {
+    "all": 260,
+    "archived_value_on_deleted": 3,
+    "changed": 42,
+    "deleted": 52,
+    "kept": 60,
+    "never": 78,
+    "new": 28,
+    "stated": 130
+   },
+   "both+value": {
+    "all": 214,
+    "archived_value_on_deleted": 0,
+    "changed": 25,
+    "deleted": 56,
+    "kept": 34,
+    "never": 81,
+    "new": 18,
+    "stated": 77
+   },
+   "hidden": {
+    "all": 251,
+    "archived_value_on_deleted": 0,
+    "changed": 42,
+    "deleted": 40,
+    "kept": 60,
+    "never": 75,
+    "new": 34,
+    "stated": 136
+   },
+   "hidden+check": {
+    "all": 256,
+    "archived_value_on_deleted": 0,
+    "changed": 42,
+    "deleted": 43,
+    "kept": 60,
+    "never": 77,
+    "new": 34,
+    "stated": 136
+   },
+   "hidden+value": {
+    "all": 220,
+    "archived_value_on_deleted": 0,
+    "changed": 28,
+    "deleted": 55,
+    "kept": 35,
+    "never": 81,
+    "new": 21,
+    "stated": 84
+   },
+   "line": {
+    "all": 247,
+    "archived_value_on_deleted": 0,
+    "changed": 36,
+    "deleted": 54,
+    "kept": 52,
+    "never": 81,
+    "new": 24,
+    "stated": 112
+   }
+  }
+ },
+ "qwen3-14b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 12,
+    "both+check": 18,
+    "both+value": 18,
+    "hidden": 15,
+    "hidden+check": 15,
+    "hidden+value": 17,
+    "line": 17
+   },
+   "cloud": {
+    "both": 26,
+    "both+check": 29,
+    "both+value": 29,
+    "hidden": 27,
+    "hidden+check": 28,
+    "hidden+value": 30,
+    "line": 28
+   },
+   "edu": {
+    "both": 17,
+    "both+check": 20,
+    "both+value": 20,
+    "hidden": 19,
+    "hidden+check": 20,
+    "hidden+value": 20,
+    "line": 20
+   },
+   "gov": {
+    "both": 13,
+    "both+check": 17,
+    "both+value": 19,
+    "hidden": 17,
+    "hidden+check": 17,
+    "hidden+value": 19,
+    "line": 19
+   },
+   "hand": {
+    "both": 21,
+    "both+check": 22,
+    "both+value": 24,
+    "hidden": 21,
+    "hidden+check": 21,
+    "hidden+value": 23,
+    "line": 24
+   },
+   "hpc": {
+    "both": 34,
+    "both+check": 44,
+    "both+value": 45,
+    "hidden": 40,
+    "hidden+check": 40,
+    "hidden+value": 45,
+    "line": 45
+   },
+   "hw": {
+    "both": 31,
+    "both+check": 39,
+    "both+value": 40,
+    "hidden": 35,
+    "hidden+check": 35,
+    "hidden+value": 40,
+    "line": 38
+   },
+   "policy": {
+    "both": 23,
+    "both+check": 27,
+    "both+value": 27,
+    "hidden": 25,
+    "hidden+check": 25,
+    "hidden+value": 27,
+    "line": 26
+   },
+   "rules": {
+    "both": 13,
+    "both+check": 18,
+    "both+value": 20,
+    "hidden": 18,
+    "hidden+check": 18,
+    "hidden+value": 20,
+    "line": 20
+   },
+   "sci": {
+    "both": 19,
+    "both+check": 21,
+    "both+value": 21,
+    "hidden": 21,
+    "hidden+check": 21,
+    "hidden+value": 21,
+    "line": 20
+   },
+   "spec": {
+    "both": 15,
+    "both+check": 20,
+    "both+value": 21,
+    "hidden": 21,
+    "hidden+check": 21,
+    "hidden+value": 22,
+    "line": 21
+   }
+  },
+  "exploratory": [
+   {
+    "a": 275,
+    "b": 261,
+    "ci": [
+     2.0,
+     7.7
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 19,
+    "losses": 5,
+    "n": 291,
+    "p": 0.004343509674072266,
+    "points": 4.81
+   },
+   {
+    "a": 284,
+    "b": 261,
+    "ci": [
+     5.4,
+     10.6
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 23,
+    "losses": 0,
+    "n": 291,
+    "p": 2.384185791015625e-07,
+    "points": 7.9
+   },
+   {
+    "a": 284,
+    "b": 275,
+    "ci": [
+     1.1,
+     5.3
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 9,
+    "losses": 0,
+    "n": 291,
+    "p": 0.0078125,
+    "points": 3.09
+   },
+   {
+    "a": 278,
+    "b": 261,
+    "ci": [
+     2.8,
+     8.8
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 23,
+    "losses": 6,
+    "n": 291,
+    "p": 0.0009105205535888672,
+    "points": 5.84
+   }
+  ],
+  "planned": [
+   {
+    "a": 50,
+    "b": 35,
+    "ci": [
+     13.6,
+     39.3
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 17,
+    "losses": 2,
+    "n": 57,
+    "p": 0.000728607177734375,
+    "p_holm": 0.002185821533203125,
+    "points": 26.32
+   },
+   {
+    "a": 76,
+    "b": 76,
+    "ci": [
+     -3.7,
+     3.7
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 1,
+    "losses": 1,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": 0.0
+   },
+   {
+    "a": 149,
+    "b": 150,
+    "ci": [
+     -3.1,
+     1.4
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 1,
+    "losses": 2,
+    "n": 153,
+    "p": 1.0,
+    "p_holm": 1,
+    "points": -0.65
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 5,
+    "points_if_one_in_ten_missing": 0.7
+   },
+   "both+value": {
+    "break_even_percent_missing": 3,
+    "points_if_one_in_ten_missing": 1.4
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 0,
+    "points_if_one_in_ten_missing": 1.9
+   },
+   "line": {
+    "break_even_percent_missing": 13,
+    "points_if_one_in_ten_missing": -0.6
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 224,
+    "archived_value_on_deleted": 50,
+    "changed": 50,
+    "deleted": 0,
+    "kept": 65,
+    "never": 75,
+    "new": 34,
+    "stated": 149
+   },
+   "both+check": {
+    "all": 275,
+    "archived_value_on_deleted": 3,
+    "changed": 50,
+    "deleted": 50,
+    "kept": 65,
+    "never": 76,
+    "new": 34,
+    "stated": 149
+   },
+   "both+value": {
+    "all": 284,
+    "archived_value_on_deleted": 0,
+    "changed": 50,
+    "deleted": 55,
+    "kept": 65,
+    "never": 80,
+    "new": 34,
+    "stated": 149
+   },
+   "hidden": {
+    "all": 259,
+    "archived_value_on_deleted": 0,
+    "changed": 50,
+    "deleted": 34,
+    "kept": 65,
+    "never": 75,
+    "new": 35,
+    "stated": 150
+   },
+   "hidden+check": {
+    "all": 261,
+    "archived_value_on_deleted": 0,
+    "changed": 50,
+    "deleted": 35,
+    "kept": 65,
+    "never": 76,
+    "new": 35,
+    "stated": 150
+   },
+   "hidden+value": {
+    "all": 284,
+    "archived_value_on_deleted": 0,
+    "changed": 50,
+    "deleted": 53,
+    "kept": 65,
+    "never": 81,
+    "new": 35,
+    "stated": 150
+   },
+   "line": {
+    "all": 278,
+    "archived_value_on_deleted": 0,
+    "changed": 46,
+    "deleted": 51,
+    "kept": 64,
+    "never": 81,
+    "new": 36,
+    "stated": 146
+   }
+  }
+ },
+ "qwen3-4b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 9,
+    "both+check": 14,
+    "both+value": 17,
+    "hidden": 11,
+    "hidden+check": 12,
+    "hidden+value": 16,
+    "line": 16
+   },
+   "cloud": {
+    "both": 19,
+    "both+check": 23,
+    "both+value": 26,
+    "hidden": 21,
+    "hidden+check": 22,
+    "hidden+value": 27,
+    "line": 24
+   },
+   "edu": {
+    "both": 12,
+    "both+check": 16,
+    "both+value": 16,
+    "hidden": 15,
+    "hidden+check": 16,
+    "hidden+value": 16,
+    "line": 18
+   },
+   "gov": {
+    "both": 11,
+    "both+check": 15,
+    "both+value": 17,
+    "hidden": 12,
+    "hidden+check": 14,
+    "hidden+value": 17,
+    "line": 17
+   },
+   "hand": {
+    "both": 12,
+    "both+check": 14,
+    "both+value": 20,
+    "hidden": 17,
+    "hidden+check": 17,
+    "hidden+value": 22,
+    "line": 23
+   },
+   "hpc": {
+    "both": 29,
+    "both+check": 40,
+    "both+value": 42,
+    "hidden": 32,
+    "hidden+check": 33,
+    "hidden+value": 42,
+    "line": 40
+   },
+   "hw": {
+    "both": 22,
+    "both+check": 30,
+    "both+value": 37,
+    "hidden": 25,
+    "hidden+check": 25,
+    "hidden+value": 36,
+    "line": 36
+   },
+   "policy": {
+    "both": 15,
+    "both+check": 21,
+    "both+value": 21,
+    "hidden": 21,
+    "hidden+check": 22,
+    "hidden+value": 24,
+    "line": 24
+   },
+   "rules": {
+    "both": 11,
+    "both+check": 17,
+    "both+value": 20,
+    "hidden": 12,
+    "hidden+check": 12,
+    "hidden+value": 20,
+    "line": 20
+   },
+   "sci": {
+    "both": 15,
+    "both+check": 16,
+    "both+value": 17,
+    "hidden": 15,
+    "hidden+check": 16,
+    "hidden+value": 17,
+    "line": 20
+   },
+   "spec": {
+    "both": 9,
+    "both+check": 16,
+    "both+value": 20,
+    "hidden": 12,
+    "hidden+check": 14,
+    "hidden+value": 20,
+    "line": 20
+   }
+  },
+  "exploratory": [
+   {
+    "a": 222,
+    "b": 203,
+    "ci": [
+     2.1,
+     10.8
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 41,
+    "losses": 22,
+    "n": 291,
+    "p": 0.007558887009508908,
+    "points": 6.53
+   },
+   {
+    "a": 257,
+    "b": 203,
+    "ci": [
+     12.8,
+     24.0
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 76,
+    "losses": 22,
+    "n": 291,
+    "p": 4.163896116793353e-08,
+    "points": 18.56
+   },
+   {
+    "a": 253,
+    "b": 222,
+    "ci": [
+     6.2,
+     14.9
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 52,
+    "losses": 21,
+    "n": 291,
+    "p": 1.3845539797330275e-05,
+    "points": 10.65
+   },
+   {
+    "a": 258,
+    "b": 203,
+    "ci": [
+     13.4,
+     24.3
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 70,
+    "losses": 15,
+    "n": 291,
+    "p": 1.3245651686588644e-08,
+    "points": 18.9
+   }
+  ],
+  "planned": [
+   {
+    "a": 49,
+    "b": 14,
+    "ci": [
+     47.5,
+     74.5
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 35,
+    "losses": 0,
+    "n": 57,
+    "p": 4.656612873077393e-10,
+    "p_holm": 1.3969838619232178e-09,
+    "points": 61.4
+   },
+   {
+    "a": 37,
+    "b": 47,
+    "ci": [
+     -22.2,
+     -3.7
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 3,
+    "losses": 13,
+    "n": 81,
+    "p": 0.021270751953125,
+    "p_holm": 0.04254150390625,
+    "points": -12.35
+   },
+   {
+    "a": 136,
+    "b": 142,
+    "ci": [
+     -8.4,
+     0.0
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 3,
+    "losses": 9,
+    "n": 153,
+    "p": 0.14599609375,
+    "p_holm": 0.14599609375,
+    "points": -3.92
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 14,
+    "points_if_one_in_ten_missing": -1.1
+   },
+   "both+value": {
+    "break_even_percent_missing": 23,
+    "points_if_one_in_ten_missing": -10.0
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 20,
+    "points_if_one_in_ten_missing": -7.2
+   },
+   "line": {
+    "break_even_percent_missing": 10,
+    "points_if_one_in_ten_missing": 0.0
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 164,
+    "archived_value_on_deleted": 43,
+    "changed": 42,
+    "deleted": 0,
+    "kept": 60,
+    "never": 28,
+    "new": 34,
+    "stated": 136
+   },
+   "both+check": {
+    "all": 222,
+    "archived_value_on_deleted": 2,
+    "changed": 42,
+    "deleted": 49,
+    "kept": 60,
+    "never": 37,
+    "new": 34,
+    "stated": 136
+   },
+   "both+value": {
+    "all": 253,
+    "archived_value_on_deleted": 0,
+    "changed": 35,
+    "deleted": 57,
+    "kept": 50,
+    "never": 81,
+    "new": 30,
+    "stated": 115
+   },
+   "hidden": {
+    "all": 193,
+    "archived_value_on_deleted": 1,
+    "changed": 48,
+    "deleted": 11,
+    "kept": 59,
+    "never": 40,
+    "new": 35,
+    "stated": 142
+   },
+   "hidden+check": {
+    "all": 203,
+    "archived_value_on_deleted": 1,
+    "changed": 48,
+    "deleted": 14,
+    "kept": 59,
+    "never": 47,
+    "new": 35,
+    "stated": 142
+   },
+   "hidden+value": {
+    "all": 257,
+    "archived_value_on_deleted": 0,
+    "changed": 39,
+    "deleted": 56,
+    "kept": 51,
+    "never": 81,
+    "new": 30,
+    "stated": 120
+   },
+   "line": {
+    "all": 258,
+    "archived_value_on_deleted": 0,
+    "changed": 44,
+    "deleted": 46,
+    "kept": 57,
+    "never": 78,
+    "new": 33,
+    "stated": 134
+   }
+  }
+ },
+ "qwen3-8b": {
+  "by_kind_of_source": {
+   "app": {
+    "both": 10,
+    "both+check": 15,
+    "both+value": 18,
+    "hidden": 14,
+    "hidden+check": 14,
+    "hidden+value": 18,
+    "line": 17
+   },
+   "cloud": {
+    "both": 22,
+    "both+check": 25,
+    "both+value": 27,
+    "hidden": 24,
+    "hidden+check": 24,
+    "hidden+value": 26,
+    "line": 25
+   },
+   "edu": {
+    "both": 13,
+    "both+check": 17,
+    "both+value": 19,
+    "hidden": 17,
+    "hidden+check": 18,
+    "hidden+value": 18,
+    "line": 18
+   },
+   "gov": {
+    "both": 12,
+    "both+check": 16,
+    "both+value": 19,
+    "hidden": 15,
+    "hidden+check": 15,
+    "hidden+value": 19,
+    "line": 19
+   },
+   "hand": {
+    "both": 16,
+    "both+check": 19,
+    "both+value": 22,
+    "hidden": 19,
+    "hidden+check": 19,
+    "hidden+value": 23,
+    "line": 22
+   },
+   "hpc": {
+    "both": 30,
+    "both+check": 41,
+    "both+value": 45,
+    "hidden": 37,
+    "hidden+check": 37,
+    "hidden+value": 43,
+    "line": 43
+   },
+   "hw": {
+    "both": 26,
+    "both+check": 34,
+    "both+value": 38,
+    "hidden": 28,
+    "hidden+check": 28,
+    "hidden+value": 39,
+    "line": 38
+   },
+   "policy": {
+    "both": 17,
+    "both+check": 22,
+    "both+value": 24,
+    "hidden": 22,
+    "hidden+check": 22,
+    "hidden+value": 25,
+    "line": 24
+   },
+   "rules": {
+    "both": 12,
+    "both+check": 16,
+    "both+value": 19,
+    "hidden": 14,
+    "hidden+check": 14,
+    "hidden+value": 20,
+    "line": 20
+   },
+   "sci": {
+    "both": 16,
+    "both+check": 18,
+    "both+value": 19,
+    "hidden": 18,
+    "hidden+check": 18,
+    "hidden+value": 19,
+    "line": 20
+   },
+   "spec": {
+    "both": 12,
+    "both+check": 19,
+    "both+value": 21,
+    "hidden": 14,
+    "hidden+check": 16,
+    "hidden+value": 21,
+    "line": 20
+   }
+  },
+  "exploratory": [
+   {
+    "a": 242,
+    "b": 225,
+    "ci": [
+     1.1,
+     10.5
+    ],
+    "contrast": "both+check - hidden+check, all",
+    "gains": 34,
+    "losses": 17,
+    "n": 291,
+    "p": 0.02631572913378477,
+    "points": 5.84
+   },
+   {
+    "a": 271,
+    "b": 225,
+    "ci": [
+     11.1,
+     20.5
+    ],
+    "contrast": "hidden+value - hidden+check, all",
+    "gains": 52,
+    "losses": 6,
+    "n": 291,
+    "p": 7.987182470969856e-09,
+    "points": 15.81
+   },
+   {
+    "a": 271,
+    "b": 242,
+    "ci": [
+     6.9,
+     13.1
+    ],
+    "contrast": "both+value - both+check, all",
+    "gains": 33,
+    "losses": 4,
+    "n": 291,
+    "p": 1.4901161193847656e-08,
+    "points": 9.97
+   },
+   {
+    "a": 266,
+    "b": 225,
+    "ci": [
+     8.8,
+     19.4
+    ],
+    "contrast": "line - hidden+check, all",
+    "gains": 51,
+    "losses": 10,
+    "n": 291,
+    "p": 2.589285941212438e-06,
+    "points": 14.09
+   }
+  ],
+  "planned": [
+   {
+    "a": 52,
+    "b": 23,
+    "ci": [
+     35.0,
+     66.1
+    ],
+    "contrast": "both+check - hidden+check, deleted",
+    "gains": 30,
+    "losses": 1,
+    "n": 57,
+    "p": 3.5762786865234375e-07,
+    "p_holm": 1.0728836059570312e-06,
+    "points": 50.88
+   },
+   {
+    "a": 53,
+    "b": 60,
+    "ci": [
+     -17.3,
+     -1.2
+    ],
+    "contrast": "both+check - hidden+check, never",
+    "gains": 2,
+    "losses": 9,
+    "n": 81,
+    "p": 0.0654296875,
+    "p_holm": 0.130859375,
+    "points": -8.64
+   },
+   {
+    "a": 137,
+    "b": 142,
+    "ci": [
+     -7.2,
+     0.6
+    ],
+    "contrast": "both+check - hidden+check, stated",
+    "gains": 2,
+    "losses": 7,
+    "n": 153,
+    "p": 0.1796875,
+    "p_holm": 0.1796875,
+    "points": -3.27
+   }
+  ],
+  "question_mix": {
+   "both+check": {
+    "break_even_percent_missing": 13,
+    "points_if_one_in_ten_missing": -0.8
+   },
+   "both+value": {
+    "break_even_percent_missing": 12,
+    "points_if_one_in_ten_missing": -1.0
+   },
+   "hidden+value": {
+    "break_even_percent_missing": 9,
+    "points_if_one_in_ten_missing": 0.5
+   },
+   "line": {
+    "break_even_percent_missing": 6,
+    "points_if_one_in_ten_missing": 1.6
+   }
+  },
+  "totals": {
+   "both": {
+    "all": 186,
+    "archived_value_on_deleted": 47,
+    "changed": 46,
+    "deleted": 0,
+    "kept": 61,
+    "never": 48,
+    "new": 31,
+    "stated": 138
+   },
+   "both+check": {
+    "all": 242,
+    "archived_value_on_deleted": 2,
+    "changed": 46,
+    "deleted": 52,
+    "kept": 60,
+    "never": 53,
+    "new": 31,
+    "stated": 137
+   },
+   "both+value": {
+    "all": 271,
+    "archived_value_on_deleted": 0,
+    "changed": 43,
+    "deleted": 57,
+    "kept": 60,
+    "never": 81,
+    "new": 30,
+    "stated": 133
+   },
+   "hidden": {
+    "all": 222,
+    "archived_value_on_deleted": 0,
+    "changed": 46,
+    "deleted": 22,
+    "kept": 63,
+    "never": 58,
+    "new": 33,
+    "stated": 142
+   },
+   "hidden+check": {
+    "all": 225,
+    "archived_value_on_deleted": 0,
+    "changed": 46,
+    "deleted": 23,
+    "kept": 63,
+    "never": 60,
+    "new": 33,
+    "stated": 142
+   },
+   "hidden+value": {
+    "all": 271,
+    "archived_value_on_deleted": 0,
+    "changed": 42,
+    "deleted": 54,
+    "kept": 62,
+    "never": 81,
+    "new": 32,
+    "stated": 136
+   },
+   "line": {
+    "all": 266,
+    "archived_value_on_deleted": 0,
+    "changed": 43,
+    "deleted": 47,
+    "kept": 63,
+    "never": 80,
+    "new": 33,
+    "stated": 139
+   }
+  }
+ },
+ "sections": {
+  "gone": 1736,
+  "lost_a_number": 651,
+  "numbers": 25498,
+  "repositories": 146,
+  "sections": 8676,
+  "with_numbers": 5444
+ }
+}
