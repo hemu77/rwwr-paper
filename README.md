@@ -2,7 +2,7 @@
 
 When a document changes or a command is retried, a plausible answer can describe the wrong version. This repository accompanies a study of what a host program can verify before and after a small language model answers.
 
-**For the professor:** if you are completing the blind annotation, use the separately supplied worksheet and guide first. Return your sheet before reading the research discussion. Then start with the [30-minute briefing](BRIEFING_FOR_PROFESSOR.md) and [paper reading edition](paper/reading-edition.pdf). Both date from 6 December and do not cover the later follow-ups below.
+**For the professor:** if you are completing the blind annotation, use the five-part workbook that you received privately, beginning with its Start here sheet. Return it before reading the research discussion. Then start with the [30-minute briefing](BRIEFING_FOR_PROFESSOR.md) and [paper reading edition](paper/reading-edition.pdf). Both date from 6 December and do not cover the later follow-ups below.
 
 **For an auditor:** run `python -B reproduce.py` from this directory. No account, GPU, packages or network required. It compares counts computed from privately graded, unlinked responses with the frozen reporting cells and checks the plotted numbers. It does not regrade the documents or run any model. The follow-ups have their own offline checks: `python -B experiments/name-free-questions/check.py` and `python -B experiments/real-documents/check.py`.
 

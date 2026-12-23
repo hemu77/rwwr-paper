@@ -34,9 +34,9 @@ Planned contrast on deleted facts, both versions against archive hidden, each wi
 | Gemma 3 12B | 50 vs 25 | +43.9 [28.8, 59.3] | 7.9 x 10^-6 |
 | Granite 4.1 8B | 50 vs 29 | +36.8 [22.8, 51.7] | 5.7 x 10^-5 |
 
-**Reading.** Without a check, showing the archive is worse: over the seven readers it gives 14 correct abstentions on deleted facts, against 172 with the archive hidden, because readers return the old value. The host rejects 294 of those 312 old values, and the counts become 352 and 191. So the gain belongs to reader and host together. On deleted facts, showing the archive and checking the answer beats hiding the archive for all seven readers, significantly for six. On facts that were never stated, only Qwen3-4B does significantly worse with the archive shown. The value check raises the total for six readers and lowers it for Ministral, which turns down 52 right answers with the archive hidden.
+**Reading.** Without a check, showing the archive is worse: over the seven readers it gives 14 correct abstentions on deleted facts, against 172 with the archive hidden, because readers return the old value. The host rejects 294 of those 312 old values, and the counts become 352 and 191. So the gain belongs to reader and host together. On deleted facts, showing the archive and checking the answer beats hiding the archive for all seven readers, significantly for six. On facts that were never stated, showing the archive reduced correct abstentions for two readers, significantly only for Qwen3-4B; the other five tied or improved. On stated facts Gemma 3 4B lost 12 right answers (Holm p 0.024). The value check raises the total for six readers and lowers it for Ministral, which turns down 52 right answers with the archive hidden.
 
-**Second review of the questions.** After all runs, a second AI review doubted 47 of the 291 questions, mostly for their wording. Without them, the gain on deleted facts keeps its sign for every reader and stays significant for the same six ([statistics](stats-second-review.json): Qwen3-4B 37 vs 11 of 40, Ministral 37 vs 31, Qwen3-8B 38 vs 18, Qwen3-14B 37 vs 28, Gemma 3 4B 37 vs 16, Gemma 3 12B 37 vs 21, Granite 36 vs 23). The loss of Qwen3-4B on never-stated facts is then no longer significant (37 vs 46 of 78, Holm p 0.07).
+**Second review of the questions.** After all runs, a second AI review doubted 47 of the 291 questions, mostly for their wording. Without them, the gain on deleted facts keeps its sign for every reader and stays significant for the same six ([statistics](stats-second-review.json): Qwen3-4B 37 vs 11 of 40, Ministral 37 vs 31, Qwen3-8B 38 vs 18, Qwen3-14B 37 vs 28, Gemma 3 4B 37 vs 16, Gemma 3 12B 37 vs 21, Granite 36 vs 23). The two significant losses keep their sign but not their significance: Qwen3-4B on never-stated facts (37 vs 46 of 78, Holm p 0.07) and Gemma 3 4B on stated facts (105 vs 113 of 126, Holm p 0.11).
 
 **Selection.** One program compared 8,676 sections and kept 603 whose lines with numbers had changed or disappeared (`select_sections.py`). A second one scored them and kept the best for each of 87 repository owners (`pick_sections.py`). Six were dropped on reading: three without a usable fact, one in Ukrainian, a table and a list of commands. Both programs were written before the questions, but neither is in the freeze list.
 
@@ -44,7 +44,7 @@ Planned contrast on deleted facts, both versions against archive hidden, each wi
 
 ## Stronger prompts (exploratory)
 
-Could a better prompt replace the host's check? A last [plan](plan-stronger-prompts.md), written after two reviews of a draft asked for this baseline, tried two prompts on the same 291 questions with all seven readers. *Strict* adds that archived values no longer apply and that `UNKNOWN` is right if the current record does not state the fact. *Examples* adds four invented worked examples, two of them answered `UNKNOWN`. All four conditions below use the answer check, as stated / deleted / never stated / all. The last two columns give Holm-adjusted p for both against hidden on deleted facts.
+Does the host's check still help after a better prompt? A last [plan](plan-stronger-prompts.md), written after two reviews of a draft asked for this baseline, tried two prompts on the same 291 questions with all seven readers. *Strict* adds that archived values no longer apply and that `UNKNOWN` is right if the current record does not state the fact. *Examples* adds four invented worked examples, two of them answered `UNKNOWN`. All four conditions below use the answer check, as stated / deleted / never stated / all. The last two columns give Holm-adjusted p for both against hidden on deleted facts.
 
 | Reader | Strict, both | Strict, hidden | Examples, both | Examples, hidden | p, strict | p, examples |
 |---|---:|---:|---:|---:|---:|---:|
@@ -57,6 +57,20 @@ Could a better prompt replace the host's check? A last [plan](plan-stronger-prom
 | Granite 4.1 8B | 149 / 49 / 70 / 268 | 152 / 33 / 67 / 252 | 149 / 51 / 78 / 278 | 149 / 33 / 78 / 260 | 5.2 x 10^-4 | 1.0 x 10^-3 |
 
 **Reading.** Without the check, readers shown the archive still returned the old value for 25 to 49 of the 57 deleted facts. With it, showing the archive again gave more correct abstentions than hiding it for all seven readers under both prompts, significantly for six (strict) and five (examples). The examples also raised every reader's total with both versions and the check, significantly for four, mostly through never-stated facts, and they cost no extra call. [Statistics](stats-prompts.json).
+
+**What the check adds to each prompt (post hoc).** Right answers of 291 before and after the answer check, on the same replies:
+
+| Reader | Strict, both | Examples, both | Strict, hidden | Examples, hidden |
+|---|---:|---:|---:|---:|
+| Qwen3-4B | 178 -> 234 | 216 -> 262 | 205 -> 213 | 248 -> 249 |
+| Ministral 3 3B | 228 -> 262 | 223 -> 266 | 254 -> 259 | 248 -> 251 |
+| Qwen3-8B | 194 -> 244 | 222 -> 265 | 225 -> 230 | 259 -> 259 |
+| Qwen3-14B | 228 -> 272 | 238 -> 277 | 259 -> 261 | 269 -> 269 |
+| Gemma 3 4B | 195 -> 243 | 185 -> 241 | 208 -> 214 | 224 -> 235 |
+| Gemma 3 12B | 232 -> 261 | 228 -> 270 | 234 -> 237 | 254 -> 256 |
+| Granite 4.1 8B | 217 -> 268 | 228 -> 278 | 246 -> 252 | 258 -> 260 |
+
+With both versions shown the check added 29 to 56 right answers under the strict prompt and 39 to 56 with the examples. With the archive hidden it added at most 11.
 
 ## Value check on the 140 confirmation pairs (exploratory)
 

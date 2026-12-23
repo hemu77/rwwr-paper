@@ -1,6 +1,6 @@
 # Right Words, Wrong Record: a 30-minute briefing
 
-**If you are annotating, finish and return the separate worksheet first.** The discussion below explains the study design and results. It is not an annotation guide.
+**If you are annotating, finish and return the annotation workbook first.** The discussion below explains the study design and results. It is not an annotation guide.
 
 ## What did we learn? · 3 minutes
 

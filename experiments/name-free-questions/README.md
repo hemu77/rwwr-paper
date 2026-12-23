@@ -60,7 +60,7 @@ The three planned contrasts for Qwen3-4B:
 | The same, named | 136 vs 105 | +32 / -1 | +22.1 [5.9, 38.9] | 1.6 x 10^-8 |
 | Abstains when the archive has the missing field vs when neither record has it | 137 vs 46 | +91 / -0 | +65.0 [52.1, 79.5] | 2.4 x 10^-27 |
 
-**Reading.** The old record acts as a decoy. When a field was removed, a reader that sees the archive returns the old value, and the host can reject it. Without the archive the reader often returns a different current field, which the host cannot recognise as wrong. The same setup is worse when neither record ever had the field, so it is not a general fix. The gain appeared for the three Qwen3 readers and not for Ministral. The **agreement rule** reads both ways and keeps only matching answers. It was defined after the Qwen3-4B results of test 2 were known, before it was computed, and no fresh data have tested it.
+**Reading.** When a field was removed, a reader that sees the archive returns the old value, and the host can reject it. Without the archive the reader often returns a different current field, which the host cannot recognise as wrong. The same setup is worse when neither record ever had the field, so it is not a general fix. The gain appeared for the three Qwen3 readers and not for Ministral. The **agreement rule** reads both ways and keeps only matching answers. It was defined after the Qwen3-4B results of test 2 were known, before it was computed, and no fresh data have tested it.
 
 ## Added comparisons on the same 140 pairs (exploratory)
 

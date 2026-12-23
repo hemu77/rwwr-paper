@@ -4,4 +4,4 @@ Use only the material provided for the row you are judging. Read the row’s ins
 
 Enter your own yes/no decision in the response column. If the wording is ambiguous, explain briefly in the notes column rather than editing the question. You may pause and return later. Return the completed sheet privately to the owner, not as a public issue or pull request.
 
-This public guide contains no worked study items or information about the expected distribution of responses. The source worksheet is distributed separately.
+This public guide contains no worked study items or information about the expected distribution of responses. The workbook is sent privately and has its own instructions on its first sheet; where they differ, follow the workbook.
