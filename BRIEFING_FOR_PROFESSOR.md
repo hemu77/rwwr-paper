@@ -65,7 +65,7 @@ NOAA and BLS supply 127/133 lineages. Many questions can therefore be answered b
 
 ## What I would like from you · 3 minutes
 
-- Complete the private 200-item yes/no sheet first (budget about 2–2½ hours); flag unclear items and return it privately.
+- Complete the private annotation workbook first and return it privately. It replaces the 200-item yes/no sheet of 6 December; its first page explains the tasks.
 - Would ACL main, Findings or a workshop best fit this evidence? Is the human sample enough to assess the agent-verified labels? What would you require before submission?
 - Discuss contributions and author order before any submission. January 4, 2027 is the project’s target, not a claim of acceptance or a substitute for the [official ARR dates](https://aclrollingreview.org/dates).
 

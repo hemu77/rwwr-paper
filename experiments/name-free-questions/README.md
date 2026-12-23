@@ -85,7 +85,7 @@ Showing both records against hiding the archive, four views, **with a grammar on
 | Qwen3-8B | 110 vs 84 | +29 / -3 | +18.6 [7.1, 32.1] | 7.7 x 10^-6 |
 | Qwen3-14B | 129 vs 83 | +47 / -1 | +32.9 [18.4, 51.6] | 1.0 x 10^-12 |
 
-**Reading.** Output format does not explain the four-view gain of the Qwen3 readers. Over five views hiding the archive still leads for Qwen3-4B and Qwen3-8B, ties for Qwen3-14B, and trails slightly for Ministral once replies are well formed. Choosing a field comes within six pairs of the best policy over five views for every reader, but showing and checking does better for the Qwen3 readers when the archive holds the missing field. No fresh items have tested it.
+**Reading.** Output format does not explain the four-view gain of the Qwen3 readers. Over five views hiding the archive still leads for Qwen3-4B and Qwen3-8B, ties for Qwen3-14B, and trails slightly for Ministral once replies are well formed. Among the policies of plans 1 to 4, choosing a field comes within six pairs of the best over five views for every reader (the later [value check](../real-documents/README.md#value-check-on-the-140-confirmation-pairs-exploratory) does better for the Qwen3 readers), but showing and checking does better for the Qwen3 readers when the archive holds the missing field. No fresh items have tested it.
 
 ## Limits
 
@@ -98,4 +98,4 @@ Showing both records against hiding the archive, four views, **with a grammar on
 
 ## What is public
 
-Plans, hash lists, request builder, runner, the scorers and aggregate statistics. `score3.py` and `score4.py` hold local paths and are left out; their hashes are in the freeze lists. Item files, question wordings (beyond the one example above), raw replies and the worksheet are withheld until the blind annotation is returned; `freeze-*.sha256` commits to them. Run `python -B check.py` here to recheck the counts, exact tests, Holm corrections and plan hashes. It does not regrade any reply.
+Plans, hash lists, request builder, runner, the scorers and aggregate statistics. `score3.py` and `score4.py` hold local paths and are left out; their hashes are in the freeze lists. Item files, question wordings (beyond the one example above, which is from test 2), raw replies and the worksheet are withheld until the blind annotation is returned; `freeze-*.sha256` commits to them. Run `python -B check.py` here to recheck the counts, exact tests, Holm corrections and plan hashes. It does not regrade any reply. The scripts in `code/` are the frozen sources. They expect the original working directory, the withheld items and a llama.cpp build under `/tmp/sq/stack`, so they document the runs and do not rerun as they are.

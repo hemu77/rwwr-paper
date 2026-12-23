@@ -1,0 +1,1122 @@
+{
+ "qwen3-4b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 136,
+    "deleted": 0,
+    "never": 28,
+    "all": 164
+   },
+   "earlier-both+check": {
+    "stated": 136,
+    "deleted": 49,
+    "never": 37,
+    "all": 222
+   },
+   "earlier-hidden": {
+    "stated": 142,
+    "deleted": 11,
+    "never": 40,
+    "all": 193
+   },
+   "earlier-hidden+check": {
+    "stated": 142,
+    "deleted": 14,
+    "never": 47,
+    "all": 203
+   },
+   "strict-both": {
+    "stated": 140,
+    "deleted": 1,
+    "never": 37,
+    "all": 178
+   },
+   "strict-both+check": {
+    "stated": 140,
+    "deleted": 48,
+    "never": 46,
+    "all": 234
+   },
+   "strict-hidden": {
+    "stated": 140,
+    "deleted": 15,
+    "never": 50,
+    "all": 205
+   },
+   "strict-hidden+check": {
+    "stated": 140,
+    "deleted": 18,
+    "never": 55,
+    "all": 213
+   },
+   "examples-both": {
+    "stated": 137,
+    "deleted": 6,
+    "never": 73,
+    "all": 216
+   },
+   "examples-both+check": {
+    "stated": 136,
+    "deleted": 51,
+    "never": 75,
+    "all": 262
+   },
+   "examples-hidden": {
+    "stated": 136,
+    "deleted": 34,
+    "never": 78,
+    "all": 248
+   },
+   "examples-hidden+check": {
+    "stated": 136,
+    "deleted": 35,
+    "never": 78,
+    "all": 249
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 43,
+   "earlier-both+check": 2,
+   "earlier-hidden": 1,
+   "earlier-hidden+check": 1,
+   "strict-both": 41,
+   "strict-both+check": 2,
+   "strict-hidden": 1,
+   "strict-hidden+check": 1,
+   "examples-both": 38,
+   "examples-both+check": 2,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 48,
+    "b": 18,
+    "n": 57,
+    "gains": 30,
+    "losses": 0,
+    "p": 1.4901161193847656e-08,
+    "p_holm": 2.9802322387695312e-08
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 51,
+    "b": 35,
+    "n": 57,
+    "gains": 17,
+    "losses": 1,
+    "p": 0.0002593994140625,
+    "p_holm": 0.0002593994140625
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 18,
+    "b": 49,
+    "n": 57,
+    "gains": 0,
+    "losses": 31,
+    "p": 7.450580596923828e-09,
+    "p_holm": 2.2351741790771484e-08
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 234,
+    "b": 222,
+    "n": 291,
+    "gains": 15,
+    "losses": 3,
+    "p": 0.00653076171875
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 213,
+    "b": 222,
+    "n": 291,
+    "gains": 28,
+    "losses": 37,
+    "p": 0.24445748329162598
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 262,
+    "b": 222,
+    "n": 291,
+    "gains": 48,
+    "losses": 8,
+    "p": 2.9125885703251697e-08
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 249,
+    "b": 222,
+    "n": 291,
+    "gains": 51,
+    "losses": 24,
+    "p": 0.0002900809429320361
+   }
+  ]
+ },
+ "ministral3-3b-instruct": {
+  "totals": {
+   "earlier-both": {
+    "stated": 132,
+    "deleted": 10,
+    "never": 74,
+    "all": 216
+   },
+   "earlier-both+check": {
+    "stated": 130,
+    "deleted": 52,
+    "never": 78,
+    "all": 260
+   },
+   "earlier-hidden": {
+    "stated": 136,
+    "deleted": 40,
+    "never": 75,
+    "all": 251
+   },
+   "earlier-hidden+check": {
+    "stated": 136,
+    "deleted": 43,
+    "never": 77,
+    "all": 256
+   },
+   "strict-both": {
+    "stated": 133,
+    "deleted": 17,
+    "never": 78,
+    "all": 228
+   },
+   "strict-both+check": {
+    "stated": 132,
+    "deleted": 51,
+    "never": 79,
+    "all": 262
+   },
+   "strict-hidden": {
+    "stated": 137,
+    "deleted": 41,
+    "never": 76,
+    "all": 254
+   },
+   "strict-hidden+check": {
+    "stated": 137,
+    "deleted": 44,
+    "never": 78,
+    "all": 259
+   },
+   "examples-both": {
+    "stated": 136,
+    "deleted": 10,
+    "never": 77,
+    "all": 223
+   },
+   "examples-both+check": {
+    "stated": 136,
+    "deleted": 52,
+    "never": 78,
+    "all": 266
+   },
+   "examples-hidden": {
+    "stated": 127,
+    "deleted": 44,
+    "never": 77,
+    "all": 248
+   },
+   "examples-hidden+check": {
+    "stated": 127,
+    "deleted": 47,
+    "never": 77,
+    "all": 251
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 39,
+   "earlier-both+check": 3,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 33,
+   "strict-both+check": 3,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 39,
+   "examples-both+check": 3,
+   "examples-hidden": 1,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 51,
+    "b": 44,
+    "n": 57,
+    "gains": 9,
+    "losses": 2,
+    "p": 0.0654296875,
+    "p_holm": 0.1962890625
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 52,
+    "b": 47,
+    "n": 57,
+    "gains": 7,
+    "losses": 2,
+    "p": 0.234375,
+    "p_holm": 0.234375
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 44,
+    "b": 52,
+    "n": 57,
+    "gains": 3,
+    "losses": 11,
+    "p": 0.076171875,
+    "p_holm": 0.1962890625
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 262,
+    "b": 260,
+    "n": 291,
+    "gains": 8,
+    "losses": 6,
+    "p": 0.79052734375
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 259,
+    "b": 260,
+    "n": 291,
+    "gains": 16,
+    "losses": 17,
+    "p": 1.0
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 266,
+    "b": 260,
+    "n": 291,
+    "gains": 15,
+    "losses": 9,
+    "p": 0.30745625495910645
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 251,
+    "b": 260,
+    "n": 291,
+    "gains": 16,
+    "losses": 25,
+    "p": 0.18906748294830322
+   }
+  ]
+ },
+ "qwen3-8b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 138,
+    "deleted": 0,
+    "never": 48,
+    "all": 186
+   },
+   "earlier-both+check": {
+    "stated": 137,
+    "deleted": 52,
+    "never": 53,
+    "all": 242
+   },
+   "earlier-hidden": {
+    "stated": 142,
+    "deleted": 22,
+    "never": 58,
+    "all": 222
+   },
+   "earlier-hidden+check": {
+    "stated": 142,
+    "deleted": 23,
+    "never": 60,
+    "all": 225
+   },
+   "strict-both": {
+    "stated": 141,
+    "deleted": 0,
+    "never": 53,
+    "all": 194
+   },
+   "strict-both+check": {
+    "stated": 140,
+    "deleted": 49,
+    "never": 55,
+    "all": 244
+   },
+   "strict-hidden": {
+    "stated": 142,
+    "deleted": 23,
+    "never": 60,
+    "all": 225
+   },
+   "strict-hidden+check": {
+    "stated": 142,
+    "deleted": 26,
+    "never": 62,
+    "all": 230
+   },
+   "examples-both": {
+    "stated": 145,
+    "deleted": 6,
+    "never": 71,
+    "all": 222
+   },
+   "examples-both+check": {
+    "stated": 144,
+    "deleted": 49,
+    "never": 72,
+    "all": 265
+   },
+   "examples-hidden": {
+    "stated": 146,
+    "deleted": 37,
+    "never": 76,
+    "all": 259
+   },
+   "examples-hidden+check": {
+    "stated": 146,
+    "deleted": 37,
+    "never": 76,
+    "all": 259
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 47,
+   "earlier-both+check": 2,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 44,
+   "strict-both+check": 2,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 39,
+   "examples-both+check": 2,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 49,
+    "b": 26,
+    "n": 57,
+    "gains": 25,
+    "losses": 2,
+    "p": 1.6629695892333984e-05,
+    "p_holm": 3.325939178466797e-05
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 49,
+    "b": 37,
+    "n": 57,
+    "gains": 15,
+    "losses": 3,
+    "p": 0.0098876953125,
+    "p_holm": 0.0098876953125
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 26,
+    "b": 52,
+    "n": 57,
+    "gains": 1,
+    "losses": 27,
+    "p": 1.3709068298339844e-06,
+    "p_holm": 4.112720489501953e-06
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 244,
+    "b": 242,
+    "n": 291,
+    "gains": 9,
+    "losses": 7,
+    "p": 0.806640625
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 230,
+    "b": 242,
+    "n": 291,
+    "gains": 18,
+    "losses": 30,
+    "p": 0.0963357463479042
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 265,
+    "b": 242,
+    "n": 291,
+    "gains": 29,
+    "losses": 6,
+    "p": 0.000335153192281723
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 259,
+    "b": 242,
+    "n": 291,
+    "gains": 36,
+    "losses": 19,
+    "p": 0.018009066581726074
+   }
+  ]
+ },
+ "qwen3-14b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 149,
+    "deleted": 0,
+    "never": 75,
+    "all": 224
+   },
+   "earlier-both+check": {
+    "stated": 149,
+    "deleted": 50,
+    "never": 76,
+    "all": 275
+   },
+   "earlier-hidden": {
+    "stated": 150,
+    "deleted": 34,
+    "never": 75,
+    "all": 259
+   },
+   "earlier-hidden+check": {
+    "stated": 150,
+    "deleted": 35,
+    "never": 76,
+    "all": 261
+   },
+   "strict-both": {
+    "stated": 149,
+    "deleted": 4,
+    "never": 75,
+    "all": 228
+   },
+   "strict-both+check": {
+    "stated": 149,
+    "deleted": 47,
+    "never": 76,
+    "all": 272
+   },
+   "strict-hidden": {
+    "stated": 150,
+    "deleted": 34,
+    "never": 75,
+    "all": 259
+   },
+   "strict-hidden+check": {
+    "stated": 150,
+    "deleted": 35,
+    "never": 76,
+    "all": 261
+   },
+   "examples-both": {
+    "stated": 147,
+    "deleted": 12,
+    "never": 79,
+    "all": 238
+   },
+   "examples-both+check": {
+    "stated": 147,
+    "deleted": 50,
+    "never": 80,
+    "all": 277
+   },
+   "examples-hidden": {
+    "stated": 148,
+    "deleted": 42,
+    "never": 79,
+    "all": 269
+   },
+   "examples-hidden+check": {
+    "stated": 148,
+    "deleted": 42,
+    "never": 79,
+    "all": 269
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 50,
+   "earlier-both+check": 3,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 44,
+   "strict-both+check": 3,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 40,
+   "examples-both+check": 3,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 47,
+    "b": 35,
+    "n": 57,
+    "gains": 15,
+    "losses": 3,
+    "p": 0.007537841796875,
+    "p_holm": 0.01507568359375
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 50,
+    "b": 42,
+    "n": 57,
+    "gains": 10,
+    "losses": 2,
+    "p": 0.0556640625,
+    "p_holm": 0.0556640625
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 35,
+    "b": 50,
+    "n": 57,
+    "gains": 2,
+    "losses": 17,
+    "p": 0.000728607177734375,
+    "p_holm": 0.002185821533203125
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 272,
+    "b": 275,
+    "n": 291,
+    "gains": 3,
+    "losses": 6,
+    "p": 0.5078125
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 261,
+    "b": 275,
+    "n": 291,
+    "gains": 5,
+    "losses": 19,
+    "p": 0.004343509674072266
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 277,
+    "b": 275,
+    "n": 291,
+    "gains": 6,
+    "losses": 4,
+    "p": 0.75390625
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 269,
+    "b": 275,
+    "n": 291,
+    "gains": 8,
+    "losses": 14,
+    "p": 0.2906494140625
+   }
+  ]
+ },
+ "gemma3-4b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 126,
+    "deleted": 0,
+    "never": 56,
+    "all": 182
+   },
+   "earlier-both+check": {
+    "stated": 124,
+    "deleted": 49,
+    "never": 59,
+    "all": 232
+   },
+   "earlier-hidden": {
+    "stated": 136,
+    "deleted": 18,
+    "never": 51,
+    "all": 205
+   },
+   "earlier-hidden+check": {
+    "stated": 136,
+    "deleted": 22,
+    "never": 52,
+    "all": 210
+   },
+   "strict-both": {
+    "stated": 139,
+    "deleted": 1,
+    "never": 55,
+    "all": 195
+   },
+   "strict-both+check": {
+    "stated": 138,
+    "deleted": 49,
+    "never": 56,
+    "all": 243
+   },
+   "strict-hidden": {
+    "stated": 137,
+    "deleted": 18,
+    "never": 53,
+    "all": 208
+   },
+   "strict-hidden+check": {
+    "stated": 136,
+    "deleted": 23,
+    "never": 55,
+    "all": 214
+   },
+   "examples-both": {
+    "stated": 126,
+    "deleted": 0,
+    "never": 59,
+    "all": 185
+   },
+   "examples-both+check": {
+    "stated": 126,
+    "deleted": 49,
+    "never": 66,
+    "all": 241
+   },
+   "examples-hidden": {
+    "stated": 136,
+    "deleted": 24,
+    "never": 64,
+    "all": 224
+   },
+   "examples-hidden+check": {
+    "stated": 136,
+    "deleted": 29,
+    "never": 70,
+    "all": 235
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 40,
+   "earlier-both+check": 2,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 39,
+   "strict-both+check": 2,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 40,
+   "examples-both+check": 2,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 49,
+    "b": 23,
+    "n": 57,
+    "gains": 27,
+    "losses": 1,
+    "p": 7.450580596923828e-07,
+    "p_holm": 2.2351741790771484e-06
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 49,
+    "b": 29,
+    "n": 57,
+    "gains": 21,
+    "losses": 1,
+    "p": 2.002716064453125e-05,
+    "p_holm": 2.002716064453125e-05
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 23,
+    "b": 49,
+    "n": 57,
+    "gains": 2,
+    "losses": 28,
+    "p": 2.637505531311035e-06,
+    "p_holm": 5.27501106262207e-06
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 243,
+    "b": 232,
+    "n": 291,
+    "gains": 17,
+    "losses": 6,
+    "p": 0.05155467987060547
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 214,
+    "b": 232,
+    "n": 291,
+    "gains": 21,
+    "losses": 39,
+    "p": 0.04097042134668527
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 241,
+    "b": 232,
+    "n": 291,
+    "gains": 28,
+    "losses": 19,
+    "p": 0.26414432033197954
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 235,
+    "b": 232,
+    "n": 291,
+    "gains": 32,
+    "losses": 29,
+    "p": 0.8000441062322352
+   }
+  ]
+ },
+ "gemma3-12b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 148,
+    "deleted": 4,
+    "never": 57,
+    "all": 209
+   },
+   "earlier-both+check": {
+    "stated": 147,
+    "deleted": 50,
+    "never": 58,
+    "all": 255
+   },
+   "earlier-hidden": {
+    "stated": 147,
+    "deleted": 23,
+    "never": 53,
+    "all": 223
+   },
+   "earlier-hidden+check": {
+    "stated": 147,
+    "deleted": 25,
+    "never": 54,
+    "all": 226
+   },
+   "strict-both": {
+    "stated": 148,
+    "deleted": 16,
+    "never": 68,
+    "all": 232
+   },
+   "strict-both+check": {
+    "stated": 148,
+    "deleted": 44,
+    "never": 69,
+    "all": 261
+   },
+   "strict-hidden": {
+    "stated": 146,
+    "deleted": 25,
+    "never": 63,
+    "all": 234
+   },
+   "strict-hidden+check": {
+    "stated": 146,
+    "deleted": 27,
+    "never": 64,
+    "all": 237
+   },
+   "examples-both": {
+    "stated": 149,
+    "deleted": 8,
+    "never": 71,
+    "all": 228
+   },
+   "examples-both+check": {
+    "stated": 149,
+    "deleted": 50,
+    "never": 71,
+    "all": 270
+   },
+   "examples-hidden": {
+    "stated": 149,
+    "deleted": 32,
+    "never": 73,
+    "all": 254
+   },
+   "examples-hidden+check": {
+    "stated": 149,
+    "deleted": 33,
+    "never": 74,
+    "all": 256
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 43,
+   "earlier-both+check": 3,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 25,
+   "strict-both+check": 3,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 37,
+   "examples-both+check": 3,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 44,
+    "b": 27,
+    "n": 57,
+    "gains": 18,
+    "losses": 1,
+    "p": 7.62939453125e-05,
+    "p_holm": 0.000152587890625
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 50,
+    "b": 33,
+    "n": 57,
+    "gains": 19,
+    "losses": 2,
+    "p": 0.0005950927734375,
+    "p_holm": 0.0005950927734375
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 27,
+    "b": 50,
+    "n": 57,
+    "gains": 1,
+    "losses": 24,
+    "p": 5.245208740234375e-06,
+    "p_holm": 1.5735626220703125e-05
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 261,
+    "b": 255,
+    "n": 291,
+    "gains": 13,
+    "losses": 7,
+    "p": 0.237884521484375
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 237,
+    "b": 255,
+    "n": 291,
+    "gains": 13,
+    "losses": 31,
+    "p": 0.005924830213189125
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 270,
+    "b": 255,
+    "n": 291,
+    "gains": 20,
+    "losses": 5,
+    "p": 0.0014896392822265625
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 256,
+    "b": 255,
+    "n": 291,
+    "gains": 22,
+    "losses": 21,
+    "p": 1.0
+   }
+  ]
+ },
+ "granite41-8b": {
+  "totals": {
+   "earlier-both": {
+    "stated": 151,
+    "deleted": 0,
+    "never": 62,
+    "all": 213
+   },
+   "earlier-both+check": {
+    "stated": 150,
+    "deleted": 50,
+    "never": 67,
+    "all": 267
+   },
+   "earlier-hidden": {
+    "stated": 151,
+    "deleted": 24,
+    "never": 66,
+    "all": 241
+   },
+   "earlier-hidden+check": {
+    "stated": 151,
+    "deleted": 29,
+    "never": 67,
+    "all": 247
+   },
+   "strict-both": {
+    "stated": 150,
+    "deleted": 2,
+    "never": 65,
+    "all": 217
+   },
+   "strict-both+check": {
+    "stated": 149,
+    "deleted": 49,
+    "never": 70,
+    "all": 268
+   },
+   "strict-hidden": {
+    "stated": 152,
+    "deleted": 27,
+    "never": 67,
+    "all": 246
+   },
+   "strict-hidden+check": {
+    "stated": 152,
+    "deleted": 33,
+    "never": 67,
+    "all": 252
+   },
+   "examples-both": {
+    "stated": 150,
+    "deleted": 2,
+    "never": 76,
+    "all": 228
+   },
+   "examples-both+check": {
+    "stated": 149,
+    "deleted": 51,
+    "never": 78,
+    "all": 278
+   },
+   "examples-hidden": {
+    "stated": 149,
+    "deleted": 31,
+    "never": 78,
+    "all": 258
+   },
+   "examples-hidden+check": {
+    "stated": 149,
+    "deleted": 33,
+    "never": 78,
+    "all": 260
+   }
+  },
+  "archived_value_on_deleted": {
+   "earlier-both": 50,
+   "earlier-both+check": 3,
+   "earlier-hidden": 0,
+   "earlier-hidden+check": 0,
+   "strict-both": 47,
+   "strict-both+check": 3,
+   "strict-hidden": 0,
+   "strict-hidden+check": 0,
+   "examples-both": 49,
+   "examples-both+check": 3,
+   "examples-hidden": 0,
+   "examples-hidden+check": 0
+  },
+  "planned": [
+   {
+    "contrast": "strict prompt: both+check - hidden+check, deleted",
+    "a": 49,
+    "b": 33,
+    "n": 57,
+    "gains": 17,
+    "losses": 1,
+    "p": 0.0002593994140625,
+    "p_holm": 0.000518798828125
+   },
+   {
+    "contrast": "examples: both+check - hidden+check, deleted",
+    "a": 51,
+    "b": 33,
+    "n": 57,
+    "gains": 21,
+    "losses": 3,
+    "p": 0.0009965896606445312,
+    "p_holm": 0.0009965896606445312
+   },
+   {
+    "contrast": "strict hidden+check - earlier prompt both+check, deleted",
+    "a": 33,
+    "b": 50,
+    "n": 57,
+    "gains": 1,
+    "losses": 18,
+    "p": 0.0001373291015625,
+    "p_holm": 0.0004119873046875
+   }
+  ],
+  "exploratory": [
+   {
+    "contrast": "strict-both+check - earlier-both+check, all",
+    "a": 268,
+    "b": 267,
+    "n": 291,
+    "gains": 3,
+    "losses": 2,
+    "p": 1.0
+   },
+   {
+    "contrast": "strict-hidden+check - earlier-both+check, all",
+    "a": 252,
+    "b": 267,
+    "n": 291,
+    "gains": 6,
+    "losses": 21,
+    "p": 0.0014896392822265625
+   },
+   {
+    "contrast": "examples-both+check - earlier-both+check, all",
+    "a": 278,
+    "b": 267,
+    "n": 291,
+    "gains": 13,
+    "losses": 2,
+    "p": 0.00341796875
+   },
+   {
+    "contrast": "examples-hidden+check - earlier-both+check, all",
+    "a": 260,
+    "b": 267,
+    "n": 291,
+    "gains": 16,
+    "losses": 23,
+    "p": 0.29902374744415283
+   }
+  ]
+ }
+}

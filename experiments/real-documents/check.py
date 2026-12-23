@@ -30,6 +30,18 @@ def main():
             assert c["a"] == x["policies"][a][k] and c["b"] == x["policies"][b][k] and c["gains"] - c["losses"] == c["a"] - c["b"]
             assert math.isclose(sign(c["gains"], c["losses"]), c["p"], rel_tol=1e-9); done += 1
         holm(x["planned"])
+    s8 = json.loads((HERE / "stats-prompts.json").read_text(encoding="utf-8"))
+    for reader, x in s8.items():
+        for t in x["totals"].values(): assert t["all"] == t["stated"] + t["deleted"] + t["never"]
+        for arm in ("both", "both+check", "hidden", "hidden+check"):
+            assert all(x["totals"]["earlier-" + arm][g] == s[reader]["totals"][arm][g] for g in N)
+        for c in x["planned"] + x["exploratory"]:
+            assert c["gains"] - c["losses"] == c["a"] - c["b"]; done += 1
+        t = x["totals"]; pairs = (("strict-both+check", "strict-hidden+check"), ("examples-both+check", "examples-hidden+check"), ("strict-hidden+check", "earlier-both+check"))
+        for c, (a, b) in zip(x["planned"], pairs): assert (c["a"], c["b"]) == (t[a]["deleted"], t[b]["deleted"])
+        holm(x["planned"])
+    for x in json.loads((HERE / "stats-second-review.json").read_text(encoding="utf-8")).values():
+        for y in x.values(): holm(y); done += len(y)
     rows = list(csv.DictReader(open(HERE / "section-numbers.csv", encoding="utf-8", newline=""))); w = [r for r in rows if int(r["numbers"])]
     assert s["sections"] == dict(repositories=len({r["repository"] for r in rows}), sections=len(rows), with_numbers=len(w), lost_a_number=sum(int(r["gone"]) > 0 for r in w), numbers=sum(int(r["numbers"]) for r in rows), gone=sum(int(r["gone"]) for r in rows))
     print(done, "contrasts and the section counts agree. PASS")

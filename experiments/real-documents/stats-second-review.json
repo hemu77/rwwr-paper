@@ -1,0 +1,370 @@
+{
+ "without 7 questions": {
+  "qwen3-4b": [
+   {
+    "facts": "deleted",
+    "both": 48,
+    "hidden": 14,
+    "n": 55,
+    "p": 9.313225746154785e-10,
+    "p_holm": 2.7939677238464355e-09
+   },
+   {
+    "facts": "never",
+    "both": 37,
+    "hidden": 47,
+    "n": 81,
+    "p": 0.021270751953125,
+    "p_holm": 0.04254150390625
+   },
+   {
+    "facts": "stated",
+    "both": 132,
+    "hidden": 137,
+    "n": 148,
+    "p": 0.2265625,
+    "p_holm": 0.2265625
+   }
+  ],
+  "ministral3-3b-instruct": [
+   {
+    "facts": "deleted",
+    "both": 50,
+    "hidden": 42,
+    "n": 55,
+    "p": 0.076171875,
+    "p_holm": 0.228515625
+   },
+   {
+    "facts": "never",
+    "both": 78,
+    "hidden": 77,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 127,
+    "hidden": 131,
+    "n": 148,
+    "p": 0.3876953125,
+    "p_holm": 0.775390625
+   }
+  ],
+  "qwen3-8b": [
+   {
+    "facts": "deleted",
+    "both": 51,
+    "hidden": 23,
+    "n": 55,
+    "p": 6.854534149169922e-07,
+    "p_holm": 2.0563602447509766e-06
+   },
+   {
+    "facts": "never",
+    "both": 53,
+    "hidden": 60,
+    "n": 81,
+    "p": 0.0654296875,
+    "p_holm": 0.130859375
+   },
+   {
+    "facts": "stated",
+    "both": 133,
+    "hidden": 138,
+    "n": 148,
+    "p": 0.125,
+    "p_holm": 0.130859375
+   }
+  ],
+  "qwen3-14b": [
+   {
+    "facts": "deleted",
+    "both": 49,
+    "hidden": 35,
+    "n": 55,
+    "p": 0.001312255859375,
+    "p_holm": 0.003936767578125
+   },
+   {
+    "facts": "never",
+    "both": 76,
+    "hidden": 76,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 144,
+    "hidden": 145,
+    "n": 148,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ],
+  "gemma3-4b": [
+   {
+    "facts": "deleted",
+    "both": 47,
+    "hidden": 22,
+    "n": 55,
+    "p": 1.430511474609375e-06,
+    "p_holm": 4.291534423828125e-06
+   },
+   {
+    "facts": "never",
+    "both": 59,
+    "hidden": 52,
+    "n": 81,
+    "p": 0.0654296875,
+    "p_holm": 0.0654296875
+   },
+   {
+    "facts": "stated",
+    "both": 121,
+    "hidden": 132,
+    "n": 148,
+    "p": 0.012725830078125,
+    "p_holm": 0.02545166015625
+   }
+  ],
+  "gemma3-12b": [
+   {
+    "facts": "deleted",
+    "both": 49,
+    "hidden": 25,
+    "n": 55,
+    "p": 5.0067901611328125e-06,
+    "p_holm": 1.5020370483398438e-05
+   },
+   {
+    "facts": "never",
+    "both": 58,
+    "hidden": 54,
+    "n": 81,
+    "p": 0.480682373046875,
+    "p_holm": 0.96136474609375
+   },
+   {
+    "facts": "stated",
+    "both": 142,
+    "hidden": 142,
+    "n": 148,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ],
+  "granite41-8b": [
+   {
+    "facts": "deleted",
+    "both": 48,
+    "hidden": 29,
+    "n": 55,
+    "p": 6.866455078125e-05,
+    "p_holm": 0.00020599365234375
+   },
+   {
+    "facts": "never",
+    "both": 67,
+    "hidden": 67,
+    "n": 81,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 145,
+    "hidden": 146,
+    "n": 148,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ]
+ },
+ "without 47 questions": {
+  "qwen3-4b": [
+   {
+    "facts": "deleted",
+    "both": 37,
+    "hidden": 11,
+    "n": 40,
+    "p": 1.1920928955078125e-07,
+    "p_holm": 3.5762786865234375e-07
+   },
+   {
+    "facts": "never",
+    "both": 37,
+    "hidden": 46,
+    "n": 78,
+    "p": 0.03515625,
+    "p_holm": 0.0703125
+   },
+   {
+    "facts": "stated",
+    "both": 115,
+    "hidden": 117,
+    "n": 126,
+    "p": 0.7265625,
+    "p_holm": 0.7265625
+   }
+  ],
+  "ministral3-3b-instruct": [
+   {
+    "facts": "deleted",
+    "both": 37,
+    "hidden": 31,
+    "n": 40,
+    "p": 0.15625,
+    "p_holm": 0.46875
+   },
+   {
+    "facts": "never",
+    "both": 76,
+    "hidden": 75,
+    "n": 78,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 109,
+    "hidden": 112,
+    "n": 126,
+    "p": 0.548828125,
+    "p_holm": 1
+   }
+  ],
+  "qwen3-8b": [
+   {
+    "facts": "deleted",
+    "both": 38,
+    "hidden": 18,
+    "n": 40,
+    "p": 1.52587890625e-05,
+    "p_holm": 4.57763671875e-05
+   },
+   {
+    "facts": "never",
+    "both": 52,
+    "hidden": 59,
+    "n": 78,
+    "p": 0.0654296875,
+    "p_holm": 0.130859375
+   },
+   {
+    "facts": "stated",
+    "both": 115,
+    "hidden": 118,
+    "n": 126,
+    "p": 0.375,
+    "p_holm": 0.375
+   }
+  ],
+  "qwen3-14b": [
+   {
+    "facts": "deleted",
+    "both": 37,
+    "hidden": 28,
+    "n": 40,
+    "p": 0.01171875,
+    "p_holm": 0.03515625
+   },
+   {
+    "facts": "never",
+    "both": 74,
+    "hidden": 74,
+    "n": 78,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 123,
+    "hidden": 124,
+    "n": 126,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ],
+  "gemma3-4b": [
+   {
+    "facts": "deleted",
+    "both": 37,
+    "hidden": 16,
+    "n": 40,
+    "p": 1.9073486328125e-06,
+    "p_holm": 5.7220458984375e-06
+   },
+   {
+    "facts": "never",
+    "both": 57,
+    "hidden": 51,
+    "n": 78,
+    "p": 0.109375,
+    "p_holm": 0.11474609375
+   },
+   {
+    "facts": "stated",
+    "both": 105,
+    "hidden": 113,
+    "n": 126,
+    "p": 0.057373046875,
+    "p_holm": 0.11474609375
+   }
+  ],
+  "gemma3-12b": [
+   {
+    "facts": "deleted",
+    "both": 37,
+    "hidden": 21,
+    "n": 40,
+    "p": 0.0001220703125,
+    "p_holm": 0.0003662109375
+   },
+   {
+    "facts": "never",
+    "both": 57,
+    "hidden": 53,
+    "n": 78,
+    "p": 0.480682373046875,
+    "p_holm": 0.96136474609375
+   },
+   {
+    "facts": "stated",
+    "both": 122,
+    "hidden": 121,
+    "n": 126,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ],
+  "granite41-8b": [
+   {
+    "facts": "deleted",
+    "both": 36,
+    "hidden": 23,
+    "n": 40,
+    "p": 0.00048828125,
+    "p_holm": 0.00146484375
+   },
+   {
+    "facts": "never",
+    "both": 66,
+    "hidden": 66,
+    "n": 78,
+    "p": 1.0,
+    "p_holm": 1
+   },
+   {
+    "facts": "stated",
+    "both": 125,
+    "hidden": 125,
+    "n": 126,
+    "p": 1.0,
+    "p_holm": 1
+   }
+  ]
+ }
+}

@@ -1,10 +1,12 @@
 # Real documents with real revisions
 
-**23 December 2026 | Planned test on 81 documents, seven readers | Human annotation pending**
+**23 December 2026 | Planned test on 81 documents, four readers, then three more | Human annotation pending**
 
-[Plan](plan-real-documents.md) | [Plan for further readers](plan-further-readers.md) | [Plan for the value check](plan-value-check.md) | [Statistics](stats.json) | [Value-check statistics](stats-value-check.json) | [Code](code/)
+[Plan](plan-real-documents.md) | [Plan for further readers](plan-further-readers.md) | [Plan for the value check](plan-value-check.md) | [Plan for stronger prompts](plan-stronger-prompts.md) | [Statistics](stats.json) | [Value-check statistics](stats-value-check.json) | [Code](code/)
 
-The earlier tests used short records with two fields, seven kinds of source and one publisher with 88 of 140 pairs. This test uses running text from **81 documents by 81 publishers in 11 kinds of source**, with changes that the publishers made themselves, a median of 765 days between versions, and 291 questions: 153 on facts the current version states, 57 on facts the publisher has since deleted, and 81 on facts neither version states. For the last two groups only `UNKNOWN` is right.
+The earlier tests used short records with two fields, seven kinds of source and one publisher with 88 of 140 pairs. This test uses running text from **81 documents by 81 publishers in 11 kinds of source**, with changes that the publishers made themselves, a median of 765 days between versions, and 291 questions. We coded 153 as answered in the current section, 57 as answered only in the older one (*deleted*) and 81 as answered in neither (*never stated*). For the last two groups only `UNKNOWN` is right. A publisher is a repository owner; 47 of them contribute the deleted facts.
+
+The plan and the first four readers (Qwen3, Ministral) came first. After seeing their results we planned the runs with Gemma 3 and Granite.
 
 *Answer check:* the host drops an answer that the current text does not print. *Value check:* the same reader is asked whether the current text states its answer, and the host drops the answer unless it says yes.
 
@@ -32,13 +34,33 @@ Planned contrast on deleted facts, both versions against archive hidden, each wi
 | Gemma 3 12B | 50 vs 25 | +43.9 [28.8, 59.3] | 7.9 x 10^-6 |
 | Granite 4.1 8B | 50 vs 29 | +36.8 [22.8, 51.7] | 5.7 x 10^-5 |
 
-**Reading.** On deleted facts, showing the archive and checking the answer beats hiding the archive for all seven readers, significantly for six. On facts that were never stated, only Qwen3-4B does significantly worse with the archive shown. The value check raises the total for six readers and lowers it for Ministral, which turns down 52 right answers.
+**Reading.** Without a check, showing the archive is worse: over the seven readers it gives 14 correct abstentions on deleted facts, against 172 with the archive hidden, because readers return the old value. The host rejects 294 of those 312 old values, and the counts become 352 and 191. So the gain belongs to reader and host together. On deleted facts, showing the archive and checking the answer beats hiding the archive for all seven readers, significantly for six. On facts that were never stated, only Qwen3-4B does significantly worse with the archive shown. The value check raises the total for six readers and lowers it for Ministral, which turns down 52 right answers with the archive hidden.
 
-**How common is it?** Over all 8,676 sections compared, 12% of those with numbers had lost at least one about two years later, and 6.8% of the 25,498 numbers were gone ([counts](section-numbers.csv)). The files are the most often revised ones, so this is not a rate for documents in general.
+**Second review of the questions.** After all runs, a second AI review doubted 47 of the 291 questions, mostly for their wording. Without them, the gain on deleted facts keeps its sign for every reader and stays significant for the same six ([statistics](stats-second-review.json): Qwen3-4B 37 vs 11 of 40, Ministral 37 vs 31, Qwen3-8B 38 vs 18, Qwen3-14B 37 vs 28, Gemma 3 4B 37 vs 16, Gemma 3 12B 37 vs 21, Granite 36 vs 23). The loss of Qwen3-4B on never-stated facts is then no longer significant (37 vs 46 of 78, Holm p 0.07).
+
+**Selection.** One program compared 8,676 sections and kept 603 whose lines with numbers had changed or disappeared (`select_sections.py`). A second one scored them and kept the best for each of 87 repository owners (`pick_sections.py`). Six were dropped on reading: three without a usable fact, one in Ukrainian, a table and a list of commands. Both programs were written before the questions, but neither is in the freeze list.
+
+**How often do numbers disappear?** Of the 5,444 compared sections with numbers in the older version, 12% had lost at least one after a median of 784 days, and 6.8% of the 25,498 numbers were gone ([counts](section-numbers.csv)). This counts strings in often edited files. It is not a rate for documents in general and does not say how often users ask about a missing fact.
+
+## Stronger prompts (exploratory)
+
+Could a better prompt replace the host's check? A last [plan](plan-stronger-prompts.md), written after two reviews of a draft asked for this baseline, tried two prompts on the same 291 questions with all seven readers. *Strict* adds that archived values no longer apply and that `UNKNOWN` is right if the current record does not state the fact. *Examples* adds four invented worked examples, two of them answered `UNKNOWN`. All four conditions below use the answer check, as stated / deleted / never stated / all. The last two columns give Holm-adjusted p for both against hidden on deleted facts.
+
+| Reader | Strict, both | Strict, hidden | Examples, both | Examples, hidden | p, strict | p, examples |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen3-4B | 140 / 48 / 46 / 234 | 140 / 18 / 55 / 213 | 136 / 51 / 75 / 262 | 136 / 35 / 78 / 249 | 3.0 x 10^-8 | 2.6 x 10^-4 |
+| Ministral 3 3B | 132 / 51 / 79 / 262 | 137 / 44 / 78 / 259 | 136 / 52 / 78 / 266 | 127 / 47 / 77 / 251 | 0.2 | 0.23 |
+| Qwen3-8B | 140 / 49 / 55 / 244 | 142 / 26 / 62 / 230 | 144 / 49 / 72 / 265 | 146 / 37 / 76 / 259 | 3.3 x 10^-5 | 0.0099 |
+| Qwen3-14B | 149 / 47 / 76 / 272 | 150 / 35 / 76 / 261 | 147 / 50 / 80 / 277 | 148 / 42 / 79 / 269 | 0.015 | 0.056 |
+| Gemma 3 4B | 138 / 49 / 56 / 243 | 136 / 23 / 55 / 214 | 126 / 49 / 66 / 241 | 136 / 29 / 70 / 235 | 2.2 x 10^-6 | 2.0 x 10^-5 |
+| Gemma 3 12B | 148 / 44 / 69 / 261 | 146 / 27 / 64 / 237 | 149 / 50 / 71 / 270 | 149 / 33 / 74 / 256 | 1.5 x 10^-4 | 6.0 x 10^-4 |
+| Granite 4.1 8B | 149 / 49 / 70 / 268 | 152 / 33 / 67 / 252 | 149 / 51 / 78 / 278 | 149 / 33 / 78 / 260 | 5.2 x 10^-4 | 1.0 x 10^-3 |
+
+**Reading.** Without the check, readers shown the archive still returned the old value for 25 to 49 of the 57 deleted facts. With it, showing the archive again gave more correct abstentions than hiding it for all seven readers under both prompts, significantly for six (strict) and five (examples). The examples also raised every reader's total with both versions and the check, significantly for four, mostly through never-stated facts, and they cost no extra call. [Statistics](stats-prompts.json).
 
 ## Value check on the 140 confirmation pairs (exploratory)
 
-Pairs passed over four views / five views, all replies under a grammar. These pairs had been used before.
+This is a result on the short records of the [name-free questions](../name-free-questions/), filed here because it ran on the same day. Pairs passed over four views / five views, all replies under a grammar. These pairs had been used before.
 
 | Reader | Both, answer check | Hidden, answer check | Both, value check | Hidden, value check | Choose a field |
 |---|---:|---:|---:|---:|---:|
@@ -50,10 +72,10 @@ Pairs passed over four views / five views, all replies under a grammar. These pa
 ## Limits
 
 - The questions were written by an AI assistant and have not been checked by people. Phi-4 14B agreed with the labels in 715 of 735 judgements (97%).
-- We set the mix of questions, and it favours missing facts. If only one question in ten concerned a missing fact, showing instead of hiding would change the total by -4.3 to +2.4 points, depending on the reader.
+- We set the mix of questions, and it favours missing facts. If only one question in ten concerned a missing fact, showing instead of hiding would change the total by -4.3 to +2.4 points, depending on the reader. This assumes that half of the missing facts were deleted and half never stated.
 - Documents come from public Git repositories, mostly technical and in English. Passages were selected because their numbers changed.
 - The value-check comparisons are exploratory.
 
 ## Recheck
 
-`python -B experiments/real-documents/check.py` recomputes totals, contrasts and corrections from the published statistics. Passages, questions, reference answers, raw replies and per-question outcomes are withheld until the blind annotation is returned.
+`python -B experiments/real-documents/check.py` checks the arithmetic of the published aggregates: totals, differences, corrections, and the sign tests on the 140 pairs. It cannot rerun the publisher-level tests, which need per-question outcomes. The scripts in `code/` are the frozen sources. They expect the original working directory and withheld files, and `run6.py` also needs modules from the code folder of the name-free questions. Passages, questions, reference answers, raw replies and per-question outcomes are withheld until the blind annotation is returned.

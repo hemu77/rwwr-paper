@@ -29,7 +29,7 @@ Arm `111` added a JSON grammar. All 31 newly passing Qwen3-4B pairs had previous
 Keep the follow-up separate from the original Results. Copy `pq-facts.tex` and `pq-table.tex` beside the manuscript root. The table uses `booktabs` and a two-column float. Load `\input{pq-facts.tex}` in the preamble, then use this text and table in the results section.
 
 ```tex
-In a privately preregistered follow-up, we asked two questions with
+In a follow-up whose plan was privately hashed before inference, we asked two questions with
 different answers about the same ordered records in each of four views.
 A pair passed only if all \PQQuestionsPerStrictPair{} replies were exact,
 including a valid abstention on the removed field. Both question-blind
